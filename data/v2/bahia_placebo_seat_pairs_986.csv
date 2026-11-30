@@ -1,0 +1,987 @@
+pair_id,amc_a,name_a,amc_b,name_b,seat_dist_km,is_observed_foci_pair
+1,2900603,Aiquara,2901007,Amargosa,126.273,False
+2,2900603,Aiquara,2903300,Barro Preto,86.501,False
+3,2900603,Aiquara,2904308,Brejões,113.651,False
+4,2900603,Aiquara,2904704,Buerarema_AMC,111.944,False
+5,2900603,Aiquara,2904803,Caatiba,108.529,False
+6,2900603,Aiquara,2905404,Cairu,115.212,False
+7,2900603,Aiquara,2905800,Camamu_AMC,87.153,False
+8,2900603,Aiquara,2909505,Cravolândia,86.171,False
+9,2900603,Aiquara,2910305,Elísio Medrado,137.195,False
+10,2900603,Aiquara,2910909,Firmino Alves,94.714,False
+11,2900603,Aiquara,2911006,Floresta Azul,85.299,False
+12,2900603,Aiquara,2912103,Ibicaraí,87.181,False
+13,2900603,Aiquara,2912301,Ibicuí,80.099,False
+14,2900603,Aiquara,2913606,Ilhéus,117.285,False
+15,2900603,Aiquara,2914802,Itabuna_AMC,98.661,False
+16,2900603,Aiquara,2914901,Itacaré,98.07,False
+17,2900603,Aiquara,2915403,Itaju do Colônia,113.128,False
+18,2900603,Aiquara,2915502,Itajuípe,83.117,False
+19,2900603,Aiquara,2916203,Itapé,98.189,False
+20,2900603,Aiquara,2916401,Itapetinga,129.728,False
+21,2900603,Aiquara,2917102,Itororó,110.389,False
+22,2900603,Aiquara,2917300,Ituberá_AMC,91.75,False
+23,2900603,Aiquara,2918209,Jiquiriçá,101.696,False
+24,2900603,Aiquara,2918803,Laje,117.722,False
+25,2900603,Aiquara,2920700,Maraú,94.747,False
+26,2900603,Aiquara,2922409,Mutuípe,107.884,False
+27,2900603,Aiquara,2922607,Nilo Peçanha,102.363,False
+28,2900603,Aiquara,2927804,Santa Cruz da Vitória,93.044,False
+29,2900603,Aiquara,2929404,São Miguel das Matas,128.737,False
+30,2900603,Aiquara,2931202,Taperoá,107.758,False
+31,2900603,Aiquara,2932101,Ubaíra,97.778,False
+32,2900603,Aiquara,2932705,Uruçuca,83.594,False
+33,2900603,Aiquara,2932903,Valença_AMC,121.956,False
+34,2900801,Alcobaça_Caravelas_AMC,2911808,Guaratinga,121.003,False
+35,2900801,Alcobaça_Caravelas_AMC,2916005,Itanhém,127.661,False
+36,2900801,Alcobaça_Caravelas_AMC,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,119.995,False
+37,2900900,Almadina,2904803,Caatiba,87.526,False
+38,2900900,Almadina,2905800,Camamu_AMC,102.712,False
+39,2900900,Almadina,2906303,Canavieiras_AMC,129.776,False
+40,2900900,Almadina,2911204,Gandu_AMC,108.25,False
+41,2900900,Almadina,2914901,Itacaré,84.243,False
+42,2900900,Almadina,2915700,Itamari,103.075,False
+43,2900900,Almadina,2915809,Itambé,121.695,False
+44,2900900,Almadina,2916302,Itapebi,138.382,False
+45,2900900,Almadina,2916401,Itapetinga,88.403,False
+46,2900900,Almadina,2917300,Ituberá_AMC,121.136,False
+47,2900900,Almadina,2917607,Jaguaquara_Wenceslau Guimarães_AMC,135.536,False
+48,2900900,Almadina,2918001,Jequié,106.389,False
+49,2900900,Almadina,2918308,Jitaúna,81.747,False
+50,2900900,Almadina,2920700,Maraú,95.145,False
+51,2900900,Almadina,2920908,Mascote,100.429,False
+52,2900900,Almadina,2922607,Nilo Peçanha,135.016,False
+53,2900900,Almadina,2923902,Pau Brasil,82.798,False
+54,2900900,Almadina,2925402,Potiraguá,100.845,False
+55,2900900,Almadina,2931608,Teolândia,125.001,False
+56,2900900,Almadina,2932507,Una_AMC,87.625,False
+57,2901007,Amargosa,2901106,Amélia Rodrigues,114.653,False
+58,2901007,Amargosa,2903102,Barra do Rocha,130.396,False
+59,2901007,Amargosa,2904902,Cachoeira,83.516,False
+60,2901007,Amargosa,2905800,Camamu_AMC,114.721,False
+61,2901007,Amargosa,2906501,Candeias,119.944,False
+62,2901007,Amargosa,2911204,Gandu_AMC,81.118,False
+63,2901007,Amargosa,2912707,Ibirapitanga,128.775,False
+64,2901007,Amargosa,2912905,Ibirataia,115.479,False
+65,2901007,Amargosa,2913903,Ipiaú,122.674,False
+66,2901007,Amargosa,2915106,Itagi,133.672,False
+67,2901007,Amargosa,2915700,Itamari,84.179,False
+68,2901007,Amargosa,2917300,Ituberá_AMC,91.89,False
+69,2901007,Amargosa,2918001,Jequié,105.614,False
+70,2901007,Amargosa,2918308,Jitaúna,114.216,False
+71,2901007,Amargosa,2920700,Maraú,135.431,False
+72,2901007,Amargosa,2922607,Nilo Peçanha,83.475,False
+73,2901007,Amargosa,2928604,Santo Amaro_AMC,109.061,False
+74,2901007,Amargosa,2929206,São Francisco do Conde,108.936,False
+75,2901007,Amargosa,2929503,São Sebastião do Passé,132.231,False
+76,2901007,Amargosa,2930709,Simões Filho,131.646,False
+77,2901007,Amargosa,2932309,Ubatã,131.385,False
+78,2901106,Amélia Rodrigues,2904308,Brejões,137.128,False
+79,2901106,Amélia Rodrigues,2905404,Cairu,125.547,False
+80,2901106,Amélia Rodrigues,2907301,Castro Alves_Santo Antônio de Jesus_AMC,82.59,False
+81,2901106,Amélia Rodrigues,2910305,Elísio Medrado,102.213,False
+82,2901106,Amélia Rodrigues,2917805,Jaguaripe,80.976,False
+83,2901106,Amélia Rodrigues,2918209,Jiquiriçá,130.464,False
+84,2901106,Amélia Rodrigues,2918803,Laje,111.771,False
+85,2901106,Amélia Rodrigues,2922409,Mutuípe,122.718,False
+86,2901106,Amélia Rodrigues,2922607,Nilo Peçanha,139.439,False
+87,2901106,Amélia Rodrigues,2929404,São Miguel das Matas,104.426,False
+88,2901106,Amélia Rodrigues,2931202,Taperoá,131.551,False
+89,2901106,Amélia Rodrigues,2932101,Ubaíra,138.082,False
+90,2901106,Amélia Rodrigues,2932903,Valença_AMC,113.189,False
+91,2902302,Aratuípe,2904308,Brejões,85.638,False
+92,2902302,Aratuípe,2905800,Camamu_AMC,96.704,False
+93,2902302,Aratuípe,2909505,Cravolândia,91.491,False
+94,2902302,Aratuípe,2911204,Gandu_AMC,90.03,False
+95,2902302,Aratuípe,2912707,Ibirapitanga,127.522,False
+96,2902302,Aratuípe,2912905,Ibirataia,129.771,False
+97,2902302,Aratuípe,2914901,Itacaré,133.531,False
+98,2902302,Aratuípe,2915700,Itamari,107.034,False
+99,2902302,Aratuípe,2916708,Itaquara,108.72,False
+100,2902302,Aratuípe,2917607,Jaguaquara_Wenceslau Guimarães_AMC,114.866,False
+101,2902302,Aratuípe,2920700,Maraú,114.181,False
+102,2902302,Aratuípe,2921005,Mata de São João,96.462,False
+103,2902302,Aratuípe,2929503,São Sebastião do Passé,82.956,False
+104,2902302,Aratuípe,2932309,Ubatã,137.323,False
+105,2902401,Aurelino Leal,2903706,Boa Nova_AMC,94.53,False
+106,2902401,Aurelino Leal,2904803,Caatiba,136.642,False
+107,2902401,Aurelino Leal,2905404,Cairu,96.802,False
+108,2902401,Aurelino Leal,2905602,Camacan,122.222,False
+109,2902401,Aurelino Leal,2909505,Cravolândia,118.63,False
+110,2902401,Aurelino Leal,2910909,Firmino Alves,97.441,False
+111,2902401,Aurelino Leal,2912301,Ibicuí,91.599,False
+112,2902401,Aurelino Leal,2913507,Iguaí,94.765,False
+113,2902401,Aurelino Leal,2915403,Itaju do Colônia,99.953,False
+114,2902401,Aurelino Leal,2916708,Itaquara,116.913,False
+115,2902401,Aurelino Leal,2917102,Itororó,118.127,False
+116,2902401,Aurelino Leal,2917607,Jaguaquara_Wenceslau Guimarães_AMC,111.498,False
+117,2902401,Aurelino Leal,2918001,Jequié,96.816,False
+118,2902401,Aurelino Leal,2918209,Jiquiriçá,120.086,False
+119,2902401,Aurelino Leal,2918803,Laje,128.039,False
+120,2902401,Aurelino Leal,2920908,Mascote,136.48,False
+121,2902401,Aurelino Leal,2922409,Mutuípe,122.357,False
+122,2902401,Aurelino Leal,2922607,Nilo Peçanha,82.789,False
+123,2902401,Aurelino Leal,2922706,Nova Canaã,102.151,False
+124,2902401,Aurelino Leal,2923902,Pau Brasil,130.258,False
+125,2902401,Aurelino Leal,2927804,Santa Cruz da Vitória,88.081,False
+126,2902401,Aurelino Leal,2931202,Taperoá,90.675,False
+127,2902401,Aurelino Leal,2931608,Teolândia,82.628,False
+128,2902401,Aurelino Leal,2932101,Ubaíra,121.666,False
+129,2902401,Aurelino Leal,2932507,Una_AMC,109.437,False
+130,2902401,Aurelino Leal,2932903,Valença_AMC,109.104,False
+131,2903102,Barra do Rocha,2904308,Brejões,123.169,False
+132,2903102,Barra do Rocha,2904704,Buerarema_AMC,89.883,False
+133,2903102,Barra do Rocha,2904803,Caatiba,121.896,False
+134,2903102,Barra do Rocha,2905404,Cairu,98.497,False
+135,2903102,Barra do Rocha,2905602,Camacan,134.841,False
+136,2903102,Barra do Rocha,2909505,Cravolândia,96.244,False
+137,2903102,Barra do Rocha,2910305,Elísio Medrado,139.491,False
+138,2903102,Barra do Rocha,2910909,Firmino Alves,93.473,False
+139,2903102,Barra do Rocha,2912301,Ibicuí,82.73,False
+140,2903102,Barra do Rocha,2913507,Iguaí,80.783,False
+141,2903102,Barra do Rocha,2913606,Ilhéus,88.593,False
+142,2903102,Barra do Rocha,2915403,Itaju do Colônia,104.56,False
+143,2903102,Barra do Rocha,2916401,Itapetinga,135.329,False
+144,2903102,Barra do Rocha,2916708,Itaquara,91.053,False
+145,2903102,Barra do Rocha,2917102,Itororó,112.646,False
+146,2903102,Barra do Rocha,2917607,Jaguaquara_Wenceslau Guimarães_AMC,84.402,False
+147,2903102,Barra do Rocha,2918209,Jiquiriçá,103.81,False
+148,2903102,Barra do Rocha,2918803,Laje,115.855,False
+149,2903102,Barra do Rocha,2922409,Mutuípe,107.985,False
+150,2903102,Barra do Rocha,2922607,Nilo Peçanha,84.439,False
+151,2903102,Barra do Rocha,2922706,Nova Canaã,87.984,False
+152,2903102,Barra do Rocha,2923902,Pau Brasil,139.196,False
+153,2903102,Barra do Rocha,2927804,Santa Cruz da Vitória,87.57,False
+154,2903102,Barra do Rocha,2929404,São Miguel das Matas,128.873,False
+155,2903102,Barra do Rocha,2931202,Taperoá,91.303,False
+156,2903102,Barra do Rocha,2932101,Ubaíra,102.997,False
+157,2903102,Barra do Rocha,2932507,Una_AMC,131.983,False
+158,2903102,Barra do Rocha,2932903,Valença_AMC,108.18,False
+159,2903300,Barro Preto,2903409,Belmonte,134.479,False
+160,2903300,Barro Preto,2903706,Boa Nova_AMC,92.175,False
+161,2903300,Barro Preto,2904803,Caatiba,102.29,False
+162,2903300,Barro Preto,2905800,Camamu_AMC,102.597,False
+163,2903300,Barro Preto,2906303,Canavieiras_AMC,112.186,False
+164,2903300,Barro Preto,2911204,Gandu_AMC,116.256,False
+165,2903300,Barro Preto,2912905,Ibirataia,82.87,False
+166,2903300,Barro Preto,2915106,Itagi,90.839,False
+167,2903300,Barro Preto,2915700,Itamari,114.668,False
+168,2903300,Barro Preto,2915809,Itambé,133.732,False
+169,2903300,Barro Preto,2916302,Itapebi,128.528,False
+170,2903300,Barro Preto,2916401,Itapetinga,97.037,False
+171,2903300,Barro Preto,2917300,Ituberá_AMC,123.529,False
+172,2903300,Barro Preto,2918001,Jequié,123.458,False
+173,2903300,Barro Preto,2918308,Jitaúna,97.637,False
+174,2903300,Barro Preto,2920700,Maraú,91.249,False
+175,2903300,Barro Preto,2920908,Mascote,86.095,False
+176,2903300,Barro Preto,2922607,Nilo Peçanha,137.548,False
+177,2903300,Barro Preto,2925402,Potiraguá,97.813,False
+178,2903300,Barro Preto,2931608,Teolândia,133.354,False
+179,2903409,Belmonte,2904704,Buerarema_AMC,109.805,False
+180,2903409,Belmonte,2905602,Camacan,82.696,False
+181,2903409,Belmonte,2911006,Floresta Azul,138.84,False
+182,2903409,Belmonte,2911808,Guaratinga,126.332,False
+183,2903409,Belmonte,2912103,Ibicaraí,135.075,False
+184,2903409,Belmonte,2913606,Ilhéus,119.56,False
+185,2903409,Belmonte,2914802,Itabuna_AMC,126.393,False
+186,2903409,Belmonte,2915304,Itagimirim,83.059,False
+187,2903409,Belmonte,2915403,Itaju do Colônia,121.816,False
+188,2903409,Belmonte,2916203,Itapé,122.779,False
+189,2903409,Belmonte,2923902,Pau Brasil,94.138,False
+190,2903409,Belmonte,2925402,Potiraguá,110.348,False
+191,2903706,Boa Nova_AMC,2904704,Buerarema_AMC,117.732,False
+192,2903706,Boa Nova_AMC,2905602,Camacan,139.729,False
+193,2903706,Boa Nova_AMC,2905800,Camamu_AMC,127.114,False
+194,2903706,Boa Nova_AMC,2909505,Cravolândia,119.547,False
+195,2903706,Boa Nova_AMC,2911006,Floresta Azul,81.139,False
+196,2903706,Boa Nova_AMC,2911204,Gandu_AMC,104.128,False
+197,2903706,Boa Nova_AMC,2912103,Ibicaraí,86.131,False
+198,2903706,Boa Nova_AMC,2912707,Ibirapitanga,91.656,False
+199,2903706,Boa Nova_AMC,2913606,Ilhéus,133.772,False
+200,2903706,Boa Nova_AMC,2914802,Itabuna_AMC,110.555,False
+201,2903706,Boa Nova_AMC,2914901,Itacaré,130.593,False
+202,2903706,Boa Nova_AMC,2915403,Itaju do Colônia,100.175,False
+203,2903706,Boa Nova_AMC,2915502,Itajuípe,96.712,False
+204,2903706,Boa Nova_AMC,2915700,Itamari,85.525,False
+205,2903706,Boa Nova_AMC,2915809,Itambé,107.824,False
+206,2903706,Boa Nova_AMC,2916203,Itapé,102.485,False
+207,2903706,Boa Nova_AMC,2916401,Itapetinga,98.323,False
+208,2903706,Boa Nova_AMC,2916708,Itaquara,105.171,False
+209,2903706,Boa Nova_AMC,2917102,Itororó,84.324,False
+210,2903706,Boa Nova_AMC,2917300,Ituberá_AMC,133.823,False
+211,2903706,Boa Nova_AMC,2917607,Jaguaquara_Wenceslau Guimarães_AMC,96.003,False
+212,2903706,Boa Nova_AMC,2918209,Jiquiriçá,139.243,False
+213,2903706,Boa Nova_AMC,2920700,Maraú,131.462,False
+214,2903706,Boa Nova_AMC,2923902,Pau Brasil,135.588,False
+215,2903706,Boa Nova_AMC,2931608,Teolândia,115.358,False
+216,2903706,Boa Nova_AMC,2932101,Ubaíra,133.737,False
+217,2903706,Boa Nova_AMC,2932200,Ubaitaba,95.371,False
+218,2903706,Boa Nova_AMC,2932705,Uruçuca,102.552,False
+219,2904308,Brejões,2904902,Cachoeira,106.26,False
+220,2904308,Brejões,2905404,Cairu,91.567,False
+221,2904308,Brejões,2905800,Camamu_AMC,118.728,False
+222,2904308,Brejões,2911501,Gongogi,139.107,False
+223,2904308,Brejões,2912707,Ibirapitanga,125.802,False
+224,2904308,Brejões,2912905,Ibirataia,107.532,False
+225,2904308,Brejões,2913903,Ipiaú,112.922,False
+226,2904308,Brejões,2915106,Itagi,119.271,False
+227,2904308,Brejões,2915205,Itagibá,130.027,False
+228,2904308,Brejões,2917300,Ituberá_AMC,98.111,False
+229,2904308,Brejões,2917805,Jaguaripe,97.394,False
+230,2904308,Brejões,2918001,Jequié,88.308,False
+231,2904308,Brejões,2918308,Jitaúna,101.153,False
+232,2904308,Brejões,2920700,Maraú,139.186,False
+233,2904308,Brejões,2922508,Nazaré,85.275,False
+234,2904308,Brejões,2922607,Nilo Peçanha,92.585,False
+235,2904308,Brejões,2928604,Santo Amaro_AMC,132.034,False
+236,2904308,Brejões,2929206,São Francisco do Conde,131.993,False
+237,2904308,Brejões,2931202,Taperoá,88.806,False
+238,2904308,Brejões,2932309,Ubatã,125.595,False
+239,2904308,Brejões,2932903,Valença_AMC,83.359,False
+240,2904704,Buerarema_AMC,2904803,Caatiba,119.085,False
+241,2904704,Buerarema_AMC,2905800,Camamu_AMC,114.775,False
+242,2904704,Buerarema_AMC,2906303,Canavieiras_AMC,87.355,False
+243,2904704,Buerarema_AMC,2910008,Dário Meira,87.747,False
+244,2904704,Buerarema_AMC,2911204,Gandu_AMC,135.746,False
+245,2904704,Buerarema_AMC,2912707,Ibirapitanga,88.298,False
+246,2904704,Buerarema_AMC,2912905,Ibirataia,105.71,False
+247,2904704,Buerarema_AMC,2913507,Iguaí,87.695,False
+248,2904704,Buerarema_AMC,2913903,Ipiaú,103.642,False
+249,2904704,Buerarema_AMC,2914901,Itacaré,82.282,False
+250,2904704,Buerarema_AMC,2915106,Itagi,116.792,False
+251,2904704,Buerarema_AMC,2915205,Itagibá,95.324,False
+252,2904704,Buerarema_AMC,2915304,Itagimirim,128.607,False
+253,2904704,Buerarema_AMC,2915700,Itamari,136.962,False
+254,2904704,Buerarema_AMC,2916302,Itapebi,112.908,False
+255,2904704,Buerarema_AMC,2916401,Itapetinga,106.624,False
+256,2904704,Buerarema_AMC,2917102,Itororó,84.065,False
+257,2904704,Buerarema_AMC,2917300,Ituberá_AMC,137.615,False
+258,2904704,Buerarema_AMC,2918308,Jitaúna,122.693,False
+259,2904704,Buerarema_AMC,2920700,Maraú,99.693,False
+260,2904704,Buerarema_AMC,2922706,Nova Canaã,92.621,False
+261,2904704,Buerarema_AMC,2925402,Potiraguá,92.623,False
+262,2904704,Buerarema_AMC,2932309,Ubatã,86.576,False
+263,2904803,Caatiba,2905602,Camacan,110.288,False
+264,2904803,Caatiba,2908002,Coaraci,98.98,False
+265,2904803,Caatiba,2910008,Dário Meira,81.426,False
+266,2904803,Caatiba,2911006,Floresta Azul,81.722,False
+267,2904803,Caatiba,2911501,Gongogi,124.171,False
+268,2904803,Caatiba,2912103,Ibicaraí,88.886,False
+269,2904803,Caatiba,2912905,Ibirataia,129.573,False
+270,2904803,Caatiba,2913903,Ipiaú,118.532,False
+271,2904803,Caatiba,2914802,Itabuna_AMC,123.397,False
+272,2904803,Caatiba,2915106,Itagi,99.086,False
+273,2904803,Caatiba,2915205,Itagibá,97.704,False
+274,2904803,Caatiba,2915502,Itajuípe,116.412,False
+275,2904803,Caatiba,2916203,Itapé,106.435,False
+276,2904803,Caatiba,2916609,Itapitanga,109.665,False
+277,2904803,Caatiba,2918001,Jequié,128.557,False
+278,2904803,Caatiba,2918308,Jitaúna,119.364,False
+279,2904803,Caatiba,2920908,Mascote,135.61,False
+280,2904803,Caatiba,2923902,Pau Brasil,98.275,False
+281,2904803,Caatiba,2925402,Potiraguá,90.657,False
+282,2904803,Caatiba,2932200,Ubaitaba,138.318,False
+283,2904803,Caatiba,2932309,Ubatã,127.605,False
+284,2904803,Caatiba,2932705,Uruçuca,127.851,False
+285,2904902,Cachoeira,2905404,Cairu,99.038,False
+286,2904902,Cachoeira,2909505,Cravolândia,123.344,False
+287,2904902,Cachoeira,2911204,Gandu_AMC,138.297,False
+288,2904902,Cachoeira,2917300,Ituberá_AMC,126.189,False
+289,2904902,Cachoeira,2918209,Jiquiriçá,98.782,False
+290,2904902,Cachoeira,2918803,Laje,80.17,False
+291,2904902,Cachoeira,2922409,Mutuípe,91.067,False
+292,2904902,Cachoeira,2922607,Nilo Peçanha,112.327,False
+293,2904902,Cachoeira,2931202,Taperoá,104.329,False
+294,2904902,Cachoeira,2931608,Teolândia,123.289,False
+295,2904902,Cachoeira,2932101,Ubaíra,106.412,False
+296,2904902,Cachoeira,2932903,Valença_AMC,85.807,False
+297,2905404,Cairu,2906501,Candeias,105.336,False
+298,2905404,Cairu,2907301,Castro Alves_Santo Antônio de Jesus_AMC,90.7,False
+299,2905404,Cairu,2908002,Coaraci,138.193,False
+300,2905404,Cairu,2909505,Cravolândia,82.835,False
+301,2905404,Cairu,2910008,Dário Meira,138.366,False
+302,2905404,Cairu,2911501,Gongogi,102.388,False
+303,2905404,Cairu,2912707,Ibirapitanga,82.753,False
+304,2905404,Cairu,2912905,Ibirataia,90.52,False
+305,2905404,Cairu,2913903,Ipiaú,101.925,False
+306,2905404,Cairu,2914901,Itacaré,87.359,False
+307,2905404,Cairu,2915106,Itagi,127.814,False
+308,2905404,Cairu,2915205,Itagibá,122.4,False
+309,2905404,Cairu,2915502,Itajuípe,136.018,False
+310,2905404,Cairu,2916609,Itapitanga,116.463,False
+311,2905404,Cairu,2916708,Itaquara,96.053,False
+312,2905404,Cairu,2917607,Jaguaquara_Wenceslau Guimarães_AMC,98.82,False
+313,2905404,Cairu,2918001,Jequié,118.948,False
+314,2905404,Cairu,2918308,Jitaúna,108.267,False
+315,2905404,Cairu,2921005,Mata de São João,133.099,False
+316,2905404,Cairu,2928604,Santo Amaro_AMC,110.337,False
+317,2905404,Cairu,2929206,São Francisco do Conde,104.302,False
+318,2905404,Cairu,2929503,São Sebastião do Passé,123.666,False
+319,2905404,Cairu,2930709,Simões Filho,104.223,False
+320,2905404,Cairu,2932200,Ubaitaba,94.681,False
+321,2905404,Cairu,2932309,Ubatã,94.229,False
+322,2905404,Cairu,2932705,Uruçuca,125.028,False
+323,2905602,Camacan,2908002,Coaraci,86.267,False
+324,2905602,Camacan,2910008,Dário Meira,118.276,False
+325,2905602,Camacan,2911501,Gongogi,121.149,False
+326,2905602,Camacan,2911808,Guaratinga,133.139,False
+327,2905602,Camacan,2912301,Ibicuí,82.56,False
+328,2905602,Camacan,2912707,Ibirapitanga,138.766,False
+329,2905602,Camacan,2913507,Iguaí,97.421,False
+330,2905602,Camacan,2913606,Ilhéus,83.83,False
+331,2905602,Camacan,2914901,Itacaré,136.54,False
+332,2905602,Camacan,2915205,Itagibá,131.31,False
+333,2905602,Camacan,2915502,Itajuípe,82.423,False
+334,2905602,Camacan,2915809,Itambé,123.948,False
+335,2905602,Camacan,2916401,Itapetinga,83.462,False
+336,2905602,Camacan,2916609,Itapitanga,110.964,False
+337,2905602,Camacan,2922706,Nova Canaã,98.512,False
+338,2905602,Camacan,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,122.835,False
+339,2905602,Camacan,2932200,Ubaitaba,124.299,False
+340,2905602,Camacan,2932309,Ubatã,133.686,False
+341,2905602,Camacan,2932705,Uruçuca,93.195,True
+342,2905800,Camamu_AMC,2907301,Castro Alves_Santo Antônio de Jesus_AMC,135.168,False
+343,2905800,Camamu_AMC,2908002,Coaraci,91.0,False
+344,2905800,Camamu_AMC,2909505,Cravolândia,99.123,False
+345,2905800,Camamu_AMC,2910008,Dário Meira,100.979,False
+346,2905800,Camamu_AMC,2910305,Elísio Medrado,119.005,False
+347,2905800,Camamu_AMC,2911006,Floresta Azul,118.095,False
+348,2905800,Camamu_AMC,2912103,Ibicaraí,114.176,False
+349,2905800,Camamu_AMC,2912301,Ibicuí,137.905,False
+350,2905800,Camamu_AMC,2913507,Iguaí,138.814,False
+351,2905800,Camamu_AMC,2913606,Ilhéus,94.632,False
+352,2905800,Camamu_AMC,2914802,Itabuna_AMC,95.594,False
+353,2905800,Camamu_AMC,2915106,Itagi,100.548,False
+354,2905800,Camamu_AMC,2915205,Itagibá,87.792,False
+355,2905800,Camamu_AMC,2915502,Itajuípe,86.518,False
+356,2905800,Camamu_AMC,2916203,Itapé,110.274,False
+357,2905800,Camamu_AMC,2916708,Itaquara,104.784,False
+358,2905800,Camamu_AMC,2917607,Jaguaquara_Wenceslau Guimarães_AMC,103.024,False
+359,2905800,Camamu_AMC,2917805,Jaguaripe,94.541,False
+360,2905800,Camamu_AMC,2918001,Jequié,105.996,False
+361,2905800,Camamu_AMC,2918209,Jiquiriçá,90.247,False
+362,2905800,Camamu_AMC,2918308,Jitaúna,85.389,False
+363,2905800,Camamu_AMC,2918803,Laje,91.92,False
+364,2905800,Camamu_AMC,2922201,Muniz Ferreira,102.967,False
+365,2905800,Camamu_AMC,2922409,Mutuípe,89.578,False
+366,2905800,Camamu_AMC,2922508,Nazaré,101.913,False
+367,2905800,Camamu_AMC,2927804,Santa Cruz da Vitória,136.344,False
+368,2905800,Camamu_AMC,2929404,São Miguel das Matas,106.122,False
+369,2905800,Camamu_AMC,2932101,Ubaíra,95.329,False
+370,2906303,Canavieiras_AMC,2908002,Coaraci,131.595,False
+371,2906303,Canavieiras_AMC,2910909,Firmino Alves,129.615,False
+372,2906303,Canavieiras_AMC,2911006,Floresta Azul,117.321,False
+373,2906303,Canavieiras_AMC,2911808,Guaratinga,134.773,False
+374,2906303,Canavieiras_AMC,2912103,Ibicaraí,113.269,False
+375,2906303,Canavieiras_AMC,2913606,Ilhéus,97.787,False
+376,2906303,Canavieiras_AMC,2914802,Itabuna_AMC,103.921,False
+377,2906303,Canavieiras_AMC,2915304,Itagimirim,84.239,False
+378,2906303,Canavieiras_AMC,2915403,Itaju do Colônia,102.294,False
+379,2906303,Canavieiras_AMC,2915502,Itajuípe,118.692,False
+380,2906303,Canavieiras_AMC,2916203,Itapé,100.491,False
+381,2906303,Canavieiras_AMC,2917102,Itororó,135.149,False
+382,2906303,Canavieiras_AMC,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,86.17,False
+383,2906303,Canavieiras_AMC,2925402,Potiraguá,98.34,False
+384,2906303,Canavieiras_AMC,2927804,Santa Cruz da Vitória,121.101,False
+385,2906303,Canavieiras_AMC,2932705,Uruçuca,124.275,False
+386,2906501,Candeias,2907301,Castro Alves_Santo Antônio de Jesus_AMC,94.934,False
+387,2906501,Candeias,2910305,Elísio Medrado,108.788,False
+388,2906501,Candeias,2917300,Ituberá_AMC,133.284,False
+389,2906501,Candeias,2918209,Jiquiriçá,128.352,False
+390,2906501,Candeias,2918803,Laje,108.897,False
+391,2906501,Candeias,2922409,Mutuípe,120.036,False
+392,2906501,Candeias,2922607,Nilo Peçanha,119.584,False
+393,2906501,Candeias,2929404,São Miguel das Matas,106.289,False
+394,2906501,Candeias,2931202,Taperoá,112.323,False
+395,2906501,Candeias,2932101,Ubaíra,137.49,False
+396,2906501,Candeias,2932903,Valença_AMC,95.504,False
+397,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2911204,Gandu_AMC,109.251,False
+398,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2915700,Itamari,116.262,False
+399,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2916708,Itaquara,94.038,False
+400,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2917300,Ituberá_AMC,111.061,False
+401,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2917607,Jaguaquara_Wenceslau Guimarães_AMC,102.8,False
+402,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2921005,Mata de São João,123.547,False
+403,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2922607,Nilo Peçanha,99.592,False
+404,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2928604,Santo Amaro_AMC,80.006,False
+405,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2929206,São Francisco do Conde,81.783,False
+406,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2929503,São Sebastião do Passé,104.163,False
+407,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2930709,Simões Filho,110.03,False
+408,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2931202,Taperoá,92.484,False
+409,2907301,Castro Alves_Santo Antônio de Jesus_AMC,2931608,Teolândia,92.244,False
+410,2908002,Coaraci,2911204,Gandu_AMC,99.179,False
+411,2908002,Coaraci,2915700,Itamari,96.007,False
+412,2908002,Coaraci,2915809,Itambé,133.663,False
+413,2908002,Coaraci,2916401,Itapetinga,100.596,False
+414,2908002,Coaraci,2916708,Itaquara,138.061,False
+415,2908002,Coaraci,2917300,Ituberá_AMC,110.039,False
+416,2908002,Coaraci,2917607,Jaguaquara_Wenceslau Guimarães_AMC,130.675,False
+417,2908002,Coaraci,2918001,Jequié,104.14,False
+418,2908002,Coaraci,2920700,Maraú,82.983,False
+419,2908002,Coaraci,2920908,Mascote,105.101,False
+420,2908002,Coaraci,2922607,Nilo Peçanha,123.989,False
+421,2908002,Coaraci,2923902,Pau Brasil,91.27,False
+422,2908002,Coaraci,2925402,Potiraguá,110.994,False
+423,2908002,Coaraci,2931202,Taperoá,131.684,False
+424,2908002,Coaraci,2931608,Teolândia,116.147,False
+425,2908002,Coaraci,2932507,Una_AMC,87.785,False
+426,2909505,Cravolândia,2910008,Dário Meira,118.857,False
+427,2909505,Cravolândia,2911501,Gongogi,112.813,False
+428,2909505,Cravolândia,2912707,Ibirapitanga,100.77,False
+429,2909505,Cravolândia,2912905,Ibirataia,80.49,False
+430,2909505,Cravolândia,2913903,Ipiaú,85.454,False
+431,2909505,Cravolândia,2914901,Itacaré,134.273,False
+432,2909505,Cravolândia,2915106,Itagi,92.258,False
+433,2909505,Cravolândia,2915205,Itagibá,102.458,False
+434,2909505,Cravolândia,2916609,Itapitanga,120.123,False
+435,2909505,Cravolândia,2917300,Ituberá_AMC,81.621,False
+436,2909505,Cravolândia,2917805,Jaguaripe,101.457,False
+437,2909505,Cravolândia,2920700,Maraú,118.795,False
+438,2909505,Cravolândia,2922201,Muniz Ferreira,83.817,False
+439,2909505,Cravolândia,2922508,Nazaré,92.744,False
+440,2909505,Cravolândia,2932200,Ubaitaba,117.156,False
+441,2909505,Cravolândia,2932309,Ubatã,99.175,False
+442,2910008,Dário Meira,2911204,Gandu_AMC,88.13,False
+443,2910008,Dário Meira,2913606,Ilhéus,100.928,False
+444,2910008,Dário Meira,2914901,Itacaré,98.939,False
+445,2910008,Dário Meira,2915403,Itaju do Colônia,81.178,False
+446,2910008,Dário Meira,2915809,Itambé,119.802,False
+447,2910008,Dário Meira,2916401,Itapetinga,98.509,False
+448,2910008,Dário Meira,2916708,Itaquara,108.165,False
+449,2910008,Dário Meira,2917300,Ituberá_AMC,112.106,False
+450,2910008,Dário Meira,2917607,Jaguaquara_Wenceslau Guimarães_AMC,99.587,False
+451,2910008,Dário Meira,2918209,Jiquiriçá,133.24,False
+452,2910008,Dário Meira,2920700,Maraú,102.039,False
+453,2910008,Dário Meira,2922409,Mutuípe,138.958,False
+454,2910008,Dário Meira,2922607,Nilo Peçanha,124.549,False
+455,2910008,Dário Meira,2923902,Pau Brasil,117.745,False
+456,2910008,Dário Meira,2925402,Potiraguá,129.68,False
+457,2910008,Dário Meira,2931202,Taperoá,131.03,False
+458,2910008,Dário Meira,2931608,Teolândia,102.643,False
+459,2910008,Dário Meira,2932101,Ubaíra,129.939,False
+460,2910008,Dário Meira,2932507,Una_AMC,129.96,False
+461,2910305,Elísio Medrado,2911204,Gandu_AMC,88.911,False
+462,2910305,Elísio Medrado,2912707,Ibirapitanga,136.183,False
+463,2910305,Elísio Medrado,2912905,Ibirataia,124.958,False
+464,2910305,Elísio Medrado,2913903,Ipiaú,132.717,False
+465,2910305,Elísio Medrado,2915700,Itamari,94.221,False
+466,2910305,Elísio Medrado,2917300,Ituberá_AMC,95.414,False
+467,2910305,Elísio Medrado,2917607,Jaguaquara_Wenceslau Guimarães_AMC,80.344,False
+468,2910305,Elísio Medrado,2918001,Jequié,117.751,False
+469,2910305,Elísio Medrado,2918308,Jitaúna,125.325,False
+470,2910305,Elísio Medrado,2920700,Maraú,139.583,False
+471,2910305,Elísio Medrado,2921005,Mata de São João,138.774,False
+472,2910305,Elísio Medrado,2922607,Nilo Peçanha,85.54,False
+473,2910305,Elísio Medrado,2928604,Santo Amaro_AMC,97.053,False
+474,2910305,Elísio Medrado,2929206,São Francisco do Conde,97.28,False
+475,2910305,Elísio Medrado,2929503,São Sebastião do Passé,120.47,False
+476,2910305,Elísio Medrado,2930709,Simões Filho,121.353,False
+477,2910305,Elísio Medrado,2932309,Ubatã,139.922,False
+478,2910909,Firmino Alves,2911501,Gongogi,88.357,False
+479,2910909,Firmino Alves,2912707,Ibirapitanga,107.986,False
+480,2910909,Firmino Alves,2912905,Ibirataia,105.98,False
+481,2910909,Firmino Alves,2913606,Ilhéus,97.094,False
+482,2910909,Firmino Alves,2913903,Ipiaú,97.332,False
+483,2910909,Firmino Alves,2914901,Itacaré,126.909,False
+484,2910909,Firmino Alves,2915106,Itagi,91.291,False
+485,2910909,Firmino Alves,2915304,Itagimirim,126.261,False
+486,2910909,Firmino Alves,2915700,Itamari,135.79,False
+487,2910909,Firmino Alves,2915809,Itambé,80.98,False
+488,2910909,Firmino Alves,2916302,Itapebi,115.688,False
+489,2910909,Firmino Alves,2918001,Jequié,126.376,False
+490,2910909,Firmino Alves,2918308,Jitaúna,107.287,False
+491,2910909,Firmino Alves,2920700,Maraú,138.256,False
+492,2910909,Firmino Alves,2920908,Mascote,92.376,False
+493,2910909,Firmino Alves,2932200,Ubaitaba,99.423,False
+494,2910909,Firmino Alves,2932309,Ubatã,96.351,False
+495,2910909,Firmino Alves,2932507,Una_AMC,97.239,False
+496,2910909,Firmino Alves,2932705,Uruçuca,81.213,False
+497,2911006,Floresta Azul,2911204,Gandu_AMC,125.352,False
+498,2911006,Floresta Azul,2912707,Ibirapitanga,82.871,False
+499,2911006,Floresta Azul,2912905,Ibirataia,88.371,False
+500,2911006,Floresta Azul,2913903,Ipiaú,82.334,False
+501,2911006,Floresta Azul,2914901,Itacaré,96.224,False
+502,2911006,Floresta Azul,2915106,Itagi,86.512,False
+503,2911006,Floresta Azul,2915304,Itagimirim,134.962,False
+504,2911006,Floresta Azul,2915700,Itamari,120.048,False
+505,2911006,Floresta Azul,2915809,Itambé,112.756,False
+506,2911006,Floresta Azul,2916302,Itapebi,121.594,False
+507,2911006,Floresta Azul,2917300,Ituberá_AMC,137.352,False
+508,2911006,Floresta Azul,2918001,Jequié,121.153,False
+509,2911006,Floresta Azul,2918308,Jitaúna,97.482,False
+510,2911006,Floresta Azul,2920700,Maraú,108.938,False
+511,2911006,Floresta Azul,2920908,Mascote,85.564,False
+512,2911006,Floresta Azul,2925402,Potiraguá,83.905,False
+513,2911204,Gandu_AMC,2912103,Ibicaraí,123.875,False
+514,2911204,Gandu_AMC,2912301,Ibicuí,133.748,False
+515,2911204,Gandu_AMC,2913507,Iguaí,129.744,False
+516,2911204,Gandu_AMC,2913606,Ilhéus,124.891,False
+517,2911204,Gandu_AMC,2914802,Itabuna_AMC,117.382,False
+518,2911204,Gandu_AMC,2915502,Itajuípe,104.035,False
+519,2911204,Gandu_AMC,2916203,Itapé,126.642,False
+520,2911204,Gandu_AMC,2917805,Jaguaripe,93.893,False
+521,2911204,Gandu_AMC,2922201,Muniz Ferreira,90.329,False
+522,2911204,Gandu_AMC,2922508,Nazaré,94.074,False
+523,2911204,Gandu_AMC,2922706,Nova Canaã,136.528,False
+524,2911204,Gandu_AMC,2927804,Santa Cruz da Vitória,139.76,False
+525,2911204,Gandu_AMC,2932705,Uruçuca,96.475,False
+526,2911501,Gongogi,2912301,Ibicuí,80.62,False
+527,2911501,Gongogi,2913507,Iguaí,82.201,False
+528,2911501,Gongogi,2915403,Itaju do Colônia,94.617,False
+529,2911501,Gongogi,2916401,Itapetinga,132.574,False
+530,2911501,Gongogi,2916708,Itaquara,109.037,False
+531,2911501,Gongogi,2917102,Itororó,108.682,False
+532,2911501,Gongogi,2917607,Jaguaquara_Wenceslau Guimarães_AMC,102.811,False
+533,2911501,Gongogi,2918001,Jequié,84.394,False
+534,2911501,Gongogi,2918209,Jiquiriçá,117.538,False
+535,2911501,Gongogi,2918803,Laje,127.59,False
+536,2911501,Gongogi,2920908,Mascote,137.797,False
+537,2911501,Gongogi,2922409,Mutuípe,120.786,False
+538,2911501,Gongogi,2922607,Nilo Peçanha,88.136,False
+539,2911501,Gongogi,2922706,Nova Canaã,89.609,False
+540,2911501,Gongogi,2923902,Pau Brasil,127.312,False
+541,2911501,Gongogi,2927804,Santa Cruz da Vitória,80.275,False
+542,2911501,Gongogi,2931202,Taperoá,95.707,False
+543,2911501,Gongogi,2931608,Teolândia,80.777,False
+544,2911501,Gongogi,2932101,Ubaíra,117.89,False
+545,2911501,Gongogi,2932507,Una_AMC,114.27,False
+546,2911501,Gongogi,2932903,Valença_AMC,113.693,False
+547,2911808,Guaratinga,2916005,Itanhém,87.19,False
+548,2911808,Guaratinga,2920908,Mascote,125.176,False
+549,2911808,Guaratinga,2923902,Pau Brasil,125.492,False
+550,2911808,Guaratinga,2925402,Potiraguá,109.76,False
+551,2911808,Guaratinga,2925501,Prado_AMC,102.967,False
+552,2912103,Ibicaraí,2912707,Ibirapitanga,80.021,False
+553,2912103,Ibicaraí,2912905,Ibirataia,88.004,False
+554,2912103,Ibicaraí,2913903,Ipiaú,82.819,False
+555,2912103,Ibicaraí,2914901,Itacaré,90.658,False
+556,2912103,Ibicaraí,2915106,Itagi,89.427,False
+557,2912103,Ibicaraí,2915304,Itagimirim,135.452,False
+558,2912103,Ibicaraí,2915700,Itamari,119.87,False
+559,2912103,Ibicaraí,2915809,Itambé,119.624,False
+560,2912103,Ibicaraí,2916302,Itapebi,121.564,False
+561,2912103,Ibicaraí,2916401,Itapetinga,82.797,False
+562,2912103,Ibicaraí,2917300,Ituberá_AMC,134.134,False
+563,2912103,Ibicaraí,2918001,Jequié,123.562,False
+564,2912103,Ibicaraí,2918308,Jitaúna,99.087,False
+565,2912103,Ibicaraí,2920700,Maraú,104.083,False
+566,2912103,Ibicaraí,2920908,Mascote,83.117,False
+567,2912103,Ibicaraí,2925402,Potiraguá,86.594,False
+568,2912301,Ibicuí,2912707,Ibirapitanga,99.807,False
+569,2912301,Ibicuí,2912905,Ibirataia,93.896,False
+570,2912301,Ibicuí,2913606,Ilhéus,101.536,False
+571,2912301,Ibicuí,2913903,Ipiaú,84.428,False
+572,2912301,Ibicuí,2914901,Itacaré,123.811,False
+573,2912301,Ibicuí,2915700,Itamari,122.513,False
+574,2912301,Ibicuí,2915809,Itambé,81.94,False
+575,2912301,Ibicuí,2916302,Itapebi,132.23,False
+576,2912301,Ibicuí,2918001,Jequié,110.516,False
+577,2912301,Ibicuí,2918308,Jitaúna,92.566,False
+578,2912301,Ibicuí,2920700,Maraú,133.134,False
+579,2912301,Ibicuí,2920908,Mascote,107.766,False
+580,2912301,Ibicuí,2925402,Potiraguá,83.976,False
+581,2912301,Ibicuí,2932200,Ubaitaba,93.433,False
+582,2912301,Ibicuí,2932309,Ubatã,86.733,False
+583,2912301,Ibicuí,2932507,Una_AMC,109.219,False
+584,2912301,Ibicuí,2932705,Uruçuca,80.49,False
+585,2912707,Ibirapitanga,2913507,Iguaí,100.41,False
+586,2912707,Ibirapitanga,2915403,Itaju do Colônia,113.908,False
+587,2912707,Ibirapitanga,2916203,Itapé,80.112,False
+588,2912707,Ibirapitanga,2916708,Itaquara,99.749,False
+589,2912707,Ibirapitanga,2917102,Itororó,128.239,False
+590,2912707,Ibirapitanga,2917607,Jaguaquara_Wenceslau Guimarães_AMC,94.786,False
+591,2912707,Ibirapitanga,2917805,Jaguaripe,127.761,False
+592,2912707,Ibirapitanga,2918001,Jequié,83.845,False
+593,2912707,Ibirapitanga,2918209,Jiquiriçá,102.072,False
+594,2912707,Ibirapitanga,2918803,Laje,110.476,False
+595,2912707,Ibirapitanga,2922201,Muniz Ferreira,131.122,False
+596,2912707,Ibirapitanga,2922409,Mutuípe,104.499,False
+597,2912707,Ibirapitanga,2922508,Nazaré,132.354,False
+598,2912707,Ibirapitanga,2922706,Nova Canaã,107.789,False
+599,2912707,Ibirapitanga,2927804,Santa Cruz da Vitória,99.937,False
+600,2912707,Ibirapitanga,2929404,São Miguel das Matas,124.382,False
+601,2912707,Ibirapitanga,2932101,Ubaíra,103.585,False
+602,2912707,Ibirapitanga,2932507,Una_AMC,127.499,False
+603,2912707,Ibirapitanga,2932903,Valença_AMC,94.227,False
+604,2912905,Ibirataia,2913507,Iguaí,89.899,False
+605,2912905,Ibirataia,2913606,Ilhéus,103.293,False
+606,2912905,Ibirataia,2914802,Itabuna_AMC,89.285,False
+607,2912905,Ibirataia,2915403,Itaju do Colônia,118.976,False
+608,2912905,Ibirataia,2916203,Itapé,94.176,False
+609,2912905,Ibirataia,2917102,Itororó,124.317,False
+610,2912905,Ibirataia,2917805,Jaguaripe,132.961,False
+611,2912905,Ibirataia,2918209,Jiquiriçá,89.1,False
+612,2912905,Ibirataia,2918803,Laje,102.151,False
+613,2912905,Ibirataia,2922201,Muniz Ferreira,130.252,False
+614,2912905,Ibirataia,2922409,Mutuípe,93.734,False
+615,2912905,Ibirataia,2922508,Nazaré,133.919,False
+616,2912905,Ibirataia,2922706,Nova Canaã,96.765,False
+617,2912905,Ibirataia,2927804,Santa Cruz da Vitória,101.131,False
+618,2912905,Ibirataia,2929404,São Miguel das Matas,114.759,False
+619,2912905,Ibirataia,2931202,Taperoá,83.115,False
+620,2912905,Ibirataia,2932101,Ubaíra,87.758,False
+621,2912905,Ibirataia,2932903,Valença_AMC,98.774,False
+622,2913507,Iguaí,2913606,Ilhéus,112.386,False
+623,2913507,Iguaí,2914802,Itabuna_AMC,87.403,False
+624,2913507,Iguaí,2914901,Itacaré,128.865,False
+625,2913507,Iguaí,2915700,Itamari,116.369,False
+626,2913507,Iguaí,2917607,Jaguaquara_Wenceslau Guimarães_AMC,136.543,False
+627,2913507,Iguaí,2918001,Jequié,99.792,False
+628,2913507,Iguaí,2918308,Jitaúna,84.427,False
+629,2913507,Iguaí,2920700,Maraú,136.254,False
+630,2913507,Iguaí,2920908,Mascote,122.685,False
+631,2913507,Iguaí,2923902,Pau Brasil,91.4,False
+632,2913507,Iguaí,2925402,Potiraguá,96.222,False
+633,2913507,Iguaí,2932200,Ubaitaba,96.411,False
+634,2913507,Iguaí,2932309,Ubatã,86.04,False
+635,2913507,Iguaí,2932507,Una_AMC,123.594,False
+636,2913507,Iguaí,2932705,Uruçuca,88.28,False
+637,2913606,Ilhéus,2913903,Ipiaú,104.909,False
+638,2913606,Ilhéus,2915106,Itagi,125.363,False
+639,2913606,Ilhéus,2915205,Itagibá,103.138,False
+640,2913606,Ilhéus,2915403,Itaju do Colônia,82.692,False
+641,2913606,Ilhéus,2915700,Itamari,131.559,False
+642,2913606,Ilhéus,2916302,Itapebi,138.85,False
+643,2913606,Ilhéus,2916401,Itapetinga,138.818,False
+644,2913606,Ilhéus,2917102,Itororó,115.492,False
+645,2913606,Ilhéus,2917300,Ituberá_AMC,118.691,False
+646,2913606,Ilhéus,2918308,Jitaúna,125.829,False
+647,2913606,Ilhéus,2920908,Mascote,88.603,False
+648,2913606,Ilhéus,2922607,Nilo Peçanha,131.733,False
+649,2913606,Ilhéus,2922706,Nova Canaã,118.368,False
+650,2913606,Ilhéus,2923902,Pau Brasil,97.818,False
+651,2913606,Ilhéus,2925402,Potiraguá,124.931,False
+652,2913606,Ilhéus,2927804,Santa Cruz da Vitória,84.533,False
+653,2913606,Ilhéus,2931202,Taperoá,139.638,False
+654,2913606,Ilhéus,2932309,Ubatã,82.609,False
+655,2913903,Ipiaú,2914802,Itabuna_AMC,88.517,False
+656,2913903,Ipiaú,2914901,Itacaré,81.425,False
+657,2913903,Ipiaú,2915403,Itaju do Colônia,112.198,False
+658,2913903,Ipiaú,2916203,Itapé,91.039,False
+659,2913903,Ipiaú,2916401,Itapetinga,136.158,False
+660,2913903,Ipiaú,2917102,Itororó,114.984,False
+661,2913903,Ipiaú,2918209,Jiquiriçá,96.786,False
+662,2913903,Ipiaú,2918803,Laje,110.971,False
+663,2913903,Ipiaú,2922409,Mutuípe,102.012,False
+664,2913903,Ipiaú,2922607,Nilo Peçanha,88.514,False
+665,2913903,Ipiaú,2922706,Nova Canaã,86.167,False
+666,2913903,Ipiaú,2927804,Santa Cruz da Vitória,93.459,False
+667,2913903,Ipiaú,2929404,São Miguel das Matas,123.087,False
+668,2913903,Ipiaú,2931202,Taperoá,94.502,False
+669,2913903,Ipiaú,2932101,Ubaíra,94.476,False
+670,2913903,Ipiaú,2932903,Valença_AMC,109.875,False
+671,2914802,Itabuna_AMC,2915106,Itagi,105.151,False
+672,2914802,Itabuna_AMC,2915205,Itagibá,83.055,False
+673,2914802,Itabuna_AMC,2915700,Itamari,119.887,False
+674,2914802,Itabuna_AMC,2916302,Itapebi,132.058,False
+675,2914802,Itabuna_AMC,2916401,Itapetinga,116.149,False
+676,2914802,Itabuna_AMC,2917102,Itororó,92.234,False
+677,2914802,Itabuna_AMC,2917300,Ituberá_AMC,118.414,False
+678,2914802,Itabuna_AMC,2918001,Jequié,135.404,False
+679,2914802,Itabuna_AMC,2918308,Jitaúna,108.531,False
+680,2914802,Itabuna_AMC,2920700,Maraú,80.866,False
+681,2914802,Itabuna_AMC,2920908,Mascote,84.859,False
+682,2914802,Itabuna_AMC,2922607,Nilo Peçanha,132.218,False
+683,2914802,Itabuna_AMC,2922706,Nova Canaã,93.389,False
+684,2914802,Itabuna_AMC,2923902,Pau Brasil,83.996,False
+685,2914802,Itabuna_AMC,2925402,Potiraguá,109.273,False
+686,2914802,Itabuna_AMC,2931608,Teolândia,134.394,False
+687,2914901,Itacaré,2915106,Itagi,110.239,False
+688,2914901,Itacaré,2915205,Itagibá,91.375,False
+689,2914901,Itacaré,2915403,Itaju do Colônia,123.411,False
+690,2914901,Itacaré,2915700,Itamari,92.367,False
+691,2914901,Itacaré,2916203,Itapé,81.642,False
+692,2914901,Itacaré,2916708,Itaquara,136.972,False
+693,2914901,Itacaré,2917607,Jaguaquara_Wenceslau Guimarães_AMC,133.45,False
+694,2914901,Itacaré,2917805,Jaguaripe,129.645,False
+695,2914901,Itacaré,2918001,Jequié,126.67,False
+696,2914901,Itacaré,2918209,Jiquiriçá,128.499,False
+697,2914901,Itacaré,2918308,Jitaúna,101.316,False
+698,2914901,Itacaré,2918803,Laje,131.188,False
+699,2914901,Itacaré,2922409,Mutuípe,128.423,False
+700,2914901,Itacaré,2922508,Nazaré,138.859,False
+701,2914901,Itacaré,2922706,Nova Canaã,136.146,False
+702,2914901,Itacaré,2927804,Santa Cruz da Vitória,116.017,False
+703,2914901,Itacaré,2931202,Taperoá,83.345,False
+704,2914901,Itacaré,2931608,Teolândia,92.564,False
+705,2914901,Itacaré,2932101,Ubaíra,132.724,False
+706,2914901,Itacaré,2932507,Una_AMC,111.062,False
+707,2914901,Itacaré,2932903,Valença_AMC,101.195,False
+708,2915106,Itagi,2915403,Itaju do Colônia,112.16,False
+709,2915106,Itagi,2915502,Itajuípe,89.832,False
+710,2915106,Itagi,2915809,Itambé,136.839,False
+711,2915106,Itagi,2916203,Itapé,102.352,False
+712,2915106,Itagi,2916401,Itapetinga,122.796,False
+713,2915106,Itagi,2917102,Itororó,105.116,False
+714,2915106,Itagi,2917300,Ituberá_AMC,104.886,False
+715,2915106,Itagi,2918209,Jiquiriçá,110.181,False
+716,2915106,Itagi,2918803,Laje,127.114,False
+717,2915106,Itagi,2920700,Maraú,107.754,False
+718,2915106,Itagi,2922409,Mutuípe,116.863,False
+719,2915106,Itagi,2922607,Nilo Peçanha,115.202,False
+720,2915106,Itagi,2927804,Santa Cruz da Vitória,91.406,False
+721,2915106,Itagi,2929404,São Miguel das Matas,137.394,False
+722,2915106,Itagi,2931202,Taperoá,120.369,False
+723,2915106,Itagi,2931608,Teolândia,85.13,False
+724,2915106,Itagi,2932101,Ubaíra,105.333,False
+725,2915106,Itagi,2932705,Uruçuca,91.943,False
+726,2915106,Itagi,2932903,Valença_AMC,134.042,False
+727,2915205,Itagibá,2915403,Itaju do Colônia,95.803,False
+728,2915205,Itagibá,2915809,Itambé,136.137,False
+729,2915205,Itagibá,2916203,Itapé,81.238,False
+730,2915205,Itagibá,2916401,Itapetinga,115.7,False
+731,2915205,Itagibá,2916708,Itaquara,92.632,False
+732,2915205,Itagibá,2917102,Itororó,95.126,False
+733,2915205,Itagibá,2917300,Ituberá_AMC,96.81,False
+734,2915205,Itagibá,2917607,Jaguaquara_Wenceslau Guimarães_AMC,84.341,False
+735,2915205,Itagibá,2918209,Jiquiriçá,116.154,False
+736,2915205,Itagibá,2918803,Laje,131.1,False
+737,2915205,Itagibá,2920700,Maraú,91.525,False
+738,2915205,Itagibá,2922409,Mutuípe,121.8,False
+739,2915205,Itagibá,2922607,Nilo Peçanha,108.794,False
+740,2915205,Itagibá,2923902,Pau Brasil,132.2,False
+741,2915205,Itagibá,2931202,Taperoá,115.008,False
+742,2915205,Itagibá,2931608,Teolândia,85.521,False
+743,2915205,Itagibá,2932101,Ubaíra,113.05,False
+744,2915205,Itagibá,2932507,Una_AMC,138.217,False
+745,2915205,Itagibá,2932903,Valença_AMC,130.648,False
+746,2915304,Itagimirim,2915403,Itaju do Colônia,105.324,False
+747,2915304,Itagimirim,2915601,Itamaraju_AMC,106.072,False
+748,2915304,Itagimirim,2916203,Itapé,133.707,False
+749,2915304,Itagimirim,2916401,Itapetinga,114.861,False
+750,2915304,Itagimirim,2917102,Itororó,118.167,False
+751,2915304,Itagimirim,2927804,Santa Cruz da Vitória,125.517,False
+752,2915304,Itagimirim,2932507,Una_AMC,105.963,False
+753,2915403,Itaju do Colônia,2915809,Itambé,97.757,False
+754,2915403,Itaju do Colônia,2916302,Itapebi,92.974,False
+755,2915403,Itaju do Colônia,2916609,Itapitanga,81.856,False
+756,2915403,Itaju do Colônia,2918308,Jitaúna,125.627,False
+757,2915403,Itaju do Colônia,2920700,Maraú,137.774,False
+758,2915403,Itaju do Colônia,2932200,Ubaitaba,102.066,False
+759,2915403,Itaju do Colônia,2932309,Ubatã,105.331,False
+760,2915502,Itajuípe,2915700,Itamari,105.195,False
+761,2915502,Itajuípe,2916401,Itapetinga,113.566,False
+762,2915502,Itajuípe,2917102,Itororó,89.048,False
+763,2915502,Itajuípe,2917300,Ituberá_AMC,108.21,False
+764,2915502,Itajuípe,2918001,Jequié,119.839,False
+765,2915502,Itajuípe,2918308,Jitaúna,92.971,False
+766,2915502,Itajuípe,2920908,Mascote,97.137,False
+767,2915502,Itajuípe,2922607,Nilo Peçanha,122.188,False
+768,2915502,Itajuípe,2922706,Nova Canaã,84.44,False
+769,2915502,Itajuípe,2923902,Pau Brasil,91.106,False
+770,2915502,Itajuípe,2925402,Potiraguá,114.402,False
+771,2915502,Itajuípe,2931202,Taperoá,130.137,False
+772,2915502,Itajuípe,2931608,Teolândia,121.141,False
+773,2915601,Itamaraju_AMC,2916005,Itanhém,86.539,False
+774,2915601,Itamaraju_AMC,2916302,Itapebi,119.799,False
+775,2915601,Itamaraju_AMC,2922003,Mucuri,114.822,False
+776,2915601,Itamaraju_AMC,2923001,Nova Viçosa,96.219,False
+777,2915601,Itamaraju_AMC,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,83.246,False
+778,2915700,Itamari,2916203,Itapé,125.879,False
+779,2915700,Itamari,2917805,Jaguaripe,112.535,False
+780,2915700,Itamari,2920700,Maraú,80.527,False
+781,2915700,Itamari,2922201,Muniz Ferreira,105.136,False
+782,2915700,Itamari,2922508,Nazaré,110.486,False
+783,2915700,Itamari,2922706,Nova Canaã,122.653,False
+784,2915700,Itamari,2927804,Santa Cruz da Vitória,131.931,False
+785,2915700,Itamari,2929404,São Miguel das Matas,84.839,False
+786,2915700,Itamari,2932705,Uruçuca,100.138,False
+787,2915809,Itambé,2916203,Itapé,135.631,False
+788,2915809,Itambé,2923902,Pau Brasil,108.549,False
+789,2915809,Itambé,2925402,Potiraguá,91.17,False
+790,2915809,Itambé,2927804,Santa Cruz da Vitória,93.342,False
+791,2916005,Itanhém,2922003,Mucuri,130.894,False
+792,2916005,Itanhém,2923001,Nova Viçosa,130.851,False
+793,2916005,Itanhém,2925501,Prado_AMC,120.913,False
+794,2916203,Itapé,2916302,Itapebi,118.695,False
+795,2916203,Itapé,2916401,Itapetinga,97.244,False
+796,2916203,Itapé,2917300,Ituberá_AMC,132.029,False
+797,2916203,Itapé,2918001,Jequié,135.136,False
+798,2916203,Itapé,2918308,Jitaúna,109.334,False
+799,2916203,Itapé,2920700,Maraú,97.345,False
+800,2916203,Itapé,2925402,Potiraguá,91.409,False
+801,2916302,Itapebi,2916401,Itapetinga,109.803,False
+802,2916302,Itapebi,2917102,Itororó,109.842,False
+803,2916302,Itapebi,2927804,Santa Cruz da Vitória,113.687,False
+804,2916302,Itapebi,2932507,Una_AMC,89.484,False
+805,2916401,Itapetinga,2916609,Itapitanga,117.911,False
+806,2916401,Itapetinga,2920908,Mascote,107.383,False
+807,2916401,Itapetinga,2932309,Ubatã,139.294,False
+808,2916401,Itapetinga,2932507,Una_AMC,126.155,False
+809,2916401,Itapetinga,2932705,Uruçuca,126.239,False
+810,2916609,Itapitanga,2916708,Itaquara,114.348,False
+811,2916609,Itapitanga,2917102,Itororó,94.124,False
+812,2916609,Itapitanga,2917300,Ituberá_AMC,88.498,False
+813,2916609,Itapitanga,2917607,Jaguaquara_Wenceslau Guimarães_AMC,107.31,False
+814,2916609,Itapitanga,2918001,Jequié,83.887,False
+815,2916609,Itapitanga,2918209,Jiquiriçá,127.445,False
+816,2916609,Itapitanga,2918803,Laje,138.805,False
+817,2916609,Itapitanga,2920908,Mascote,129.331,False
+818,2916609,Itapitanga,2922409,Mutuípe,131.337,False
+819,2916609,Itapitanga,2922607,Nilo Peçanha,102.203,False
+820,2916609,Itapitanga,2923902,Pau Brasil,115.758,False
+821,2916609,Itapitanga,2925402,Potiraguá,134.489,False
+822,2916609,Itapitanga,2931202,Taperoá,109.644,False
+823,2916609,Itapitanga,2931608,Teolândia,91.629,False
+824,2916609,Itapitanga,2932101,Ubaíra,126.873,False
+825,2916609,Itapitanga,2932507,Una_AMC,109.254,False
+826,2916609,Itapitanga,2932903,Valença_AMC,127.406,False
+827,2916708,Itaquara,2917300,Ituberá_AMC,90.425,False
+828,2916708,Itaquara,2917805,Jaguaripe,118.307,False
+829,2916708,Itaquara,2920700,Maraú,123.232,False
+830,2916708,Itaquara,2922201,Muniz Ferreira,101.428,False
+831,2916708,Itaquara,2922508,Nazaré,110.174,False
+832,2916708,Itaquara,2922607,Nilo Peçanha,90.889,False
+833,2916708,Itaquara,2931202,Taperoá,90.576,False
+834,2916708,Itaquara,2932200,Ubaitaba,115.687,False
+835,2916708,Itaquara,2932309,Ubatã,95.362,False
+836,2916708,Itaquara,2932903,Valença_AMC,93.485,False
+837,2917102,Itororó,2918001,Jequié,139.329,False
+838,2917102,Itororó,2918308,Jitaúna,122.763,False
+839,2917102,Itororó,2920908,Mascote,96.055,False
+840,2917102,Itororó,2932200,Ubaitaba,120.095,False
+841,2917102,Itororó,2932309,Ubatã,116.073,False
+842,2917102,Itororó,2932507,Una_AMC,108.382,False
+843,2917102,Itororó,2932705,Uruçuca,101.675,False
+844,2917300,Ituberá_AMC,2917607,Jaguaquara_Wenceslau Guimarães_AMC,90.561,False
+845,2917300,Ituberá_AMC,2918001,Jequié,102.084,False
+846,2917300,Ituberá_AMC,2918308,Jitaúna,86.671,False
+847,2917300,Ituberá_AMC,2928604,Santo Amaro_AMC,138.44,False
+848,2917300,Ituberá_AMC,2929206,São Francisco do Conde,132.457,False
+849,2917300,Ituberá_AMC,2929404,São Miguel das Matas,82.444,False
+850,2917300,Ituberá_AMC,2930709,Simões Filho,131.19,False
+851,2917300,Ituberá_AMC,2932705,Uruçuca,97.538,False
+852,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2917805,Jaguaripe,123.942,False
+853,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2920700,Maraú,120.668,False
+854,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2922201,Muniz Ferreira,108.252,False
+855,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2922508,Nazaré,116.625,False
+856,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2922607,Nilo Peçanha,92.426,False
+857,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2931202,Taperoá,92.896,False
+858,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2932200,Ubaitaba,110.388,False
+859,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2932309,Ubatã,89.231,False
+860,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2932705,Uruçuca,139.265,False
+861,2917607,Jaguaquara_Wenceslau Guimarães_AMC,2932903,Valença_AMC,97.474,False
+862,2917805,Jaguaripe,2920700,Maraú,110.581,False
+863,2917805,Jaguaripe,2921005,Mata de São João,90.524,False
+864,2917805,Jaguaripe,2931608,Teolândia,82.698,False
+865,2917805,Jaguaripe,2932101,Ubaíra,84.974,False
+866,2917805,Jaguaripe,2932200,Ubaitaba,139.724,False
+867,2917805,Jaguaripe,2932309,Ubatã,138.71,False
+868,2918001,Jequié,2918209,Jiquiriçá,85.467,False
+869,2918001,Jequié,2918803,Laje,104.237,False
+870,2918001,Jequié,2920700,Maraú,118.923,False
+871,2918001,Jequié,2922409,Mutuípe,93.195,False
+872,2918001,Jequié,2922607,Nilo Peçanha,108.809,False
+873,2918001,Jequié,2922706,Nova Canaã,104.228,False
+874,2918001,Jequié,2927804,Santa Cruz da Vitória,126.697,False
+875,2918001,Jequié,2929404,São Miguel das Matas,112.156,False
+876,2918001,Jequié,2931202,Taperoá,111.911,False
+877,2918001,Jequié,2932200,Ubaitaba,96.386,False
+878,2918001,Jequié,2932705,Uruçuca,119.432,False
+879,2918001,Jequié,2932903,Valença_AMC,121.633,False
+880,2918209,Jiquiriçá,2918308,Jitaúna,90.082,False
+881,2918209,Jiquiriçá,2920700,Maraú,110.904,False
+882,2918209,Jiquiriçá,2928604,Santo Amaro_AMC,121.754,False
+883,2918209,Jiquiriçá,2929206,São Francisco do Conde,119.812,False
+884,2918209,Jiquiriçá,2930709,Simões Filho,136.552,False
+885,2918209,Jiquiriçá,2932200,Ubaitaba,118.309,False
+886,2918209,Jiquiriçá,2932309,Ubatã,104.627,False
+887,2918308,Jitaúna,2918803,Laje,106.669,False
+888,2918308,Jitaúna,2920700,Maraú,95.581,False
+889,2918308,Jitaúna,2922201,Muniz Ferreira,139.734,False
+890,2918308,Jitaúna,2922409,Mutuípe,96.555,False
+891,2918308,Jitaúna,2922607,Nilo Peçanha,96.115,False
+892,2918308,Jitaúna,2922706,Nova Canaã,90.165,False
+893,2918308,Jitaúna,2927804,Santa Cruz da Vitória,105.614,False
+894,2918308,Jitaúna,2929404,São Miguel das Matas,117.24,False
+895,2918308,Jitaúna,2931202,Taperoá,100.855,False
+896,2918308,Jitaúna,2932101,Ubaíra,85.746,False
+897,2918308,Jitaúna,2932705,Uruçuca,92.193,False
+898,2918308,Jitaúna,2932903,Valença_AMC,113.909,False
+899,2918803,Laje,2920700,Maraú,112.493,False
+900,2918803,Laje,2921005,Mata de São João,139.65,False
+901,2918803,Laje,2928604,Santo Amaro_AMC,102.505,False
+902,2918803,Laje,2929206,São Francisco do Conde,100.396,False
+903,2918803,Laje,2929503,São Sebastião do Passé,123.645,False
+904,2918803,Laje,2930709,Simões Filho,117.422,False
+905,2918803,Laje,2932200,Ubaitaba,126.113,False
+906,2918803,Laje,2932309,Ubatã,115.458,False
+907,2920700,Maraú,2922201,Muniz Ferreira,121.516,False
+908,2920700,Maraú,2922409,Mutuípe,110.293,False
+909,2920700,Maraú,2922508,Nazaré,119.498,False
+910,2920700,Maraú,2927804,Santa Cruz da Vitória,128.211,False
+911,2920700,Maraú,2929404,São Miguel das Matas,126.661,False
+912,2920700,Maraú,2932101,Ubaíra,115.781,False
+913,2920700,Maraú,2932507,Una_AMC,130.25,False
+914,2920700,Maraú,2932903,Valença_AMC,81.752,False
+915,2920908,Mascote,2922706,Nova Canaã,124.027,False
+916,2920908,Mascote,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,101.659,False
+917,2920908,Mascote,2927804,Santa Cruz da Vitória,85.301,False
+918,2920908,Mascote,2932200,Ubaitaba,138.458,False
+919,2920908,Mascote,2932705,Uruçuca,106.003,False
+920,2921005,Mata de São João,2922201,Muniz Ferreira,101.839,False
+921,2921005,Mata de São João,2922508,Nazaré,93.865,False
+922,2921005,Mata de São João,2929404,São Miguel das Matas,136.828,False
+923,2921005,Mata de São João,2932903,Valença_AMC,124.361,False
+924,2922003,Mucuri,2925501,Prado_AMC,89.311,False
+925,2922201,Muniz Ferreira,2929503,São Sebastião do Passé,86.353,False
+926,2922201,Muniz Ferreira,2932309,Ubatã,139.662,False
+927,2922409,Mutuípe,2928604,Santo Amaro_AMC,113.68,False
+928,2922409,Mutuípe,2929206,São Francisco do Conde,111.607,False
+929,2922409,Mutuípe,2929503,São Sebastião do Passé,134.855,False
+930,2922409,Mutuípe,2930709,Simões Filho,128.234,False
+931,2922409,Mutuípe,2932200,Ubaitaba,120.506,False
+932,2922409,Mutuípe,2932309,Ubatã,108.214,False
+933,2922508,Nazaré,2931608,Teolândia,80.729,False
+934,2922607,Nilo Peçanha,2928604,Santo Amaro_AMC,124.433,False
+935,2922607,Nilo Peçanha,2929206,São Francisco do Conde,118.497,False
+936,2922607,Nilo Peçanha,2929503,São Sebastião do Passé,137.925,False
+937,2922607,Nilo Peçanha,2930709,Simões Filho,118.138,False
+938,2922607,Nilo Peçanha,2932200,Ubaitaba,80.671,False
+939,2922607,Nilo Peçanha,2932309,Ubatã,80.022,False
+940,2922607,Nilo Peçanha,2932705,Uruçuca,111.416,False
+941,2922706,Nova Canaã,2923902,Pau Brasil,91.249,False
+942,2922706,Nova Canaã,2925402,Potiraguá,93.9,False
+943,2922706,Nova Canaã,2932200,Ubaitaba,103.804,False
+944,2922706,Nova Canaã,2932309,Ubatã,93.352,False
+945,2922706,Nova Canaã,2932507,Una_AMC,127.118,False
+946,2922706,Nova Canaã,2932705,Uruçuca,95.112,False
+947,2923902,Pau Brasil,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,125.802,False
+948,2923902,Pau Brasil,2932200,Ubaitaba,132.372,False
+949,2923902,Pau Brasil,2932309,Ubatã,139.061,False
+950,2923902,Pau Brasil,2932705,Uruçuca,102.863,False
+951,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,2925402,Potiraguá,127.409,False
+952,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,2925501,Prado_AMC,100.256,False
+953,2925303,Porto Seguro_Santa Cruz Cabrália_AMC,2932507,Una_AMC,128.844,False
+954,2925402,Potiraguá,2932507,Una_AMC,91.632,False
+955,2925402,Potiraguá,2932705,Uruçuca,126.779,False
+956,2927804,Santa Cruz da Vitória,2932200,Ubaitaba,90.124,False
+957,2927804,Santa Cruz da Vitória,2932309,Ubatã,89.489,False
+958,2927804,Santa Cruz da Vitória,2932507,Una_AMC,86.448,False
+959,2928604,Santo Amaro_AMC,2929404,São Miguel das Matas,97.098,False
+960,2928604,Santo Amaro_AMC,2931202,Taperoá,116.672,False
+961,2928604,Santo Amaro_AMC,2932101,Ubaíra,130.099,False
+962,2928604,Santo Amaro_AMC,2932903,Valença_AMC,98.596,False
+963,2929206,São Francisco do Conde,2929404,São Miguel das Matas,96.152,False
+964,2929206,São Francisco do Conde,2931202,Taperoá,110.854,False
+965,2929206,São Francisco do Conde,2931608,Teolândia,138.071,False
+966,2929206,São Francisco do Conde,2932101,Ubaíra,128.512,False
+967,2929206,São Francisco do Conde,2932903,Valença_AMC,93.072,False
+968,2929404,São Miguel das Matas,2929503,São Sebastião do Passé,119.548,False
+969,2929404,São Miguel das Matas,2930709,Simões Filho,117.038,False
+970,2929404,São Miguel das Matas,2932309,Ubatã,128.848,False
+971,2929503,São Sebastião do Passé,2931202,Taperoá,130.569,False
+972,2929503,São Sebastião do Passé,2932903,Valença_AMC,113.453,False
+973,2930709,Simões Filho,2931202,Taperoá,111.569,False
+974,2930709,Simões Filho,2932903,Valença_AMC,96.561,False
+975,2931202,Taperoá,2932200,Ubaitaba,88.56,False
+976,2931202,Taperoá,2932309,Ubatã,87.213,False
+977,2931202,Taperoá,2932705,Uruçuca,119.406,False
+978,2931608,Teolândia,2932200,Ubaitaba,80.833,False
+979,2931608,Teolândia,2932705,Uruçuca,113.425,False
+980,2932101,Ubaíra,2932200,Ubaitaba,119.99,False
+981,2932101,Ubaíra,2932309,Ubatã,104.617,False
+982,2932200,Ubaitaba,2932507,Una_AMC,111.191,False
+983,2932200,Ubaitaba,2932903,Valença_AMC,106.992,False
+984,2932309,Ubatã,2932507,Una_AMC,127.967,False
+985,2932309,Ubatã,2932903,Valença_AMC,104.631,False
+986,2932705,Uruçuca,2932903,Valença_AMC,137.93,False

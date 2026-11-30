@@ -1,0 +1,33 @@
+{
+  "source_url": "https://ucdp.uu.se/downloads/ucdpprio/ucdp-prio-acd-251-csv.zip",
+  "codebook_url": "https://ucdp.uu.se/downloads/ucdpprio/ucdp-prio-acd-251.pdf",
+  "dataset_version": "UCDP/PRIO Armed Conflict Dataset v25.1",
+  "zip_sha256": "b49f7e80510d8a5779a52d872aef5b26456b3f5cbdd3ec32031339488e81813f",
+  "expected_sha256_verified": true,
+  "rows_total": 2752,
+  "rows_1961_2024": 2507,
+  "conflict_types_included": "All 4 ACD types (1=extrasystemic, 2=interstate, 3=intrastate, 4=internationalized internal)",
+  "location_field_definition": "gwno_loc = ACD incompatibility/government claim code (not guaranteed local cacao battleground)",
+  "intensity_1_definition": "25-999 battle-related deaths/year (per-conflict threshold)",
+  "intensity_2_definition": ">=1000 battle-related deaths/year war (per-conflict threshold)",
+  "timor_leste_pre_indep_east_timor_yrs_under_gwno850": [
+    1975,
+    1976,
+    1977,
+    1978,
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1992,
+    1997,
+    1998,
+    1999
+  ]
+}

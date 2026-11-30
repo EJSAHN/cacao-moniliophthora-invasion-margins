@@ -1,0 +1,112 @@
+uf_code,uf_name,child_code,child_name,parent_code,parent_name,first_census_post1970,legal_install_year,first_pam_non_dots_year,effective_existence_year,install_date_provenance,active_1974_2000,active_1974_2025,source
+29,Bahia,2900355,Adustina,2923803,Paripiranga,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2901155,América Dourada,2914604,Irecê,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2901353,Andorinha,2930105,Senhor do Bonfim,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2901957,Apuarema,2917607,Jaguaquara,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2901957,Apuarema,2933505,Wenceslau Guimarães,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,BA State Law 5.003 (13 Jun 1989): Apuarema split from Jaguaquara + Wenceslau Guimaraes (IBGE Historico)
+29,Bahia,2902054,Araçás,2900702,Alagoinhas,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2902252,Arataca,2932507,Una,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.33
+29,Bahia,2902658,Banzaê,2926608,Ribeira do Pombal,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2903235,Barro Alto,2906204,Canarana,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2903276,Barrocas,2930501,Serrinha,2010,2001.0,,2001,verified_legal_no_pam,False,True,IBGE Genealogy PDF p.34
+29,Bahia,2903953,Bom Jesus da Serra,2925105,Poções,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2904050,Bonito,2921708,Morro do Chapéu,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2904753,Buritirama,2902708,Barra,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2904852,Cabaceiras do Paraguaçu,2922300,Muritiba,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2905156,Caetanos,2925105,Poções,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2906824,Canudos,2910701,Euclides da Cunha,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2906857,Capela do Alto Alegre,2926301,Riachão do Jacuípe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2906873,Capim Grosso,2917508,Jacobina,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2906899,Caraíbas,2931806,Tremedal,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.34
+29,Bahia,2907558,Caturama,2904209,Botuporã,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2910057,Dias d'Ávila,2905701,Camaçari,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2910727,Eunápolis,2927705,Santa Cruz Cabrália,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2910727,Eunápolis,2925303,Porto Seguro,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,BA State Law 4.770 (12 May 1988): Eunapolis split from Santa Cruz Cabralia + Porto Seguro (IBGE Historico; PDF fn 1)
+29,Bahia,2910750,Fátima,2907806,Cícero Dantas,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2910776,Feira da Mata,2907103,Carinhanha,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2910859,Filadélfia,2924603,Pindobaçu,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2911253,Gavião,2926301,Riachão do Jacuípe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2911659,Guajeru,2908705,Condeúba,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.35
+29,Bahia,2911857,Heliópolis,2926509,Ribeira do Amparo,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.36
+29,Bahia,2913457,Igrapiúna,2905800,Camamu,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.36
+29,Bahia,2914653,Itabela,2925303,Porto Seguro,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.36
+29,Bahia,2915353,Itaguaçu da Bahia,2933604,Xique-Xique,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.36
+29,Bahia,2916856,Itatim,2928505,Santa Terezinha,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.36
+29,Bahia,2917334,Iuiu,2920205,Malhada,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2917359,Jaborandi,2909307,Correntina,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2918357,João Dourado,2914604,Irecê,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2918456,Jucuruçu,2915601,Itamaraju,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2918555,Jussari,2914802,Itabuna,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2918753,Lagoa Real,2905206,Caetité,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2919058,Lajedo do Tabocal,2920502,Maracás,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2919157,Lapão,2914604,Irecê,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2919553,Luís Eduardo Magalhães,2903201,Barreiras,2010,2001.0,2001.0,2001,verified_legal_and_pam,False,True,IBGE Genealogy PDF p.37
+29,Bahia,2919926,Madre de Deus,2927408,Salvador,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2919959,Maetinga,2925709,Presidente Jânio Quadros,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2920452,Mansidão,2928406,Santa Rita de Cássia,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2921054,Matina,2926400,Riacho de Santana,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2921450,Mirante,2903706,Boa Nova,1991,,1990.0,1990,pam_first_report_only,True,True,IBGE Genealogy PDF p.37
+29,Bahia,2922052,Mulungu do Morro,2905305,Cafarnaum,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2922250,Muquém do São Francisco,2902708,Barra,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2922656,Nordestina,2925808,Queimadas,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2922730,Nova Fátima,2926301,Riachão do Jacuípe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2922755,Nova Ibiá,2911204,Gandu,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2922854,Nova Redenção,2901304,Andaraí,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2923035,Novo Horizonte,2913002,Ibitiara,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2923050,Novo Triunfo,2901601,Antas,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2923357,Ourolândia,2917508,Jacobina,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2924058,Pé de Serra,2926301,Riachão do Jacuípe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2924652,Pintadas,2914000,Ipirá,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2924678,Piraí do Norte,2917300,Ituberá,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2925253,Ponto Novo,2905503,Caldeirão Grande,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2925758,Presidente Tancredo Neves,2932903,Valença,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.38
+29,Bahia,2925931,Quixabeira,2917508,Jacobina,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2925956,Rafael Jambeiro,2907301,Castro Alves,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2926657,Ribeirão do Largo,2910404,Encruzilhada,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2928059,Santa Luzia,2906303,Canavieiras,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2928950,São Domingos,2933000,Valente,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2929057,São Félix do Coribe,2909109,Coribe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2929255,São Gabriel,2914604,Irecê,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2929354,São José da Vitória,2904704,Buerarema,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2929370,São José do Jacuípe,2906873,Capim Grosso,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2929750,Saubara,2928604,Santo Amaro,1991,,1990.0,1990,pam_first_report_only,True,True,IBGE Genealogy PDF p.39
+29,Bahia,2930154,Serra do Ramalho,2903904,Bom Jesus da Lapa,1991,,1990.0,1990,pam_first_report_only,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2930758,Sítio do Mato,2903904,Bom Jesus da Lapa,1991,,1990.0,1990,pam_first_report_only,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2930766,Sítio do Quinto,2918100,Jeremoabo,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2930774,Sobradinho,2918407,Juazeiro,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2931053,Tanque Novo,2904209,Botuporã,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2931350,Teixeira de Freitas,2900801,Alcobaça,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2931350,Teixeira de Freitas,2906907,Caravelas,1991,1986.0,1986.0,1986,verified_legal_and_pam,True,True,BA State Law 4.452 (9 May 1985): Teixeira de Freitas split from Alcobaca + Caravelas (IBGE Historico; PDF fn 1)
+29,Bahia,2932457,Umburanas,2906006,Campo Formoso,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2933059,Várzea da Roça,2920106,Mairi,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2933158,Várzea Nova,2917508,Jacobina,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2933174,Varzedo,2907301,Castro Alves,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2933174,Varzedo,2928703,Santo Antônio de Jesus,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,BA State Law 5.002 (13 Jun 1989): Varzedo split from Castro Alves + Santo Antonio de Jesus (IBGE Historico)
+29,Bahia,2933257,Vereda,2925501,Prado,1991,1990.0,1990.0,1990,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.40
+29,Bahia,2933455,Wanderley,2909406,Cotegipe,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.40
+32,Espirito Santo,3200136,Águia Branca,3204708,São Gabriel da Palha,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.55
+32,Espirito Santo,3200169,Água Doce do Norte,3200904,Barra de São Francisco,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.55
+32,Espirito Santo,3200359,Alto Rio Novo,3204005,Pancas,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.55
+32,Espirito Santo,3201159,Brejetuba,3200102,Afonso Cláudio,2000,,1997.0,1997,pam_first_report_only,True,True,IBGE Genealogy PDF p.55
+32,Espirito Santo,3202256,Governador Lindenberg,3201506,Colatina,2010,2001.0,2001.0,2001,verified_legal_and_pam,False,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3202454,Ibatiba,3203007,Iúna,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3202553,Ibitirama,3200201,Alegre,1991,,1990.0,1990,pam_first_report_only,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3202652,Irupi,3203007,Iúna,2000,1993.0,,1993,verified_legal_no_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203056,Jaguaré,3204906,São Mateus,1991,1983.0,1983.0,1983,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203130,João Neiva,3202504,Ibiraçu,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203163,Laranja da Terra,3200102,Afonso Cláudio,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203320,Marataízes,3202801,Itapemirim,2000,,,1997,census_proxy_unverified,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203346,Marechal Floriano,3201902,Domingos Martins,2000,1993.0,1995.0,1993,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3203353,Marilândia,3201506,Colatina,1991,1983.0,1983.0,1983,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204054,Pedro Canário,3201605,Conceição da Barra,1991,1985.0,1985.0,1985,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204252,Ponto Belo,3203601,Mucurici,2000,1997.0,1997.0,1997,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204351,Rio Bananal,3203205,Linhares,1991,1983.0,1983.0,1983,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204559,Santa Maria de Jetibá,3204500,Santa Leopoldina,1991,1989.0,1989.0,1989,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204658,São Domingos do Norte,3201506,Colatina,2000,1993.0,1993.0,1993,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3204955,São Roque do Canaã,3204609,Santa Teresa,2000,1997.0,1997.0,1997,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3205010,Sooretama,3203205,Linhares,2000,1997.0,1997.0,1997,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3205036,Vargem Alta,3201209,Cachoeiro de Itapemirim,1991,,1989.0,1989,pam_first_report_only,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3205069,Venda Nova do Imigrante,3201704,Conceição do Castelo,1991,,,1990,census_proxy_unverified,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3205150,Vila Pavão,3203908,Nova Venécia,2000,1993.0,1993.0,1993,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.56
+32,Espirito Santo,3205176,Vila Valério,3204708,São Gabriel da Palha,2000,1997.0,1997.0,1997,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.57
+32,Espirito Santo,3205176,Vila Valério,3203205,Linhares,2000,1997.0,1997.0,1997,verified_legal_and_pam,True,True,IBGE Genealogy PDF p.57

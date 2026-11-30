@@ -1,0 +1,92 @@
+{
+  "n_gcps": 33,
+  "affine_loo_rmse_km": 3.51,
+  "best_tps_reg": 2.0,
+  "tps_loo_rmse_km": 3.695,
+  "primary_warp": "Affine_2D",
+  "primary_loo_rmse_km": 3.51,
+  "area_integration_method": "2km_x_2km_point_grid_integration",
+  "distance_metric": "local_tangent_plane_euclidean_km",
+  "effective_coverage_mask_definition": "union_of_map_frame_and_mapped_contours",
+  "n_established_ba_amcs": 89,
+  "n_inside_map_coverage": 36,
+  "n_outside_map_coverage": 53,
+  "zone_counts_all_89": {
+    "outside_map_frame_north": 29,
+    "Z4_Apr1992": 25,
+    "outside_map_frame_west": 13,
+    "outside_map_frame_south": 11,
+    "Z1_Apr1990": 4,
+    "Z3_Apr1991": 4,
+    "Z5_inside_unshaded": 3
+  },
+  "n_straddles_contour_in_map": 21,
+  "affine_vs_tps_majority_agreement_all_89": "89/89",
+  "affine_vs_tps_majority_agreement_in_map": "36/36",
+  "continuous_early_share_in_map_audit": {
+    "affine_vs_tps_mean_abs_diff": 0.00846,
+    "affine_vs_tps_max_abs_diff": 0.0571,
+    "affine_vs_tps_max_diff_amc": "Itapitanga",
+    "rigid_shift_200draws_mean_sd": 0.04517,
+    "rigid_shift_200draws_max_sd": 0.1286,
+    "rigid_shift_200draws_top5_variable_amcs": [
+      {
+        "amc_name": "Itajuípe",
+        "early_share_Z0_Z3": 0.3485,
+        "early_share_Z0_Z3_shift_sd": 0.1286,
+        "early_share_Z0_Z3_shift_p025": 0.1667,
+        "early_share_Z0_Z3_shift_p975": 0.6822
+      },
+      {
+        "amc_name": "Ibirapitanga",
+        "early_share_Z0_Z3": 0.2797,
+        "early_share_Z0_Z3_shift_sd": 0.1241,
+        "early_share_Z0_Z3_shift_p025": 0.0591,
+        "early_share_Z0_Z3_shift_p975": 0.5169
+      },
+      {
+        "amc_name": "Itapitanga",
+        "early_share_Z0_Z3": 0.2095,
+        "early_share_Z0_Z3_shift_sd": 0.1233,
+        "early_share_Z0_Z3_shift_p025": 0.0095,
+        "early_share_Z0_Z3_shift_p975": 0.4381
+      },
+      {
+        "amc_name": "Barra do Rocha",
+        "early_share_Z0_Z3": 0.3818,
+        "early_share_Z0_Z3_shift_sd": 0.1189,
+        "early_share_Z0_Z3_shift_p025": 0.145,
+        "early_share_Z0_Z3_shift_p975": 0.5818
+      },
+      {
+        "amc_name": "Pau Brasil",
+        "early_share_Z0_Z3": 0.5679,
+        "early_share_Z0_Z3_shift_sd": 0.1017,
+        "early_share_Z0_Z3_shift_p025": 0.3457,
+        "early_share_Z0_Z3_shift_p975": 0.7167
+      }
+    ],
+    "in_map_amcs_with_coverage_prob_lt_1": [
+      {
+        "amc_name": "Ituberá_AMC",
+        "in_map_shift_prob": 0.57
+      }
+    ],
+    "interpretation_note": "200 shared rigid-translation draws represent a spatial-shift stress range, NOT a calibrated confidence interval or full tracing/distortion model."
+  },
+  "jitter_mean_majority_stability_all_89": 0.9746,
+  "jitter_mean_majority_stability_in_map": 0.9501,
+  "jitter_ge90pct_majority_stable_in_map": "28/36",
+  "jitter_lt75pct_majority_uncertain_in_map": [
+    "Itaju do Colônia",
+    "Ituberá_AMC"
+  ],
+  "secondary_placebo_seat_pair_geometry": {
+    "outcome_location_type": "AMC_2km_grid_centroid",
+    "focus_location_type": "official_municipal_seat_for_observed_and_all_candidates",
+    "observed_foci_seat_separation_km": 93.194,
+    "eligible_seat_pairs_80_140km": 986,
+    "observed_pair_included": true,
+    "max_abs_exposure_discrepancy_at_observed_pair_km": 0.00537
+  }
+}

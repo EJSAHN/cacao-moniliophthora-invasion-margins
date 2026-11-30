@@ -1,0 +1,11 @@
+{
+  "protocol_version": "V2.2_FINAL_FROZEN",
+  "frozen_timestamp_local": "2026-11-29T02:41:17",
+  "plan_file": "protocol/V2_PRE_EXECUTION_ANALYSIS_PLAN.md",
+  "plan_sha256": "e0b2e281de19a10ee9b9c9ddbeb3b96eccc6c7ec87b3e41c210ad02af1686986",
+  "foundation_zip": "review_bundle/V2_FOUNDATION_PACK_10_cacao.zip",
+  "foundation_zip_sha256": "881dd0df553a5d0b169aded5665ec7f9cd10dd769d9323336ab55136109e3517",
+  "foundation_zip_bytes": 5747549,
+  "unit_tests_passed_pre_execution": "14/14 test_estimators.py + 4/4 test_v2_ppml_conley.py",
+  "zero_post1988_outcomes_executed_at_freeze": true
+}

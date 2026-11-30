@@ -1,0 +1,496 @@
+unit_code,muni_name_ibge,uf_code,uf_name,microregion_id,microregion_name,pdf_page,existed_1970_census,first_census_post1970,legal_install_year,first_pam_non_dots_year,effective_existence_year,install_date_provenance,legal_install_note,n_parents_post1970,parent_codes,parent_names,ibge_genealogy_text
+2900108,Abaíra,29,Bahia,29023,Seabra,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Abaíra | desmembrado de Piatã | 1970 a 2010 Abaíra
+2900207,Abaré,29,Bahia,29005,Paulo Afonso,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Abaré | desmembrado de Chorrochó | 1970 a 2010 Abaré
+2900306,Acajutiba,29,Bahia,29017,Alagoinhas,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Acajutiba | desmembrado de Esplanada | 1960 a 2010 Acajutiba
+2900355,Adustina,29,Bahia,29015,Ribeira do Pombal,33,False,1991.0,,,1990,census_proxy_unverified,,1,2923803,Paripiranga,Adustina | desmembrado de Paripiranga | 1991 a 2010 Adustina
+2900405,Água Fria,29,Bahia,29012,Feira de Santana,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Água Fria | desmembrado de Irará | 1970 a 2010 Água Fria
+2900504,Érico Cardoso,29,Bahia,29025,Livramento do Brumado,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Érico Cardoso | desmembrado de Paramirim | 1970 a 2010 Érico Cardoso
+2900603,Aiquara,29,Bahia,29024,Jequié,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Aiquara | desmembrado de Itagibá | 1970 a 2010 Aiquara
+2900702,Alagoinhas,29,Bahia,29017,Alagoinhas,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Alagoinhas | 1872 a 2010 Alagoinhas
+2900801,Alcobaça,29,Bahia,29032,Porto Seguro,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Alcobaça | 1872 a 2010 Alcobaça
+2900900,Almadina,29,Bahia,29031,Ilhéus-Itabuna,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Almadina | desmembrado de Coaraci | 1970 a 2010 Almadina
+2901007,Amargosa,29,Bahia,29024,Jequié,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Amargosa | 1872 Tapera | 1900 a 2010 Amargosa
+2901106,Amélia Rodrigues,29,Bahia,29019,Catu,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Amélia Rodrigues | desmembrado de Santo Amaro | 1970 a 2010 Amélia Rodrigues
+2901155,América Dourada,29,Bahia,29009,Irecê,33,False,1991.0,,,1990,census_proxy_unverified,,1,2914604,Irecê,América Dourada | desmembrado de Irecê | 1991 a 2010 América Dourada
+2901205,Anagé,29,Bahia,29028,Vitória da Conquista,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Anagé | desmembrado de Vitória da Conquista | 1970 a 2010 Anagé
+2901304,Andaraí,29,Bahia,29023,Seabra,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Andaraí | desmembrado de Santa Izabel do Paraguassú | 1900 a 1911 Andarahy | 1920 Andaraí | 1933 Andarahy | 1940 a 2010 Andaraí
+2901353,Andorinha,29,Bahia,29008,Senhor do Bonfim,33,False,1991.0,,,1990,census_proxy_unverified,,1,2930105,Senhor do Bonfim,Andorinha | desmembrado de Senhor do Bonfim | 1991 a 2010 Andorinha
+2901403,Angical,29,Bahia,29002,Cotegipe,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Angical | desmembrado de Campo Largo | 1900 a 2010 Angical
+2901502,Anguera,29,Bahia,29012,Feira de Santana,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Anguera | desmembrado de Feira de Santana | 1970 a 2010 Anguera
+2901601,Antas,29,Bahia,29015,Ribeira do Pombal,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Antas | desmembrado de Cícero Dantas | 1960 a 2010 Antas
+2901700,Antônio Cardoso,29,Bahia,29012,Feira de Santana,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Antônio Cardoso | desmembrado de São Gonçalo dos Campos | 1970 a 2010 Antônio Cardoso
+2901809,Antônio Gonçalves,29,Bahia,29008,Senhor do Bonfim,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Antônio Gonçalves | desmembrado de Campo Formoso | 1970 a 2010 Antônio Gonçalves
+2901908,Aporá,29,Bahia,29017,Alagoinhas,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Aporá | desmembrado de Inhambupe | 1960 a 2010 Aporá
+2901957,Apuarema,29,Bahia,29024,Jequié,33,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 5.003 (13 Jun 1989); installed 1 Jan 1990,2,2917607;2933505,Jaguaquara;Wenceslau Guimarães,Apuarema | desmembrado de Jaguaquara | 1991 a 2010 Apuarema
+2902005,Aracatu,29,Bahia,29027,Brumado,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Aracatu | desmembrado de Brumado | 1970 a 2010 Aracatu
+2902054,Araçás,29,Bahia,29017,Alagoinhas,33,False,1991.0,,,1990,census_proxy_unverified,,1,2900702,Alagoinhas,Araças | desmembrado de Alagoinhas | 1991 a 2010 Araças
+2902104,Araci,29,Bahia,29016,Serrinha,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Araci | desmembrado de Tucano | 1900 Raso | 1911 Aracy | 1920 Araci | anexado e desmembrado de Serrinha | 1960 a 2010 Araci
+2902203,Aramari,29,Bahia,29017,Alagoinhas,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Aramari | desmembrado de Alagoinhas | 1970 a 2010 Aramari
+2902252,Arataca,29,Bahia,29031,Ilhéus-Itabuna,33,False,1991.0,1986.0,1986.0,1986,verified_legal_and_pam,BA Law 4.442 (9 May 1985); installed 1 Jan 1986,1,2932507,Una,Arataca | desmembrado de Una | 1991 a 2010 Arataca
+2902302,Aratuípe,29,Bahia,29020,Santo Antônio de Jesus,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Aratuípe | desmembrado de Nazareth e Santo Antonio de Jesus | 1900 a 1911 Aratuhype | 1920 Aratuípe | 1933 Aratuhype | 1940 a 2010 Aratuípe
+2902401,Aurelino Leal,29,Bahia,29031,Ilhéus-Itabuna,33,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Aurelino Leal | desmembrado de Itacaré | 1970 a 2010 Aurelino Leal
+2902500,Baianópolis,29,Bahia,29001,Barreiras,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Baianópolis | desmembrado de Barreiras | 1970 a 2010 Baianópolis
+2902609,Baixa Grande,29,Bahia,29011,Itaberaba,33,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Baixa Grande | desmembrado de Camisão | 1900 Baixa Grande | anexado e desmembrado de Monte Alegre | 1940 a 2010 Baixa Grande
+2902658,Banzaê,29,Bahia,29015,Ribeira do Pombal,34,False,1991.0,,,1990,census_proxy_unverified,,1,2926608,Ribeira do Pombal,Banzaê | desmembrado de Ribeira do Pombal | 1991 a 2010 Banzaê
+2902708,Barra,29,Bahia,29006,Barra,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Barra | 1872 a 1920 Barra do Rio Grande | 1933 a 2010 Barra
+2902807,Barra da Estiva,29,Bahia,29023,Seabra,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Barra da Estiva | desmembrado de Brejo Grande | 1900 a 1920 Jussiape | 1933 a 2010 Barra da Estiva
+2902906,Barra do Choça,29,Bahia,29028,Vitória da Conquista,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Barra do Choça | desmembrado de Vitória da Conquista | 1970 a 2010 Barra do Choça
+2903003,Barra do Mendes,29,Bahia,29009,Irecê,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Barra do Mendes | desmembrado de Brotas de Macaúbas | 1960 a 2010 Barra do Mendes
+2903102,Barra do Rocha,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Barra do Rocha | desmembrado de Ipiaú | 1970 a 2010 Barra do Rocha
+2903201,Barreiras,29,Bahia,29001,Barreiras,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Barreiras | desmembrado de Angical | 1900 a 2010 Barreiras
+2903235,Barro Alto,29,Bahia,29009,Irecê,34,False,1991.0,,,1990,census_proxy_unverified,,1,2906204,Canarana,Barro Alto | desmembrado de Canarana | 1991 a 2010 Barro Alto
+2903276,Barrocas,29,Bahia,29016,Serrinha,34,False,2010.0,2001.0,,2001,verified_legal_no_pam,BA Law 7.620 (30 Mar 2000); installed 1 Jan 2001,1,2930501,Serrinha,Barrocas | desmembrado de Serrinha | 2010 Barrocas
+2903300,Barro Preto,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Barro Preto | desmembrado de Itajuípe | 1970 a 2010 Barro Preto
+2903409,Belmonte,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Belmonte | 1872 a 2010 Belmonte
+2903508,Belo Campo,29,Bahia,29028,Vitória da Conquista,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Belo Campo | desmembrado de Vitória da Conquista | 1970 a 2010 Belo Campo
+2903607,Biritinga,29,Bahia,29016,Serrinha,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Biritinga | desmembrado de Serrinha | 1970 a 2010 Biritinga
+2903706,Boa Nova,29,Bahia,29028,Vitória da Conquista,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,"Boa Nova | desmembrado de Poções | 1911 Bôa Nova | sede em Poções, desmembrado de Poções | 1933 Bôa Nova | 1940 a 2010 Boa Nova"
+2903805,Boa Vista do Tupim,29,Bahia,29011,Itaberaba,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Boa Vista do Tupim | desmembrado de Itaberaba | 1970 a 2010 Boa Vista do Tupim
+2903904,Bom Jesus da Lapa,29,Bahia,29007,Bom Jesus da Lapa,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Bom Jesus da Lapa | desmembrado de Urubú | 1900 a 1920 Bom Jesus da Lapa | 1933 Lapa | 1940 a 2010 Bom Jesus da Lapa
+2903953,Bom Jesus da Serra,29,Bahia,29028,Vitória da Conquista,34,False,1991.0,,,1990,census_proxy_unverified,,1,2925105,Poções,Bom Jesus da Serra | desmembrado de Poções | 1991 a 2010 Bom Jesus da Serra
+2904001,Boninal,29,Bahia,29023,Seabra,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Boninal | desmembrado de Bom Jesus do Rio de Contas | 1920 Guarany | anexado e desmembrado de Piatã | 1970 a 2010 Boninal
+2904050,Bonito,29,Bahia,29023,Seabra,34,False,1991.0,,,1990,census_proxy_unverified,,1,2921708,Morro do Chapéu,Bonito | desmembrado de Morro do Chapéu | 1991 a 2010 Bonito
+2904100,Boquira,29,Bahia,29022,Boquira,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Boquira | desmembrado de Macaúbas | 1970 a 2010 Boquira
+2904209,Botuporã,29,Bahia,29022,Boquira,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Botuporã | desmembrado de Macaúbas | 1970 a 2010 Botuporã
+2904308,Brejões,29,Bahia,29024,Jequié,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Brejões | desmembrado de Areia | 1933 a 2010 Brejões
+2904407,Brejolândia,29,Bahia,29002,Cotegipe,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Brejolândia | desmembrado de Angical | 1970 a 2010 Brejolândia
+2904506,Brotas de Macaúbas,29,Bahia,29022,Boquira,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Brotas de Macaúbas | desmembrado de Urubú | 1900 Brotas | 1911 Brotas de Macahubas | 1920 Brotas de Macaúbas | 1933 a 1940 Brotas | 1950 a 2010 Brotas de Macaúbas
+2904605,Brumado,29,Bahia,29027,Brumado,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Brumado | desmembrado de Caetité | 1900 a 1920 Bom Jesus dos Meiras | 1933 a 2010 Brumado
+2904704,Buerarema,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Buerarema | desmembrado de Itabuna | 1970 a 2010 Buerarema
+2904753,Buritirama,29,Bahia,29006,Barra,34,False,1991.0,,,1990,census_proxy_unverified,,1,2902708,Barra,Buritirama | desmembrado de Barra | 1991 a 2010 Buritirama
+2904803,Caatiba,29,Bahia,29028,Vitória da Conquista,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Caatiba | desmembrado de Vitória da Conquista | 1970 a 2010 Caatiba
+2904852,Cabaceiras do Paraguaçu,29,Bahia,29020,Santo Antônio de Jesus,34,False,1991.0,,,1990,census_proxy_unverified,,1,2922300,Muritiba,Cabaceiras do Paraguaçu | desmembrado de Muritiba | 1991 a 2010 Cabaceiras do Paraguaçu
+2904902,Cachoeira,29,Bahia,29020,Santo Antônio de Jesus,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cachoeira | 1872 a 2010 Cachoeira
+2905008,Caculé,29,Bahia,29026,Guanambi,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Caculé | desmembrado de Caetité | 1920 a 2010 Caculé
+2905107,Caém,29,Bahia,29010,Jacobina,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Caém | desmembrado de Jacobina | 1970 a 2010 Caém
+2905156,Caetanos,29,Bahia,29028,Vitória da Conquista,34,False,1991.0,,,1990,census_proxy_unverified,,1,2925105,Poções,Caetanos | desmembrado de Poções | 1991 a 2010 Caetanos
+2905206,Caetité,29,Bahia,29026,Guanambi,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Caetité | 1872 Caetité | 1900 Caeteté | 1911 a 2010 Caetité
+2905305,Cafarnaum,29,Bahia,29009,Irecê,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cafarnaum | desmembrado de Morro do Chapéu | 1970 a 2010 Cafarnaum
+2905404,Cairu,29,Bahia,29030,Valença,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cairu | 1872 a 1911 Cayrú | 1920 Cairu | 1933 Cayrú | 1940 Cairú | 1950 a 2010 Cairu
+2905503,Caldeirão Grande,29,Bahia,29010,Jacobina,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Caldeirão Grande | desmembrado de Saúde | 1970 a 2010 Caldeirão Grande
+2905602,Camacan,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Camacan | desmembrado de Canavieiras | 1970 a 2010 Camacan
+2905701,Camaçari,29,Bahia,29021,Salvador,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Camaçari | 1872 a 1920 Abrantes | 1933 Montenegro | 1940 Camassarí | 1950 a 2010 Camaçari
+2905800,Camamu,29,Bahia,29030,Valença,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Camamu | 1872 Camamu | 1900 a 1911 Camamú | 1920 Camamu | 1933 a 1940 Camamú | 1950 a 2010 Camamu
+2905909,Campo Alegre de Lourdes,29,Bahia,29004,Juazeiro,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Campo Alegre de Lourdes | desmembrado de Remanso | 1970 a 2010 Campo Alegre de Lourdes
+2906006,Campo Formoso,29,Bahia,29008,Senhor do Bonfim,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Campo Formoso | desmembrado de Villa Nova da Rainha | 1900 a 2010 Campo Formoso
+2906105,Canápolis,29,Bahia,29003,Santa Maria da Vitória,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Canápolis | desmembrado de Santana | 1970 a 2010 Canápolis
+2906204,Canarana,29,Bahia,29009,Irecê,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Canarana | desmembrado de Morro do Chapéu | 1970 a 2010 Canarana
+2906303,Canavieiras,29,Bahia,29031,Ilhéus-Itabuna,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Canavieiras | 1872 a 1911 Cannavieiras | 1920 Canavieiras | 1933 Cannavieiras | 1940 a 2010 Canavieiras
+2906402,Candeal,29,Bahia,29016,Serrinha,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Candeal | desmembrado de Riachão do Jacuípe | 1970 a 2010 Candeal
+2906501,Candeias,29,Bahia,29021,Salvador,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Candeias | desmembrado de Salvador | 1960 a 2010 Candeias
+2906600,Candiba,29,Bahia,29026,Guanambi,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Candiba | desmembrado de Guanambí | 1970 a 2010 Candiba
+2906709,Cândido Sales,29,Bahia,29028,Vitória da Conquista,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cândido Sales | desmembrado de Vitória da Conquista | 1970 a 2010 Cândido Sales
+2906808,Cansanção,29,Bahia,29014,Euclides da Cunha,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cansanção | desmembrado de Monte Santo | 1960 a 2010 Cansanção
+2906824,Canudos,29,Bahia,29014,Euclides da Cunha,34,False,1991.0,,,1990,census_proxy_unverified,,1,2910701,Euclides da Cunha,Canudos | desmembrado de Euclides da Cunha | 1991 a 2010 Canudos
+2906857,Capela do Alto Alegre,29,Bahia,29016,Serrinha,34,False,1991.0,,,1990,census_proxy_unverified,,1,2926301,Riachão do Jacuípe,Capela do Alto Alegre | desmembrado de Riachão do Jacuípe | 1991 a 2010 Capela do Alto Alegre
+2906873,Capim Grosso,29,Bahia,29010,Jacobina,34,False,1991.0,,,1990,census_proxy_unverified,,1,2917508,Jacobina,Capim Grosso | desmembrado de Jacobina | 1991 a 2010 Capim Grosso
+2906899,Caraíbas,29,Bahia,29027,Brumado,34,False,1991.0,,,1990,census_proxy_unverified,,1,2931806,Tremedal,Caraíbas | desmembrado de Tremedal | 1991 a 2010 Caraíbas
+2906907,Caravelas,29,Bahia,29032,Porto Seguro,34,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Caravelas | 1872 a 1911 Caravellas | 1920 Caravelas | 1933 Caravellas | 1940 a 2010 Caravelas
+2907004,Cardeal da Silva,29,Bahia,29018,Entre Rios,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cardeal da Silva | desmembrado de Entre Rios | 1970 a 2010 Cardeal da Silva
+2907103,Carinhanha,29,Bahia,29007,Bom Jesus da Lapa,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Carinhanha | 1872 a 2010 Carinhanha
+2907202,Casa Nova,29,Bahia,29004,Juazeiro,34,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Casa Nova | desmembrado de Remanso do Pilão Arcado | 1900 Riacho da Casa Nova | 1911 a 1920 São José da Casa Nova | 1933 a 2010 Casa Nova
+2907301,Castro Alves,29,Bahia,29020,Santo Antônio de Jesus,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Castro Alves | desmembrado de Cachoeira | 1900 a 2010 Castro Alves
+2907400,Catolândia,29,Bahia,29001,Barreiras,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Catolândia | desmembrado de Barreiras | 1970 a 2010 Catolândia
+2907509,Catu,29,Bahia,29019,Catu,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Catu | desmembrado de São Francisco | 1900 Catú | 1911 a 1920 Sant'Anna do Catú | 1933 Catú | 1940 Catu | 1950 a 1960 Catú | 1970 a 2010 Catu
+2907558,Caturama,29,Bahia,29022,Boquira,35,False,1991.0,,,1990,census_proxy_unverified,,1,2904209,Botuporã,Caturama | desmembrado de Botuporã | 1991 a 2010 Caturama
+2907608,Central,29,Bahia,29009,Irecê,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Central | desmembrado de Xique-Xique | 1960 a 2010 Central
+2907707,Chorrochó,29,Bahia,29005,Paulo Afonso,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Chorrochó | desmembrado de Curaçá | 1920 Chorrochó | anexado e desmembrado de Curaçá | 1960 a 2010 Chorrochó
+2907806,Cícero Dantas,29,Bahia,29015,Ribeira do Pombal,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cícero Dantas | desmembrado de Geremoabo | 1900 Bom Conselho | 1911 Cicero Dantas | 1920 Cícero Dantas | anexado e desmembrado de Paripiranga | 1940 a 2010 Cícero Dantas
+2907905,Cipó,29,Bahia,29015,Ribeira do Pombal,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cipó | desmembrado de Soure | 1900 a 1920 Amparo | 1933 a 2010 Cipó
+2908002,Coaraci,29,Bahia,29031,Ilhéus-Itabuna,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Coaraci | desmembrado de Ilhéus | 1960 a 2010 Coaraci
+2908101,Cocos,29,Bahia,29003,Santa Maria da Vitória,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cocos | desmembrado de Carinhanha | 1960 a 2010 Cocos
+2908200,Conceição da Feira,29,Bahia,29012,Feira de Santana,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Conceição da Feira | desmembrado de Cachoeira | 1933 a 2010 Conceição da Feira
+2908309,Conceição do Almeida,29,Bahia,29020,Santo Antônio de Jesus,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Conceição do Almeida | desmembrado de São Felippe | 1900 Conceição do Almeida | 1911 Affonso Penna | 1920 a 1933 Affonso Pena | 1940 Afonso Pena | 1950 a 2010 Conceição do Almeida
+2908408,Conceição do Coité,29,Bahia,29016,Serrinha,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Conceição do Coité | desmembrado de Riachão do Jacuípe | 1900 Conceição do Coité | anexado e desmembrado de Jacuhype | 1940 a 2010 Conceição do Coité
+2908507,Conceição do Jacuípe,29,Bahia,29012,Feira de Santana,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Conceição do Jacuípe | desmembrado de Santo Amaro | 1970 a 2010 Conceição do Jacuípe
+2908606,Conde,29,Bahia,29018,Entre Rios,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Conde | 1872 Conde | 1933 sede em Esplanada | desmembrado de Esplanada | 1940 a 2010 Conde
+2908705,Condeúba,29,Bahia,29027,Brumado,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Condeúba | 1872 Santo Antonio da Barra | 1900 a 2010 Condeúba
+2908804,Contendas do Sincorá,29,Bahia,29023,Seabra,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Contendas do Sincorá | desmembrado de Itauçu | 1970 a 2010 Contendas do Sincorá
+2908903,Coração de Maria,29,Bahia,29012,Feira de Santana,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Coração de Maria | desmembrado de Purificação (1) | 1900 a 2010 Coração de Maria
+2909000,Cordeiros,29,Bahia,29027,Brumado,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cordeiros | desmembrado de Condeúba | 1970 a 2010 Cordeiros
+2909109,Coribe,29,Bahia,29003,Santa Maria da Vitória,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Coribe | desmembrado de Santa Maria da Vitória | 1960 a 2010 Coribe
+2909208,Coronel João Sá,29,Bahia,29013,Jeremoabo,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Coronel João Sá | desmembrado de Jeremoabo | 1970 a 2010 Coronel João Sá
+2909307,Correntina,29,Bahia,29003,Santa Maria da Vitória,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Correntina | 1872 Rio das Eguas | 1900 a 2010 Correntina
+2909406,Cotegipe,29,Bahia,29002,Cotegipe,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cotegipe | 1872 Campo Largo | anexado e desmembrado de Angical | 1940 a 2010 Cotegipe
+2909505,Cravolândia,29,Bahia,29024,Jequié,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cravolândia | desmembrado de Santa Inês | 1970 a 2010 Cravolândia
+2909604,Crisópolis,29,Bahia,29017,Alagoinhas,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Crisópolis | desmembrado de Itapicuru | 1970 a 2010 Crisópolis
+2909703,Cristópolis,29,Bahia,29002,Cotegipe,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cristópolis | desmembrado de Angical | 1970 a 2010 Cristópolis
+2909802,Cruz das Almas,29,Bahia,29020,Santo Antônio de Jesus,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Cruz das Almas | desmembrado de São Felix | 1900 a 2010 Cruz das Almas
+2909901,Curaçá,29,Bahia,29004,Juazeiro,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Curaçá | 1872 Capim Grosso | 1900 a 2010 Curaçá
+2910008,Dário Meira,29,Bahia,29028,Vitória da Conquista,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Dário Meira | desmembrado de Boa Nova | 1970 a 2010 Dário Meira
+2910057,Dias d'Ávila,29,Bahia,29021,Salvador,35,False,1991.0,,,1990,census_proxy_unverified,,1,2905701,Camaçari,Dias d'Ávila | desmembrado de Camaçari | 1991 a 2010 Dias d'Ávila
+2910107,Dom Basílio,29,Bahia,29025,Livramento do Brumado,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Dom Basílio | desmembrado de Livramento | 1970 a 2010 Dom Basílio
+2910206,Dom Macedo Costa,29,Bahia,29020,Santo Antônio de Jesus,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Dom Macedo Costa | desmembrado de São Filipe | 1970 a 2010 Dom Macedo Costa
+2910305,Elísio Medrado,29,Bahia,29012,Feira de Santana,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Elísio Medrado | desmembrado de Santa Teresinha | 1970 a 2010 Elísio Medrado
+2910404,Encruzilhada,29,Bahia,29029,Itapetinga,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Encruzilhada | desmembrado de Macarani | 1960 a 2010 Encruzilhada
+2910503,Entre Rios,29,Bahia,29018,Entre Rios,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Entre Rios | 1872 a 2010 Entre Rios
+2910602,Esplanada,29,Bahia,29018,Entre Rios,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Esplanada | desmembrado de Conde | 1933 a 2010 Esplanada
+2910701,Euclides da Cunha,29,Bahia,29014,Euclides da Cunha,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Euclides da Cunha | desmembrado de Monte Santo | 1900 a 1911 Cumbe | anexado e desmembrado de Monte Santo | 1940 a 2010 Euclides da Cunha
+2910727,Eunápolis,29,Bahia,29032,Porto Seguro,35,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,BA Law 4.770 (12 May 1988); installed 1 Jan 1989,2,2927705;2925303,Santa Cruz Cabrália;Porto Seguro,Eunápolis | desmembrado de Santa Cruz Cabrália (1) | 1991 a 2010 Eunápolis
+2910750,Fátima,29,Bahia,29015,Ribeira do Pombal,35,False,1991.0,,,1990,census_proxy_unverified,,1,2907806,Cícero Dantas,Fátima | desmembrado de Cícero Dantas | 1991 a 2010 Fátima
+2910776,Feira da Mata,29,Bahia,29007,Bom Jesus da Lapa,35,False,1991.0,,,1990,census_proxy_unverified,,1,2907103,Carinhanha,Feira da Mata | desmembrado de Carinhanha | 1991 a 2010 Feira da Mata
+2910800,Feira de Santana,29,Bahia,29012,Feira de Santana,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Feira de Santana | 1872 a 1911 Feira de Sant'Anna | 1920 Feira de Santana | 1933 Feira | 1940 a 2010 Feira de Santana
+2910859,Filadélfia,29,Bahia,29008,Senhor do Bonfim,35,False,1991.0,,,1990,census_proxy_unverified,,1,2924603,Pindobaçu,Filadélfia | desmembrado de Pindobaçu | 1991 a 2010 Filadélfia
+2910909,Firmino Alves,29,Bahia,29031,Ilhéus-Itabuna,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Firmino Alves | desmembrado de Ibicaraí | 1970 a 2010 Firmino Alves
+2911006,Floresta Azul,29,Bahia,29031,Ilhéus-Itabuna,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Floresta Azul | desmembrado de Ibicaraí | 1970 a 2010 Floresta Azul
+2911105,Formosa do Rio Preto,29,Bahia,29001,Barreiras,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Formosa do Rio Preto | desmembrado de Santa Rita de Cássia | 1970 a 2010 Formosa do Rio Preto
+2911204,Gandu,29,Bahia,29031,Ilhéus-Itabuna,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Gandu | desmembrado de Ituberá | 1960 a 2010 Gandu
+2911253,Gavião,29,Bahia,29016,Serrinha,35,False,1991.0,,,1990,census_proxy_unverified,,1,2926301,Riachão do Jacuípe,Gavião | desmembrado de Riachão do Jacuípe | 1991 a 2010 Gavião
+2911303,Gentio do Ouro,29,Bahia,29009,Irecê,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Gentio do Ouro | desmembrado de Chique-Chique | 1900 a 1911 Gamelleira do Assuruá | anexado e desmembrado de Chique-Chique | 1940 a 1950 Santo Inácio | 1960 a 2010 Gentio do Ouro
+2911402,Glória,29,Bahia,29005,Paulo Afonso,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Glória | desmembrado de Geremoabo | 1900 Santo Antonio do Gloria | 1911 a 1920 Santo Antonio da Gloria | 1933 Gloria | 1940 a 2010 Glória
+2911501,Gongogi,29,Bahia,29031,Ilhéus-Itabuna,35,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Gongogi | desmembrado de Ubaitaba | 1970 a 2010 Gongogi
+2911600,Governador Mangabeira,29,Bahia,29020,Santo Antônio de Jesus,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Governador Mangabeira | desmembrado de Muritiba | 1970 a 2010 Governador Mangabeira
+2911659,Guajeru,29,Bahia,29027,Brumado,35,False,1991.0,,,1990,census_proxy_unverified,,1,2908705,Condeúba,Guajeru | desmembrado de Condeúba | 1991 a 2010 Guajeru
+2911709,Guanambi,29,Bahia,29026,Guanambi,35,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Guanambi | desmembrado de Monte Alto | 1920 Guanambí | 1933 Guanamby | 1940 Guanambi | 1950 a 1960 Guanambí | 1970 a 2010 Guanambi
+2911808,Guaratinga,29,Bahia,29032,Porto Seguro,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Guaratinga | desmembrado de Porto Seguro | 1970 a 2010 Guaratinga
+2911857,Heliópolis,29,Bahia,29015,Ribeira do Pombal,36,False,1991.0,,,1990,census_proxy_unverified,,1,2926509,Ribeira do Amparo,Heliópolis | desmembrado de Ribeira do Amparo | 1991 a 2010 Heliópolis
+2911907,Iaçu,29,Bahia,29011,Itaberaba,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Iaçu | desmembrado de Santa Teresinha | 1960 a 2010 Iaçu
+2912004,Ibiassucê,29,Bahia,29026,Guanambi,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibiassucê | desmembrado de Caculé | 1970 a 2010 Ibiassucê
+2912103,Ibicaraí,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ibicaraí | desmembrado de Itabuna | 1960 a 2010 Ibicaraí
+2912202,Ibicoara,29,Bahia,29023,Seabra,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibicoara | desmembrado de Mucugê | 1970 a 2010 Ibicoara
+2912301,Ibicuí,29,Bahia,29028,Vitória da Conquista,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ibicuí | desmembrado de Poções | 1960 a 2010 Ibicuí
+2912400,Ibipeba,29,Bahia,29009,Irecê,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibipeba | desmembrado de Gentio do Ouro | 1970 a 2010 Ibipeba
+2912509,Ibipitanga,29,Bahia,29022,Boquira,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibipitanga | desmembrado de Ibitiara | 1970 a 2010 Ibipitanga
+2912608,Ibiquera,29,Bahia,29011,Itaberaba,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibiquera | desmembrado de Itaberaba | 1960 a 2010 Ibiquera
+2912707,Ibirapitanga,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ibirapitanga | desmembrado de Camamu | 1970 a 2010 Ibirapitanga
+2912806,Ibirapuã,29,Bahia,29032,Porto Seguro,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibirapuã | desmembrado de Caravelas (1) | 1970 a 2010 Ibirapuã
+2912905,Ibirataia,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ibirataia | desmembrado de Ipiaú | 1970 a 2010 Ibirataia
+2913002,Ibitiara,29,Bahia,29022,Boquira,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibitiara | desmembrado de Minas do Rio de Contas | 1900 a 1920 Remedios | anexado e desmembrado de Macahubas | 1940 Bom Sucesso | 1950 a 2010 Ibitiara
+2913101,Ibititá,29,Bahia,29009,Irecê,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibititá | desmembrado de Irecê | 1970 a 2010 Ibititá
+2913200,Ibotirama,29,Bahia,29006,Barra,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ibotirama | desmembrado de Paratinga | 1960 a 2010 Ibotirama
+2913309,Ichu,29,Bahia,29016,Serrinha,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ichu | desmembrado de Riachão do Jacuípe | 1970 a 2010 Ichu
+2913408,Igaporã,29,Bahia,29026,Guanambi,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Igaporã | desmembrado de Caetité | 1960 a 2010 Igaporã
+2913457,Igrapiúna,29,Bahia,29030,Valença,36,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.835 (24 Feb 1989); installed 1 Jan 1990,1,2905800,Camamu,Igrapiúna | desmembrado de Camamu | 1900 a 1911 Igrapiuna | 1920 Igrapiúna | anexado e desmembrado de Camamu | 1991 a 2010 Igrapiúna
+2913507,Iguaí,29,Bahia,29028,Vitória da Conquista,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Iguaí | desmembrado de Poções | 1960 a 2010 Iguaí
+2913606,Ilhéus,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ilhéus | 1872 a 1911 Ilhéos | 1920 Ilhéus | 1933 Ilhéos | 1940 a 2010 Ilhéus
+2913705,Inhambupe,29,Bahia,29017,Alagoinhas,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Inhambupe | 1872 a 2010 Inhambupe
+2913804,Ipecaetá,29,Bahia,29012,Feira de Santana,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ipecaetá | desmembrado de Santo Estêvão | 1970 a 2010 Ipecaetá
+2913903,Ipiaú,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ipiaú | desmembrado de Jequié | 1940 Rio Novo | 1950 a 2010 Ipiaú
+2914000,Ipirá,29,Bahia,29012,Feira de Santana,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ipirá | 1872 a 1920 Camisão | 1933 a 2010 Ipirá
+2914109,Ipupiara,29,Bahia,29022,Boquira,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ipupiara | desmembrado de Brotas de Macaúbas | 1960 a 2010 Ipupiara
+2914208,Irajuba,29,Bahia,29024,Jequié,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Irajuba | desmembrado de Santa Inês | 1970 a 2010 Irajuba
+2914307,Iramaia,29,Bahia,29024,Jequié,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Iramaia | desmembrado de Barra da Estiva | 1970 a 2010 Iramaia
+2914406,Iraquara,29,Bahia,29009,Irecê,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Iraquara | desmembrado de Seabra | 1970 a 2010 Iraquara
+2914505,Irará,29,Bahia,29012,Feira de Santana,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Irará | 1872 Purificação | 1900 a 2010 Irará
+2914604,Irecê,29,Bahia,29009,Irecê,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Irecê | desmembrado de Morro do Chapéo | 1940 a 2010 Irecê
+2914653,Itabela,29,Bahia,29032,Porto Seguro,36,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 5.000 (13 Jun 1989); installed 1 Jan 1990,1,2925303,Porto Seguro,Itabela | desmembrado de Porto Seguro | 1991 a 2010 Itabela
+2914703,Itaberaba,29,Bahia,29011,Itaberaba,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itaberaba | desmembrado de Camisão | 1900 a 2010 Itaberaba
+2914802,Itabuna,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itabuna | desmembrado de Ilhéos | 1911 a 2010 Itabuna
+2914901,Itacaré,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itacaré | 1872 a 1920 Barra do Rio de Contas | 1933 a 2010 Itacaré
+2915007,Itaeté,29,Bahia,29023,Seabra,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itaeté | desmembrado de Andaraí | 1970 a 2010 Itaeté
+2915106,Itagi,29,Bahia,29024,Jequié,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itagi | desmembrado de Jequié | 1970 a 2010 Itagi
+2915205,Itagibá,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itagibá | desmembrado de Boa Nova | 1960 a 2010 Itagibá
+2915304,Itagimirim,29,Bahia,29032,Porto Seguro,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itagimirim | desmembrado de Itapebi | 1970 a 2010 Itagimirim
+2915353,Itaguaçu da Bahia,29,Bahia,29006,Barra,36,False,1991.0,,,1990,census_proxy_unverified,,1,2933604,Xique-Xique,Itaguaçu da Bahia | desmembrado de Xique-Xique | 1991 a 2010 Itaguaçu da Bahia
+2915403,Itaju do Colônia,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itaju do Colônia | desmembrado de Itabuna | 1970 a 2010 Itaju do Colônia
+2915502,Itajuípe,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itajuípe | desmembrado de Ilhéus | 1960 a 2010 Itajuípe
+2915601,Itamaraju,29,Bahia,29032,Porto Seguro,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itamaraju | desmembrado de Prado | 1970 a 2010 Itamaraju
+2915700,Itamari,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itamari | desmembrado de Guandu | 1970 a 2010 Itamari
+2915809,Itambé,29,Bahia,29029,Itapetinga,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itambé | desmembrado de Conquista | 1933 a 2010 Itambé
+2915908,Itanagra,29,Bahia,29019,Catu,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itanagra | desmembrado de Mata de São João (1) | 1970 a 2010 Itanagra
+2916005,Itanhém,29,Bahia,29032,Porto Seguro,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itanhém | desmembrado de Alcobaça | 1960 a 2010 Itanhém
+2916104,Itaparica,29,Bahia,29021,Salvador,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itaparica | 1872 a 2010 Itaparica
+2916203,Itapé,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itapé | desmembrado de Itabuna | 1970 a 2010 Itapé
+2916302,Itapebi,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itapebi | desmembrado de Belmonte | 1960 a 2010 Itapebi
+2916401,Itapetinga,29,Bahia,29029,Itapetinga,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itapetinga | desmembrado de Itambé | 1960 a 2010 Itapetinga
+2916500,Itapicuru,29,Bahia,29015,Ribeira do Pombal,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itapicuru | 1872 a 1911 Itapicurú | 1920 Itapicuru | anexado e desmembrado de Inhambupe | 1940 a 2010 Itapicuru
+2916609,Itapitanga,29,Bahia,29031,Ilhéus-Itabuna,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itapitanga | desmembrado de Ilhéus | 1970 a 2010 Itapitanga
+2916708,Itaquara,29,Bahia,29024,Jequié,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itaquara | desmembrado de Santa Ignez | 1933 a 2010 Itaquara
+2916807,Itarantim,29,Bahia,29029,Itapetinga,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itarantim | desmembrado de Macarani | 1970 a 2010 Itarantim
+2916856,Itatim,29,Bahia,29012,Feira de Santana,36,False,1991.0,,,1990,census_proxy_unverified,,1,2928505,Santa Terezinha,Itatim | desmembrado de Santa Teresinha | 1991 a 2010 Itatim
+2916906,Itiruçu,29,Bahia,29024,Jequié,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itiruçu | desmembrado de Jaguaquara | 1940 Itirussú | 1950 Itirussu | 1960 a 2010 Itiruçu
+2917003,Itiúba,29,Bahia,29008,Senhor do Bonfim,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itiúba | desmembrado de Queimadas | 1940 a 2010 Itiúba
+2917102,Itororó,29,Bahia,29029,Itapetinga,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itororó | desmembrado de Ibicaraí | 1960 a 2010 Itororó
+2917201,Ituaçu,29,Bahia,29027,Brumado,36,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ituaçu | 1872 Brejo Grande | 1900 a 1911 Ituassú | 1920 Ituaçu | 1933 a 1940 Ituassú | 1950 a 2010 Ituaçu
+2917300,Ituberá,29,Bahia,29030,Valença,36,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ituberá | 1872 Santarem | 1900 a 1940 Santarém | 1950 a 2010 Ituberá
+2917334,Iuiu,29,Bahia,29026,Guanambi,37,False,1991.0,,,1990,census_proxy_unverified,,1,2920205,Malhada,Iuiú | desmembrado de Malhada | 1991 a 2010 Iuiú
+2917359,Jaborandi,29,Bahia,29003,Santa Maria da Vitória,37,False,1991.0,,,1990,census_proxy_unverified,,1,2909307,Correntina,Jaborandi | desmembrado de Correntina | 1991 a 2010 Jaborandi
+2917409,Jacaraci,29,Bahia,29026,Guanambi,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jacaraci | desmembrado de Caetité | 1900 Almas | 1911 Jacaracy | 1920 Jacaraci | 1933 Jacaracy | 1940 Jacarací | 1950 a 2010 Jacaraci
+2917508,Jacobina,29,Bahia,29010,Jacobina,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jacobina | 1872 a 2010 Jacobina
+2917607,Jaguaquara,29,Bahia,29024,Jequié,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jaguaquara | desmembrado de Areia | 1933 a 2010 Jaguaquara
+2917706,Jaguarari,29,Bahia,29008,Senhor do Bonfim,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jaguarari | desmembrado de Bonfim | 1940 a 2010 Jaguarari
+2917805,Jaguaripe,29,Bahia,29020,Santo Antônio de Jesus,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jaguaripe | 1872 a 2010 Jaguaripe
+2917904,Jandaíra,29,Bahia,29018,Entre Rios,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jandaíra | 1872 Abbadia | 1900 Cepa Forte | 1911 Cachoeira da Abbadia | 1920 Cachoeira d'Abbadia | anexado e desmembrado de Rio Real | 1940 a 2010 Jandaíra
+2918001,Jequié,29,Bahia,29024,Jequié,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jequié | desmembrado de Maracás | 1900 a 2010 Jequié
+2918100,Jeremoabo,29,Bahia,29013,Jeremoabo,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jeremoabo | 1872 a 1940 Geremoabo | 1950 a 2010 Jeremoabo
+2918209,Jiquiriçá,29,Bahia,29024,Jequié,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jiquiriçá | 1872 Jeguiriçá | 1900 a 1911 Jequiriçá | 1920 a 2010 Jiquiriçá
+2918308,Jitaúna,29,Bahia,29024,Jequié,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jitaúna | desmembrado de Jequié | 1970 a 2010 Jitaúna
+2918357,João Dourado,29,Bahia,29009,Irecê,37,False,1991.0,,,1990,census_proxy_unverified,,1,2914604,Irecê,João Dourado | desmembrado de Irecê | 1991 a 2010 João Dourado
+2918407,Juazeiro,29,Bahia,29004,Juazeiro,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Juazeiro | 1872 a 1911 Joazeiro | 1920 Juazeiro | 1933 Joazeiro | 1940 a 2010 Juazeiro
+2918456,Jucuruçu,29,Bahia,29032,Porto Seguro,37,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.847 (24 Feb 1989); installed 1 Jan 1990,1,2915601,Itamaraju,Jucuruçu | desmembrado de Itamaraju | 1991 a 2010 Jucuruçu
+2918506,Jussara,29,Bahia,29009,Irecê,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jussara | desmembrado de Central (1) | 1970 a 2010 Jussara
+2918555,Jussari,29,Bahia,29031,Ilhéus-Itabuna,37,False,1991.0,1986.0,1986.0,1986,verified_legal_and_pam,BA Law 4.448 (9 May 1985); installed 1 Jan 1986,1,2914802,Itabuna,Jussari | desmembrado de Itabuna | 1991 a 2010 Jussari
+2918605,Jussiape,29,Bahia,29023,Seabra,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Jussiape | desmembrado de Rio de Contas | 1970 a 2010 Jussiape
+2918704,Lafaiete Coutinho,29,Bahia,29024,Jequié,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lafaiete Coutinho | desmembrado de Maracás | 1970 a 2010 Lafaiete Coutinho
+2918753,Lagoa Real,29,Bahia,29026,Guanambi,37,False,1991.0,,,1990,census_proxy_unverified,,1,2905206,Caetité,Lagoa Real | desmembrado de Caetité | 1991 a 2010 Lagoa Real
+2918803,Laje,29,Bahia,29024,Jequié,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Laje | desmembrado de Aratuhype | 1911 Lage | 1920 Laje | 1933 Lage | 1940 a 2010 Laje
+2918902,Lajedão,29,Bahia,29032,Porto Seguro,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lajedão | desmembrado de Caravelas | 1970 a 2010 Lajedão
+2919009,Lajedinho,29,Bahia,29011,Itaberaba,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lajedinho | desmembrado de Ruy Barbosa | 1970 a 2010 Lajedinho
+2919058,Lajedo do Tabocal,29,Bahia,29024,Jequié,37,False,1991.0,,,1990,census_proxy_unverified,,1,2920502,Maracás,Lajedo do Tabocal | desmembrado de Maracás | 1991 a 2010 Lajedo do Tabocal
+2919108,Lamarão,29,Bahia,29016,Serrinha,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lamarão | desmembrado de Serrinha | 1970 a 2010 Lamarão
+2919157,Lapão,29,Bahia,29009,Irecê,37,False,1991.0,,,1990,census_proxy_unverified,,1,2914604,Irecê,Lapão | desmembrado de Irecê | 1991 a 2010 Lapão
+2919207,Lauro de Freitas,29,Bahia,29021,Salvador,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lauro de Freitas | desmembrado de Salvador | 1970 a 2010 Lauro de Freitas
+2919306,Lençóis,29,Bahia,29023,Seabra,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Lençóis | 1872 a 1911 Lençóes | 1920 Lençóis | 1933 Lençoes | 1940 a 2010 Lençóis
+2919405,Licínio de Almeida,29,Bahia,29026,Guanambi,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Licínio de Almeida | desmembrado de Urandi (1) | 1970 a 2010 Licínio de Almeida
+2919504,Livramento de Nossa Senhora,29,Bahia,29025,Livramento do Brumado,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Livramento de Nossa Senhora | desmembrado de Minas do Rio de Contas | 1933 Livramento | 1940 Livramento de Nossa Senhora | 1950 Livramento do Brumando | 1960 Livramento | 1970 a 2010 Livramento de Nossa Senhora
+2919553,Luís Eduardo Magalhães,29,Bahia,29001,Barreiras,37,False,2010.0,2001.0,2001.0,2001,verified_legal_and_pam,BA Law 7.619 (30 Mar 2000); installed 1 Jan 2001,1,2903201,Barreiras,Luís Eduardo Magalhães | desmembrado de Barreiras | 2010 Luís Eduardo Magalhães
+2919603,Macajuba,29,Bahia,29011,Itaberaba,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Macajuba | desmembrado de Baixa Grande | 1911 a 1933 Capivary | 1940 Capivarí | 1950 a 2010 Macajuba
+2919702,Macarani,29,Bahia,29029,Itapetinga,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Macarani | desmembrado de Conquista | 1933 a 1940 Encruzilhada | 1950 a 2010 Macarani
+2919801,Macaúbas,29,Bahia,29022,Boquira,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Macaúbas | 1872 a 1911 Macahubas | 1920 Macaúbas | 1933 Macahubas | 1940 a 2010 Macaúbas
+2919900,Macururé,29,Bahia,29005,Paulo Afonso,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Macururé | desmembrado de Glória | 1970 a 2010 Macururé
+2919926,Madre de Deus,29,Bahia,29021,Salvador,37,False,1991.0,,,1990,census_proxy_unverified,,1,2927408,Salvador,Madre de Deus | desmembrado de Salvador | 1991 a 2010 Madre de Deus
+2919959,Maetinga,29,Bahia,29027,Brumado,37,False,1991.0,,,1990,census_proxy_unverified,,1,2925709,Presidente Jânio Quadros,Maetinga | desmembrado de Presidente Jânio Quadros | 1991 a 2010 Maetinga
+2920007,Maiquinique,29,Bahia,29029,Itapetinga,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Maiquinique | desmembrado de Macarani | 1970 a 2010 Maiquinique
+2920106,Mairi,29,Bahia,29011,Itaberaba,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mairi | 1872 a 1940 Monte Alegre | 1950 a 2010 Mairi
+2920205,Malhada,29,Bahia,29026,Guanambi,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Malhada | desmembrado de Carinhanha | 1970 a 2010 Malhada
+2920304,Malhada de Pedras,29,Bahia,29027,Brumado,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Malhada de Pedras | desmembrado de Brumado | 1970 a 2010 Malhada de Pedras
+2920403,Manoel Vitorino,29,Bahia,29028,Vitória da Conquista,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Manoel Vitorino | desmembrado de Boa Nova | 1970 a 2010 Manoel Vitorino
+2920452,Mansidão,29,Bahia,29002,Cotegipe,37,False,1991.0,,,1990,census_proxy_unverified,,1,2928406,Santa Rita de Cássia,Mansidão | desmembrado de Santa Rita de Cássia | 1991 a 2010 Mansidão
+2920502,Maracás,29,Bahia,29024,Jequié,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Maracás | 1872 a 2010 Maracás
+2920601,Maragogipe,29,Bahia,29020,Santo Antônio de Jesus,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Maragogipe | 1872 a 2010 Maragogipe
+2920700,Maraú,29,Bahia,29030,Valença,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Maraú | 1872 a 1911 Marahú | 1920 Maraú | 1933 Marahú | 1940 a 2010 Maraú
+2920809,Marcionílio Souza,29,Bahia,29024,Jequié,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Marcionílio Souza | desmembrado de Maracás | 1970 a 2010 Marcionílio Souza
+2920908,Mascote,29,Bahia,29031,Ilhéus-Itabuna,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Mascote | desmembrado de Canavieiras | 1970 a 2010 Mascote
+2921005,Mata de São João,29,Bahia,29019,Catu,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Mata de São João | 1872 a 1911 Matta de São João | 1920 Mata de São João | 1933 Matta | 1940 a 2010 Mata de São João
+2921054,Matina,29,Bahia,29026,Guanambi,37,False,1991.0,,,1990,census_proxy_unverified,,1,2926400,Riacho de Santana,Matina | desmembrado de Riacho de Santana | 1991 a 2010 Matina
+2921104,Medeiros Neto,29,Bahia,29032,Porto Seguro,37,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Medeiros Neto | desmembrado de Alcobaça | 1960 a 2010 Medeiros Neto
+2921203,Miguel Calmon,29,Bahia,29010,Jacobina,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Miguel Calmon | desmembrado de Jacobina | 1933 a 1940 Djalma Dutra | 1950 a 2010 Miguel Calmon
+2921302,Milagres,29,Bahia,29024,Jequié,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Milagres | desmembrado de Amargosa | 1970 a 2010 Milagres
+2921401,Mirangaba,29,Bahia,29010,Jacobina,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mirangaba | desmembrado de Saúde | 1970 a 2010 Mirangaba
+2921450,Mirante,29,Bahia,29028,Vitória da Conquista,37,False,1991.0,,1990.0,1990,pam_first_report_only,,1,2903706,Boa Nova,Mirante | desmembrado de Boa Nova | 1991 a 2010 Mirante
+2921500,Monte Santo,29,Bahia,29014,Euclides da Cunha,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Monte Santo | 1872 a 2010 Monte Santo
+2921609,Morpará,29,Bahia,29006,Barra,37,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Morpará | desmembrado de Brotas de Macaúbas | 1970 a 2010 Morpará
+2921708,Morro do Chapéu,29,Bahia,29010,Jacobina,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Morro do Chapéu | 1872 a 1911 Morro do Chapéo | 1920 Morro do Chapéu | 1933 Morro do Chapéo | 1940 a 2010 Morro do Chapéu
+2921807,Mortugaba,29,Bahia,29026,Guanambi,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mortugaba | desmembrado de Jacaraci | 1970 a 2010 Mortugaba
+2921906,Mucugê,29,Bahia,29023,Seabra,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mucugê | 1872 Santa Izabel do Paraguassú | 1900 a 1911 São João do Paraguassú | 1920 a 2010 Mucugê
+2922003,Mucuri,29,Bahia,29032,Porto Seguro,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Mucuri | 1872 a 1911 Porto Alegre | 1920 São José de Porto Alegre | 1933 Mucury | 1940 a 2010 Mucuri
+2922052,Mulungu do Morro,29,Bahia,29009,Irecê,38,False,1991.0,,,1990,census_proxy_unverified,,1,2905305,Cafarnaum,Mulungu do Morro | desmembrado de Cafarnaum | 1991 a 2010 Mulungu do Morro
+2922102,Mundo Novo,29,Bahia,29011,Itaberaba,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mundo Novo | desmembrado de Monte Alegre | 1900 a 2010 Mundo Novo
+2922201,Muniz Ferreira,29,Bahia,29020,Santo Antônio de Jesus,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Muniz Ferreira | desmembrado de Nazaré | 1970 a 2010 Muniz Ferreira
+2922250,Muquém do São Francisco,29,Bahia,29006,Barra,38,False,1991.0,,,1990,census_proxy_unverified,,1,2902708,Barra,Muquém de São Francisco | desmembrado de Barra | 1991 a 2010 Muquém de São Francisco
+2922300,Muritiba,29,Bahia,29020,Santo Antônio de Jesus,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Muritiba | desmembrado de São Felix do Paraguassú | 1920 a 2010 Muritiba
+2922409,Mutuípe,29,Bahia,29024,Jequié,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Mutuípe | desmembrado de Jiquiriçá | 1933 Mutuipe | 1940 a 2010 Mutuípe
+2922508,Nazaré,29,Bahia,29020,Santo Antônio de Jesus,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Nazaré | 1872 a 1911 Nazareth | 1920 Nazaré | 1933 Nazareth | 1940 a 2010 Nazaré
+2922607,Nilo Peçanha,29,Bahia,29030,Valença,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Nilo Peçanha | desmembrado de Taperoá | 1900 a 1920 Nova Boipeba | 1933 a 2010 Nilo Peçanha
+2922656,Nordestina,29,Bahia,29014,Euclides da Cunha,38,False,1991.0,,,1990,census_proxy_unverified,,1,2925808,Queimadas,Nordestina | desmembrado de Queimadas | 1991 a 2010 Nordestina
+2922706,Nova Canaã,29,Bahia,29028,Vitória da Conquista,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Nova Canaã | desmembrado de Poções | 1970 a 2010 Nova Canaã
+2922730,Nova Fátima,29,Bahia,29016,Serrinha,38,False,1991.0,,,1990,census_proxy_unverified,,1,2926301,Riachão do Jacuípe,Nova Fátima | desmembrado de Riachão do Jacuípe | 1991 a 2010 Nova Fátima
+2922755,Nova Ibiá,29,Bahia,29031,Ilhéus-Itabuna,38,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.882 (24 Feb 1989); installed 1 Jan 1990,1,2911204,Gandu,Nova Ibiá | desmembrado de Gandu | 1991 a 2010 Nova Ibiá
+2922805,Nova Itarana,29,Bahia,29024,Jequié,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Nova Itarana | desmembrado de Brejões | 1970 a 2010 Nova Itarana
+2922854,Nova Redenção,29,Bahia,29023,Seabra,38,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.842 (24 Feb 1989); installed 1 Jan 1990,1,2901304,Andaraí,Nova Redenção | desmembrado de Andaraí | 1991 a 2010 Nova Redenção
+2922904,Nova Soure,29,Bahia,29015,Ribeira do Pombal,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Nova Soure | 1872 a 1920 Soure | anexado e desmembrado de Cipó | 1940 Soure | 1950 a 2010 Nova Soure
+2923001,Nova Viçosa,29,Bahia,29032,Porto Seguro,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Nova Viçosa | 1872 Viçosa | anexado e desmembrado de Mucuri (1) | 1970 a 2010 Nova Viçosa
+2923035,Novo Horizonte,29,Bahia,29022,Boquira,38,False,1991.0,,,1990,census_proxy_unverified,,1,2913002,Ibitiara,Novo Horizonte | desmembrado de Ibitiara | 1991 a 2010 Novo Horizonte
+2923050,Novo Triunfo,29,Bahia,29015,Ribeira do Pombal,38,False,1991.0,,,1990,census_proxy_unverified,,1,2901601,Antas,Novo Triunfo | desmembrado de Antas | 1991 a 2010 Novo Triunfo
+2923100,Olindina,29,Bahia,29015,Ribeira do Pombal,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Olindina | desmembrado de Itapicuru | 1960 a 2010 Olindina
+2923209,Oliveira dos Brejinhos,29,Bahia,29022,Boquira,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Oliveira dos Brejinhos | desmembrado de Urubú | 1900 Oliveira do Brejinho | 1911 Oliveira dos Brejinhos | anexado e desmembrado de Brotas | 1940 a 2010 Oliveira dos Brejinhos
+2923308,Ouriçangas,29,Bahia,29012,Feira de Santana,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ouriçangas | desmembrado de Irará | 1970 a 2010 Ouriçangas
+2923357,Ourolândia,29,Bahia,29010,Jacobina,38,False,1991.0,,,1990,census_proxy_unverified,,1,2917508,Jacobina,Ourolândia | desmembrado de Jacobina | 1991 a 2010 Ourolândia
+2923407,Palmas de Monte Alto,29,Bahia,29026,Guanambi,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Palmas de Monte Alto | 1872 a 1920 Monte Alto | anexado e desmembrado de Guanamby | 1940 Monte Alto | 1950 a 2010 Palmas de Monte Alto
+2923506,Palmeiras,29,Bahia,29023,Seabra,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Palmeiras | desmembrado de Lençóes | 1900 Palmeiras | 1911 a 1920 Villa Bella das Palmeiras | 1933 a 2010 Palmeiras
+2923605,Paramirim,29,Bahia,29025,Livramento do Brumado,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Paramirim | desmembrado de Minas do Rio de Contas | 1900 Agua Quente | 1911 a 2010 Paramirim
+2923704,Paratinga,29,Bahia,29007,Bom Jesus da Lapa,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Paratinga | 1872 a 1911 Urubú | 1920 a 1940 Rio Branco | 1950 a 2010 Paratinga
+2923803,Paripiranga,29,Bahia,29015,Ribeira do Pombal,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Paripiranga | desmembrado de Bom Conselho | 1900 a 1920 Patrocinio do Coité | 1933 a 2010 Paripiranga
+2923902,Pau Brasil,29,Bahia,29031,Ilhéus-Itabuna,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Pau Brasil | desmembrado de Canavieiras | 1970 a 2010 Pau Brasil
+2924009,Paulo Afonso,29,Bahia,29005,Paulo Afonso,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Paulo Afonso | desmembrado de Glória | 1960 a 2010 Paulo Afonso
+2924058,Pé de Serra,29,Bahia,29016,Serrinha,38,False,1991.0,,,1990,census_proxy_unverified,,1,2926301,Riachão do Jacuípe,Pé de Serra | desmembrado de Riachão do Jacuípe | 1991 a 2010 Pé de Serra
+2924108,Pedrão,29,Bahia,29012,Feira de Santana,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pedrão | desmembrado de Irará | 1970 a 2010 Pedrão
+2924207,Pedro Alexandre,29,Bahia,29013,Jeremoabo,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pedro Alexandre | desmembrado de Jeremoabo | 1970 a 2010 Pedro Alexandre
+2924306,Piatã,29,Bahia,29023,Seabra,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Piatã | desmembrado de Minas do Rio de Contas | 1900 a 1920 Bom Jesus do Rio de Contas | 1933 a 1940 Anchieta | 1950 a 2010 Piatã
+2924405,Pilão Arcado,29,Bahia,29004,Juazeiro,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pilão Arcado | 1872 a 2010 Pilão Arcado
+2924504,Pindaí,29,Bahia,29026,Guanambi,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pindaí | desmembrado de Urandi | 1970 a 2010 Pindaí
+2924603,Pindobaçu,29,Bahia,29008,Senhor do Bonfim,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pindobaçu | desmembrado de Campo Formoso | 1960 a 2010 Pindobaçu
+2924652,Pintadas,29,Bahia,29012,Feira de Santana,38,False,1991.0,,,1990,census_proxy_unverified,,1,2914000,Ipirá,Pintadas | desmembrado de Ipirá | 1991 a 2010 Pintadas
+2924678,Piraí do Norte,29,Bahia,29030,Valença,38,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.840 (24 Feb 1989); installed 1 Jan 1990,1,2917300,Ituberá,Piraí do Norte | desmembrado de Ituberá | 1991 a 2010 Piraí do Norte
+2924702,Piripá,29,Bahia,29027,Brumado,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Piripá | desmembrado de Condeúba | 1970 a 2010 Piripá
+2924801,Piritiba,29,Bahia,29010,Jacobina,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Piritiba | desmembrado de Mundo Novo | 1960 a 2010 Piritiba
+2924900,Planaltino,29,Bahia,29024,Jequié,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Planaltino | desmembrado de Maracás | 1970 a 2010 Planaltino
+2925006,Planalto,29,Bahia,29028,Vitória da Conquista,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Planalto | desmembrado de Poções | 1970 a 2010 Planalto
+2925105,Poções,29,Bahia,29028,Vitória da Conquista,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Poções | desmembrado de Victoria | 1900 Poções | 1911 sede em Boa Nova | 1920 a 2010 Poções
+2925204,Pojuca,29,Bahia,29019,Catu,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Pojuca | desmembrado de Sant'Anna do Catú | 1920 a 2010 Pojuca
+2925253,Ponto Novo,29,Bahia,29010,Jacobina,38,False,1991.0,,,1990,census_proxy_unverified,,1,2905503,Caldeirão Grande,Ponto Novo | desmembrado de Caldeirão Grande | 1991 a 2010 Ponto Novo
+2925303,Porto Seguro,29,Bahia,29032,Porto Seguro,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Porto Seguro | 1872 a 2010 Porto Seguro
+2925402,Potiraguá,29,Bahia,29029,Itapetinga,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Potiraguá | desmembrado de Canavieiras | 1960 a 2010 Potiraguá
+2925501,Prado,29,Bahia,29032,Porto Seguro,38,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Prado | 1872 a 2010 Prado
+2925600,Presidente Dutra,29,Bahia,29009,Irecê,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Presidente Dutra | desmembrado de Central | 1970 a 2010 Presidente Dutra
+2925709,Presidente Jânio Quadros,29,Bahia,29027,Brumado,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Presidente Jânio Quadros | desmembrado de Condeúba | 1970 a 2010 Presidente Jânio Quadros
+2925758,Presidente Tancredo Neves,29,Bahia,29030,Valença,38,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.836 (24 Feb 1989); installed 1 Jan 1990,1,2932903,Valença,Presidente Tancredo Neves | desmembrado de Valença | 1991 a 2010 Presidente Tancredo Neves
+2925808,Queimadas,29,Bahia,29014,Euclides da Cunha,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Queimadas | desmembrado de Villa Nova da Rainha | 1900 a 2010 Queimadas
+2925907,Quijingue,29,Bahia,29014,Euclides da Cunha,38,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Quijingue | desmembrado de Tucano | 1970 a 2010 Quijingue
+2925931,Quixabeira,29,Bahia,29010,Jacobina,39,False,1991.0,,,1990,census_proxy_unverified,,1,2917508,Jacobina,Quixabeira | desmembrado de Jacobina | 1991 a 2010 Quixabeira
+2925956,Rafael Jambeiro,29,Bahia,29012,Feira de Santana,39,False,1991.0,1986.0,1986.0,1986,verified_legal_and_pam,BA Law 4.439 (9 May 1985); installed 1 Jan 1986 (PAM '...' 1987-89 & 2000-25),1,2907301,Castro Alves,Rafael Jambeiro | desmembrado de Castro Alves | 1991 a 2010 Rafael Jambeiro
+2926004,Remanso,29,Bahia,29004,Juazeiro,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Remanso | desmembrado de Pilão Arcado | 1900 a 2010 Remanso
+2926103,Retirolândia,29,Bahia,29016,Serrinha,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Retirolândia | desmembrado de Conceição do Coité | 1970 a 2010 Retirolândia
+2926202,Riachão das Neves,29,Bahia,29001,Barreiras,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Riachão das Neves | desmembrado de Cotegipe | 1970 a 2010 Riachão das Neves
+2926301,Riachão do Jacuípe,29,Bahia,29016,Serrinha,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Riachão do Jacuípe | desmembrado de Jacobina (1) | 1900 Riachão de Jacuhype | 1911 Riachão do Jacuhype | 1920 Riachão do Jacuípe | 1933 Jacuhype | 1940 a 2010 Riachão do Jacuípe
+2926400,Riacho de Santana,29,Bahia,29026,Guanambi,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Riacho de Santana | desmembrado de Monte Alto | 1900 a 1911 Riacho de Sant'Anna | 1920 Riacho de Santana | 1933 Riacho de Sant'Anna | 1940 a 2010 Riacho de Santana
+2926509,Ribeira do Amparo,29,Bahia,29015,Ribeira do Pombal,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ribeira do Amparo | desmembrado de Cipó | 1960 a 2010 Ribeira do Amparo
+2926608,Ribeira do Pombal,29,Bahia,29015,Ribeira do Pombal,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ribeira do Pombal | 1872 a 1920 Pombal | anexado e desmembrado de Cipó | 1940 Pombal | 1950 a 2010 Ribeira do Pombal
+2926657,Ribeirão do Largo,29,Bahia,29029,Itapetinga,39,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.845 (24 Feb 1989); installed 1 Jan 1990,1,2910404,Encruzilhada,Ribeirão do Largo | desmembrado de Encruzilhada | 1991 a 2010 Ribeirão do Largo
+2926707,Rio de Contas,29,Bahia,29023,Seabra,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Rio de Contas | 1872 a 1920 Minas do Rio de Contas | 1933 a 2010 Rio de Contas
+2926806,Rio do Antônio,29,Bahia,29027,Brumado,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Rio do Antônio | desmembrado de Caculé | 1970 a 2010 Rio do Antônio
+2926905,Rio do Pires,29,Bahia,29025,Livramento do Brumado,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Rio do Pires | desmembrado de Paramirim | 1970 a 2010 Rio do Pires
+2927002,Rio Real,29,Bahia,29017,Alagoinhas,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Rio Real | desmembrado de Itapicurú | 1900 a 1920 Barracão | 1933 a 2010 Rio Real
+2927101,Rodelas,29,Bahia,29005,Paulo Afonso,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Rodelas | desmembrado de Glória | 1970 a 2010 Rodelas
+2927200,Ruy Barbosa,29,Bahia,29011,Itaberaba,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Ruy Barbosa | desmembrado de Itaberaba | 1920 Orobó | 1933 Ruy Barbosa | 1940 Rui Barbosa | 1950 a 2010 Ruy Barbosa
+2927309,Salinas da Margarida,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Salinas da Margarida | desmembrado de Itaparica | 1970 a 2010 Salinas da Margarida
+2927408,Salvador,29,Bahia,29021,Salvador,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Salvador | 1872 a 1920 São Salvador | 1933 a 2010 Salvador
+2927507,Santa Bárbara,29,Bahia,29012,Feira de Santana,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Bárbara | desmembrado de Feira de Santana | 1970 a 2010 Santa Bárbara
+2927606,Santa Brígida,29,Bahia,29013,Jeremoabo,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Brígida | desmembrado de Jeremoabo | 1970 a 2010 Santa Brígida
+2927705,Santa Cruz Cabrália,29,Bahia,29032,Porto Seguro,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santa Cruz Cabrália | 1872 Santa Cruz | anexado e desmembrado de Porto Seguro | 1940 a 2010 Santa Cruz Cabrália
+2927804,Santa Cruz da Vitória,29,Bahia,29031,Ilhéus-Itabuna,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santa Cruz da Vitória | desmembrado de Ibicaraí | 1970 a 2010 Santa Cruz da Vitória
+2927903,Santa Inês,29,Bahia,29024,Jequié,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Inês | desmembrado de Areia | 1933 Santa Ignez | 1940 a 2010 Santa Inês
+2928000,Santaluz,29,Bahia,29016,Serrinha,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santaluz | desmembrado de Queimadas | 1940 Santa Luzia | 1950 a 2010 Santaluz
+2928059,Santa Luzia,29,Bahia,29031,Ilhéus-Itabuna,39,False,1991.0,1986.0,1986.0,1986,verified_legal_and_pam,BA Law 4.443 (9 May 1985); installed 1 Jan 1986,1,2906303,Canavieiras,Santa Luzia | desmembrado de Canavieiras | 1991 a 2010 Santa Luzia
+2928109,Santa Maria da Vitória,29,Bahia,29003,Santa Maria da Vitória,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Maria da Vitória | desmembrado de Rio das Eguas | 1900 Santa Maria da Victoria | 1911 Santa Maria | 1920 Santa Maria da Victoria | 1933 Santa Maria | 1940 a 1950 Santa Maria da Vitória | 1960 Santa Maria | 1970 a 2010 Santa Maria da Vitória
+2928208,Santana,29,Bahia,29003,Santa Maria da Vitória,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santana | desmembrado de Rio das Eguas | 1900 a 1920 Sant'Anna dos Brejos | 1933 Sant'Anna | 1940 a 2010 Santana
+2928307,Santanópolis,29,Bahia,29012,Feira de Santana,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santanópolis | desmembrado de Irará | 1970 a 2010 Santanópolis
+2928406,Santa Rita de Cássia,29,Bahia,29002,Cotegipe,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Rita de Cássia | 1872 Santa Rita do Rio Preto | 1900 Santa Rita | 1911 a 1920 Santa Rita do Rio Preto | 1933 a 1940 Rio Preto | 1950 Ibipetuba | 1960 a 2010 Santa Rita de Cássia
+2928505,Santa Terezinha,29,Bahia,29012,Feira de Santana,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santa Teresinha | desmembrado de Tapera | 1900 a 1920 Monte Cruzeiro | 1933 Santa Therezinha | 1940 a 2010 Santa Teresinha
+2928604,Santo Amaro,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santo Amaro | 1872 a 2010 Santo Amaro
+2928703,Santo Antônio de Jesus,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santo Antônio de Jesus | desmembrado de Nazareth | 1900 a 1911 Santo Antonio de Jesus | 1920 Santo Antônio de Jesus | 1933 Santo Antonio | 1940 a 2010 Santo Antônio de Jesus
+2928802,Santo Estêvão,29,Bahia,29012,Feira de Santana,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Santo Estêvão | desmembrado de São Gonçalo dos Campos | 1933 Santo Estevam | 1940 a 2010 Santo Estêvão
+2928901,São Desidério,29,Bahia,29001,Barreiras,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,São Desidério | desmembrado de Barreiras | 1970 a 2010 São Desidério
+2928950,São Domingos,29,Bahia,29016,Serrinha,39,False,1991.0,,,1990,census_proxy_unverified,,1,2933000,Valente,São Domingos | desmembrado de Valente | 1991 a 2010 São Domingos
+2929008,São Félix,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,São Félix | desmembrado de Cachoeira | 1900 São Felix | 1911 a 1920 São Felix do Paraguassú | 1933 São Felix | 1940 a 2010 São Félix
+2929057,São Félix do Coribe,29,Bahia,29003,Santa Maria da Vitória,39,False,1991.0,,,1990,census_proxy_unverified,,1,2909109,Coribe,São Félix do Coribe | desmembrado de Coribe (1) | 1991 a 2010 São Félix do Coribe
+2929107,São Felipe,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Felipe | desmembrado de Maragogipe | 1900 a 1911 São Felippe | 1920 São Felipe | 1933 São Felippe | 1940 São Felipe | 1950 a 1960 São Filipe | 1970 a 2010 São Felipe
+2929206,São Francisco do Conde,29,Bahia,29021,Salvador,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Francisco do Conde | 1872 a 1911 São Francisco | 1920 Villa de São Francisco | 1933 a 1940 São Francisco | 1950 a 2010 São Francisco do Conde
+2929255,São Gabriel,29,Bahia,29009,Irecê,39,False,1991.0,,,1990,census_proxy_unverified,,1,2914604,Irecê,São Gabriel | desmembrado de Irecê | 1991 a 2010 São Gabriel
+2929305,São Gonçalo dos Campos,29,Bahia,29012,Feira de Santana,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,São Gonçalo dos Campos | desmembrado de Cachoeira | 1900 a 1920 São Gonçalo dos Campos | 1933 a 1940 São Gonçalo | 1950 a 2010 São Gonçalo dos Campos
+2929354,São José da Vitória,29,Bahia,29031,Ilhéus-Itabuna,39,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 5.006 (13 Jun 1989); installed 1 Jan 1990,1,2904704,Buerarema,São José da Vitória | desmembrado de Buerarema | 1991 a 2010 São José da Vitória
+2929370,São José do Jacuípe,29,Bahia,29010,Jacobina,39,False,1991.0,,,1990,census_proxy_unverified,,1,2906873,Capim Grosso,São José do Jacuípe | desmembrado de Capim Grosso | 1991 a 2010 São José do Jacuípe
+2929404,São Miguel das Matas,29,Bahia,29024,Jequié,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Miguel das Matas | desmembrado de Santo Antonio de Jesus | 1900 a 1940 São Miguel | 1950 a 2010 São Miguel das Matas
+2929503,São Sebastião do Passé,29,Bahia,29019,Catu,39,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Sebastião do Passé | desmembrado de Villa de São Francisco | 1933 a 1940 São Sebastião | 1950 a 2010 São Sebastião do Passé
+2929602,Sapeaçu,29,Bahia,29020,Santo Antônio de Jesus,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Sapeaçu | desmembrado de Cruz das Almas | 1960 a 2010 Sapeaçu
+2929701,Sátiro Dias,29,Bahia,29017,Alagoinhas,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Sátiro Dias | desmembrado de Inhambupe | 1960 a 2010 Sátiro Dias
+2929750,Saubara,29,Bahia,29020,Santo Antônio de Jesus,39,False,1991.0,,1990.0,1990,pam_first_report_only,,1,2928604,Santo Amaro,Saubara | desmembrado de Santo Amaro | 1991 a 2010 Saubara
+2929800,Saúde,29,Bahia,29010,Jacobina,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Saúde | desmembrado de Jacobina | 1920 Saúde | anexado e desmembrado de Jacobina | 1940 a 2010 Saúde
+2929909,Seabra,29,Bahia,29023,Seabra,39,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Seabra | desmembrado de Lençóes | 1900 a 1911 Campestre | 1920 Dr. Seabra | 1933 a 2010 Seabra
+2930006,Sebastião Laranjeiras,29,Bahia,29026,Guanambi,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Sebastião Laranjeiras | desmembrado de Palmas de Monte Alto | 1970 a 2010 Sebastião Laranjeiras
+2930105,Senhor do Bonfim,29,Bahia,29008,Senhor do Bonfim,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Senhor do Bonfim | 1872 Villa Nova da Rainha | 1900 a 1933 Bomfim | 1940 Bonfim | 1950 a 2010 Senhor do Bonfim
+2930154,Serra do Ramalho,29,Bahia,29007,Bom Jesus da Lapa,40,False,1991.0,,1990.0,1990,pam_first_report_only,,1,2903904,Bom Jesus da Lapa,Serra do Ramalho | desmembrado de Bom Jesus da Lapa | 1991 a 2010 Serra do Ramalho
+2930204,Sento Sé,29,Bahia,29004,Juazeiro,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Sento Sé | 1872 a 1920 Sento Sé | 1933 Manoel Victorino | 1940 a 2010 Sento Sé
+2930303,Serra Dourada,29,Bahia,29003,Santa Maria da Vitória,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Serra Dourada | desmembrado de Santana | 1970 a 2010 Serra Dourada
+2930402,Serra Preta,29,Bahia,29012,Feira de Santana,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Serra Preta | desmembrado de Ipirá | 1960 a 2010 Serra Preta
+2930501,Serrinha,29,Bahia,29016,Serrinha,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Serrinha | desmembrado de Irará | 1900 a 2010 Serrinha
+2930600,Serrolândia,29,Bahia,29010,Jacobina,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Serrolândia | desmembrado de Jacobina | 1970 a 2010 Serrolândia
+2930709,Simões Filho,29,Bahia,29021,Salvador,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Simões Filho | desmembrado de Salvador | 1970 a 2010 Simões Filho
+2930758,Sítio do Mato,29,Bahia,29007,Bom Jesus da Lapa,40,False,1991.0,,1990.0,1990,pam_first_report_only,,1,2903904,Bom Jesus da Lapa,Sítio do Mato | desmembrado de Bom Jesus da Lapa | 1991 a 2010 Sítio do Mato
+2930766,Sítio do Quinto,29,Bahia,29013,Jeremoabo,40,False,1991.0,,,1990,census_proxy_unverified,,1,2918100,Jeremoabo,Sítio do Quinto | desmembrado de Jeremoabo | 1991 a 2010 Sítio do Quinto
+2930774,Sobradinho,29,Bahia,29004,Juazeiro,40,False,1991.0,,,1990,census_proxy_unverified,,1,2918407,Juazeiro,Sobradinho | desmembrado de Juazeiro (1) | 1991 a 2010 Sobradinho
+2930808,Souto Soares,29,Bahia,29009,Irecê,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Souto Soares | desmembrado de Seabra | 1970 a 2010 Souto Soares
+2930907,Tabocas do Brejo Velho,29,Bahia,29002,Cotegipe,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tabocas do Brejo Velho | desmembrado de Angical | 1970 a 2010 Tabocas do Brejo Velho
+2931004,Tanhaçu,29,Bahia,29027,Brumado,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tanhaçu | desmembrado de Ituaçu | 1970 a 2010 Tanhaçu
+2931053,Tanque Novo,29,Bahia,29022,Boquira,40,False,1991.0,,,1990,census_proxy_unverified,,1,2904209,Botuporã,Tanque Novo | desmembrado de Botuporã | 1991 a 2010 Tanque Novo
+2931103,Tanquinho,29,Bahia,29012,Feira de Santana,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tanquinho | desmembrado de Feira de Santana | 1960 a 2010 Tanquinho
+2931202,Taperoá,29,Bahia,29030,Valença,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Taperoá | 1872 a 2010 Taperoá
+2931301,Tapiramutá,29,Bahia,29011,Itaberaba,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tapiramutá | desmembrado de Mundo Novo | 1970 a 2010 Tapiramutá
+2931350,Teixeira de Freitas,29,Bahia,29032,Porto Seguro,40,False,1991.0,1986.0,1986.0,1986,verified_legal_and_pam,BA Law 4.452 (9 May 1985); installed 1 Jan 1986,2,2900801;2906907,Alcobaça;Caravelas,Teixeira de Freitas | desmembrado de Alcobaça (1) | 1991 a 2010 Teixeira de Freitas
+2931400,Teodoro Sampaio,29,Bahia,29012,Feira de Santana,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Teodoro Sampaio | desmembrado de Santo Amaro | 1970 a 2010 Teodoro Sampaio
+2931509,Teofilândia,29,Bahia,29016,Serrinha,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Teofilândia | desmembrado de Serrinha | 1970 a 2010 Teofilândia
+2931608,Teolândia,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Teolândia | desmembrado de Taperoá | 1970 a 2010 Teolândia
+2931707,Terra Nova,29,Bahia,29019,Catu,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Terra Nova | desmembrado de Santo Amaro | 1970 a 2010 Terra Nova
+2931806,Tremedal,29,Bahia,29027,Brumado,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tremedal | desmembrado de Condeúba | 1960 a 2010 Tremedal
+2931905,Tucano,29,Bahia,29014,Euclides da Cunha,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Tucano | 1872 Tucano | anexado e desmembrado de Cipó | 1940 a 2010 Tucano
+2932002,Uauá,29,Bahia,29014,Euclides da Cunha,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Uauá | desmembrado de Monte Santo | 1940 a 2010 Uauá
+2932101,Ubaíra,29,Bahia,29024,Jequié,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ubaíra | 1872 sede em Jequiriçá | 1900 a 1940 Areia | 1950 a 2010 Ubaíra
+2932200,Ubaitaba,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ubaitaba | desmembrado de Itacaré | 1940 Itapira | 1950 a 2010 Ubaitaba
+2932309,Ubatã,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ubatã | desmembrado de Ipiaú | 1960 a 2010 Ubatã
+2932408,Uibaí,29,Bahia,29009,Irecê,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Uibaí | desmembrado de Central | 1970 a 2010 Uibaí
+2932457,Umburanas,29,Bahia,29008,Senhor do Bonfim,40,False,1991.0,,,1990,census_proxy_unverified,,1,2906006,Campo Formoso,Umburanas | desmembrado de Campo Formoso | 1991 a 2010 Umburanas
+2932507,Una,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Una | desmembrado de Cannavieiras | 1900 a 2010 Una
+2932606,Urandi,29,Bahia,29026,Guanambi,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Urandi | desmembrado de Caetité | 1900 Villa Bella de Umburanas | 1911 Umburanas | 1920 Urandi | 1933 Urandy | 1940 a 2010 Urandi
+2932705,Uruçuca,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Uruçuca | desmembrado de Ilhéus | 1960 a 2010 Uruçuca
+2932804,Utinga,29,Bahia,29023,Seabra,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Utinga | desmembrado de Morro do Chapéu | 1960 a 2010 Utinga
+2932903,Valença,29,Bahia,29030,Valença,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Valença | 1872 a 2010 Valença
+2933000,Valente,29,Bahia,29016,Serrinha,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Valente | desmembrado de Conceição do Coité | 1960 a 2010 Valente
+2933059,Várzea da Roça,29,Bahia,29011,Itaberaba,40,False,1991.0,,,1990,census_proxy_unverified,,1,2920106,Mairi,Várzea da Roça | desmembrado de Mairi | 1991 a 2010 Várzea da Roça
+2933109,Várzea do Poço,29,Bahia,29010,Jacobina,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Várzea do Poço | desmembrado de Miguel Calmon | 1970 a 2010 Várzea do Poço
+2933158,Várzea Nova,29,Bahia,29010,Jacobina,40,False,1991.0,,,1990,census_proxy_unverified,,1,2917508,Jacobina,Várzea Nova | desmembrado de Jacobina | 1991 a 2010 Várzea Nova
+2933174,Varzedo,29,Bahia,29020,Santo Antônio de Jesus,40,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 5.002 (13 Jun 1989); installed 1 Jan 1990,2,2907301;2928703,Castro Alves;Santo Antônio de Jesus,Varzedo | desmembrado de Castro Alves | 1991 a 2010 Varzedo
+2933208,Vera Cruz,29,Bahia,29021,Salvador,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Vera Cruz | desmembrado de Itaparica | 1970 a 2010 Vera Cruz
+2933257,Vereda,29,Bahia,29032,Porto Seguro,40,False,1991.0,1990.0,1990.0,1990,verified_legal_and_pam,BA Law 4.838 (24 Feb 1989); installed 1 Jan 1990,1,2925501,Prado,Vereda | desmembrado de Prado | 1991 a 2010 Vereda
+2933307,Vitória da Conquista,29,Bahia,29028,Vitória da Conquista,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Vitória da Conquista | 1872 Victoria | 1900 a 1940 Conquista | 1950 a 2010 Vitória da Conquista
+2933406,Wagner,29,Bahia,29023,Seabra,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Wagner | desmembrado de Morro do Chapéo | 1920 Wagner | anexado e desmembrado de Lençóis | 1970 a 2010 Wagner
+2933455,Wanderley,29,Bahia,29002,Cotegipe,40,False,1991.0,,,1990,census_proxy_unverified,,1,2909406,Cotegipe,Wanderley | desmembrado de Cotegipe | 1991 a 2010 Wanderley
+2933505,Wenceslau Guimarães,29,Bahia,29031,Ilhéus-Itabuna,40,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Wenceslau Guimarães | desmembrado de Nilo Peçanha | 1970 a 2010 Wenceslau Guimarães
+2933604,Xique-Xique,29,Bahia,29006,Barra,40,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Xique-Xique | 1872 a 1911 Chique-Chique | 1920 Xique-Xique | 1933 a 1940 Chique-Chique | 1950 a 2010 Xique-Xique
+3200102,Afonso Cláudio,32,Espirito Santo,32007,Afonso Cláudio,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Afonso Cláudio | desmembrado de Cachoeiro de Santa Leopoldina | 1900 a 1911 Affonso Claudio | 1920 Afonso Cláudio | 1933 Affonso Cláudio | 1940 a 2010 Afonso Cláudio
+3200136,Águia Branca,32,Espirito Santo,32002,Nova Venécia,55,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.067 (11 May 1988); installed 1 Jan 1989,1,3204708,São Gabriel da Palha,Águia Branca | desmembrado de São Gabriel da Palha | 1991 a 2010 Águia Branca
+3200169,Água Doce do Norte,32,Espirito Santo,32001,Barra de São Francisco,55,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.066 (11 May 1988); installed 1 Jan 1989,1,3200904,Barra de São Francisco,Água Doce do Norte | desmembrado de Barra de São Francisco | 1991 a 2010 Água Doce do Norte
+3200201,Alegre,32,Espirito Santo,32011,Alegre,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Alegre | desmembrado de Cachoeiro de Itapemirim | 1900 Alegre | anexado e desmembrado de Cachoeiro de Itapemirim | 1933 a 2010 Alegre
+3200300,Alfredo Chaves,32,Espirito Santo,32010,Guarapari,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Alfredo Chaves | desmembrado de Benevente | 1900 Alfredo Chaves | anexado e desmembrado de Benevente | 1933 a 2010 Alfredo Chaves
+3200359,Alto Rio Novo,32,Espirito Santo,32003,Colatina,55,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.068 (11 May 1988); installed 1 Jan 1989,1,3204005,Pancas,Alto Rio Novo | desmembrado de Pancas | 1991 a 2010 Alto Rio Novo
+3200409,Anchieta,32,Espirito Santo,32010,Guarapari,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Anchieta | 1872 Benevente | 1900 a 1911 Anchieta | 1920 Benevente | 1933 a 2010 Anchieta
+3200508,Apiacá,32,Espirito Santo,32012,Cachoeiro de Itapemirim,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Apiacá | desmembrado de Mimoso do Sul | 1960 a 2010 Apiacá
+3200607,Aracruz,32,Espirito Santo,32006,Linhares,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Aracruz | 1872 a 1940 Santa Cruz | 1950 a 2010 Aracruz
+3200706,Atílio Vivácqua,32,Espirito Santo,32012,Cachoeiro de Itapemirim,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Atilio Vivacqua | desmembrado de Cachoeiro de Itapemirim | 1970 a 2010 Atilio Vivacqua
+3200805,Baixo Guandu,32,Espirito Santo,32003,Colatina,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Baixo Guandu | desmembrado de Collatina | 1940 a 2010 Baixo Guandu
+3200904,Barra de São Francisco,32,Espirito Santo,32001,Barra de São Francisco,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Barra de São Francisco | 1960 litígio MG/ES | 1970 a 2010 Barra de São Francisco
+3201001,Boa Esperança,32,Espirito Santo,32002,Nova Venécia,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Boa Esperança | desmembrado de São Mateus | 1970 a 2010 Boa Esperança
+3201100,Bom Jesus do Norte,32,Espirito Santo,32012,Cachoeiro de Itapemirim,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Bom Jesus do Norte | desmembrado de São José do Calçado | 1970 a 2010 Bom Jesus do Norte
+3201159,Brejetuba,32,Espirito Santo,32007,Afonso Cláudio,55,False,2000.0,,1997.0,1997,pam_first_report_only,,1,3200102,Afonso Cláudio,Brejetuba | desmembrado de Afonso Cláudio | 2000 a 2010 Brejetuba
+3201209,Cachoeiro de Itapemirim,32,Espirito Santo,32012,Cachoeiro de Itapemirim,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cachoeiro de Itapemirim | 1872 Cachoeiro de Itapemirim | 1900 a 1911 Cachoeiro do Itapemirim | 1920 Cachoeiro de Itapemirim | 1933 Cachoeiro do Itapemirim | 1940 a 2010 Cachoeiro de Itapemirim
+3201308,Cariacica,32,Espirito Santo,32009,Vitória,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Cariacica | desmembrado de Victoria | 1900 a 2010 Cariacica
+3201407,Castelo,32,Espirito Santo,32012,Cachoeiro de Itapemirim,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Castelo | desmembrado de Cachoeiro de Itapemirim | 1933 Castello | 1940 a 2010 Castelo
+3201506,Colatina,32,Espirito Santo,32003,Colatina,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Colatina | 1920 sede em Linhares | 1933 Collatina | 1940 a 2010 Colatina
+3201605,Conceição da Barra,32,Espirito Santo,32005,São Mateus,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Conceição da Barra | 1872 a 1900 Barra de São Matheus | 1911 a 2010 Conceição da Barra
+3201704,Conceição do Castelo,32,Espirito Santo,32007,Afonso Cláudio,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Conceição do Castelo | desmembrado de Castelo | 1970 a 2010 Conceição do Castelo
+3201803,Divino de São Lourenço,32,Espirito Santo,32011,Alegre,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Divino de São Lourenço | desmembrado de Guaçuí | 1970 a 2010 Divino de São Lourenço
+3201902,Domingos Martins,32,Espirito Santo,32007,Afonso Cláudio,55,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Domingos Martins | desmembrado de Vianna | 1900 Santa Isabel | 1911 a 1920 Santa Izabel | 1933 a 2010 Domingos Martins
+3202009,Dores do Rio Preto,32,Espirito Santo,32011,Alegre,55,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Dores do Rio Preto | desmembrado de Guaçuí | 1970 a 2010 Dores do Rio Preto
+3202108,Ecoporanga,32,Espirito Santo,32001,Barra de São Francisco,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ecoporanga | desmembrado de Mucurici | 1970 a 2010 Ecoporanga
+3202207,Fundão,32,Espirito Santo,32006,Linhares,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Fundão | 1872 a 1920 Nova Almeida | 1933 a 2010 Fundão
+3202256,Governador Lindenberg,32,Espirito Santo,32003,Colatina,56,False,2010.0,2001.0,2001.0,2001,verified_legal_and_pam,ES Law 5.638 (11 May 1998); installed 1 Jan 2001,1,3201506,Colatina,Governador Lindenberg | desmembrado de Colatina | 2010 Governador Lindenberg
+3202306,Guaçuí,32,Espirito Santo,32011,Alegre,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Guaçuí | desmembrado de Alegre | 1933 a 1940 Siqueira Campos | 1950 a 2010 Guaçuí
+3202405,Guarapari,32,Espirito Santo,32010,Guarapari,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Guarapari | 1872 a 1911 Guarapary | 1920 Guarapari | 1933 Guarapary | 1940 a 2010 Guarapari
+3202454,Ibatiba,32,Espirito Santo,32011,Alegre,56,False,1991.0,,,1990,census_proxy_unverified,,1,3203007,Iúna,Ibatiba | desmembrado de Iúna | 1991 a 2010 Ibatiba
+3202504,Ibiraçu,32,Espirito Santo,32006,Linhares,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Ibiraçu | desmembrado de Cachoeiro de Santa Leopoldina | 1900 Páo Gigante | 1911 a 1920 Pão Gigante | 1933 Páo Gigante | 1940 Pau Gigante | 1950 a 2010 Ibiraçu
+3202553,Ibitirama,32,Espirito Santo,32011,Alegre,56,False,1991.0,,1990.0,1990,pam_first_report_only,,1,3200201,Alegre,Ibitirama | desmembrado de Alegre | 1991 a 2010 Ibitirama
+3202603,Iconha,32,Espirito Santo,32010,Guarapari,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Iconha | 1920 sede em Piúma | 1933 a 2010 Iconha
+3202652,Irupi,32,Espirito Santo,32011,Alegre,56,False,2000.0,1993.0,,1993,verified_legal_no_pam,ES Law 4.520 (15 Oct 1991); installed 1 Jan 1993 (irupi.es.gov.br),1,3203007,Iúna,Irupi | desmembrado de Iúna | 2000 a 2010 Irupi
+3202702,Itaguaçu,32,Espirito Santo,32008,Santa Teresa,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itaguaçu | desmembrado de Affonso Claudio | 1920 Bôa Familia | 1933 Itaguassú | 1940 a 2010 Itaguaçu
+3202801,Itapemirim,32,Espirito Santo,32013,Itapemirim,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Itapemirim | 1872 a 2010 Itapemirim
+3202900,Itarana,32,Espirito Santo,32008,Santa Teresa,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Itarana | desmembrado de Itaguaçu | 1970 a 2010 Itarana
+3203007,Iúna,32,Espirito Santo,32011,Alegre,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Iúna | desmembrado de Cachoeiro de Itapemirim | 1900 a 1940 Rio Pardo | 1950 a 2010 Iúna
+3203056,Jaguaré,32,Espirito Santo,32005,São Mateus,56,False,1991.0,1983.0,1983.0,1983,verified_legal_and_pam,ES Law 3.445 (13 Oct 1981); installed 31 Jan 1983,1,3204906,São Mateus,Jaguaré | desmembrado de São Mateus | 1991 a 2010 Jaguaré
+3203106,Jerônimo Monteiro,32,Espirito Santo,32012,Cachoeiro de Itapemirim,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Jerônimo Monteiro | desmembrado de Alegre | 1960 a 2010 Jerônimo Monteiro
+3203130,João Neiva,32,Espirito Santo,32006,Linhares,56,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.069 (11 May 1988); installed 1 Jan 1989,1,3202504,Ibiraçu,João Neiva | desmembrado de Ibiraçu | 1991 a 2010 João Neiva
+3203163,Laranja da Terra,32,Espirito Santo,32007,Afonso Cláudio,56,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.070 (11 May 1988); installed 1 Jan 1989,1,3200102,Afonso Cláudio,Laranja da Terra | desmembrado de Afonso Cláudio | 1991 a 2010 Laranja da Terra
+3203205,Linhares,32,Espirito Santo,32006,Linhares,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Linhares | 1872 a 1920 Linhares | 1933 sede em Collatina | desmembrado de Colatina | 1950 a 2010 Linhares
+3203304,Mantenópolis,32,Espirito Santo,32001,Barra de São Francisco,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mantenópolis | 1960 litígio MG/ES | 1970 a 2010 Mantenópolis
+3203320,Marataízes,32,Espirito Santo,32013,Itapemirim,56,False,2000.0,,,1997,census_proxy_unverified,,1,3202801,Itapemirim,Marataízes | desmembrado de Itapemirim | 2000 a 2010 Marataízes
+3203346,Marechal Floriano,32,Espirito Santo,32007,Afonso Cláudio,56,False,2000.0,1993.0,1995.0,1993,verified_legal_and_pam,ES Law 4.571 (31 Oct 1991); installed 1 Jan 1993 (marechalfloriano.es.gov.br; PAM starts 1995),1,3201902,Domingos Martins,Marechal Floriano | desmembrado de Domingos Martins | 2000 a 2010 Marechal Floriano
+3203353,Marilândia,32,Espirito Santo,32003,Colatina,56,False,1991.0,1983.0,1983.0,1983,verified_legal_and_pam,ES Law 3.347 (14 May 1980); installed 31 Jan 1983,1,3201506,Colatina,Marilândia | desmembrado de Colatina | 1991 a 2010 Marilândia
+3203403,Mimoso do Sul,32,Espirito Santo,32012,Cachoeiro de Itapemirim,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Mimoso do Sul | desmembrado de Cachoeiro de Itapemirim | 1900 Itabapoana | 1911 a 1920 São Pedro de Itabapoana | 1933 a 1940 João Pessoa | 1950 a 2010 Mimoso do Sul
+3203502,Montanha,32,Espirito Santo,32004,Montanha,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Montanha | desmembrado de Conceição da Barra (1) | 1970 a 2010 Montanha
+3203601,Mucurici,32,Espirito Santo,32004,Montanha,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Mucurici | desmembrado de Conceição da Barra | 1960 a 2010 Mucurici
+3203700,Muniz Freire,32,Espirito Santo,32011,Alegre,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Muniz Freire | desmembrado de Cachoeiro de Itapemirim | 1900 Muniz Freire | 1911 a 1920 Espirito Santo do Rio Pardo | 1933 a 2010 Muniz Freire
+3203809,Muqui,32,Espirito Santo,32012,Cachoeiro de Itapemirim,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Muqui | desmembrado de Cachoeiro do Itapemirim | 1920 a 1933 São João do Muquy | 1940 São João do Muqui | 1950 a 2010 Muqui
+3203908,Nova Venécia,32,Espirito Santo,32002,Nova Venécia,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Nova Venécia | desmembrado de São Mateus | 1960 a 2010 Nova Venécia
+3204005,Pancas,32,Espirito Santo,32003,Colatina,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Pancas | desmembrado de Colatina | 1970 a 2010 Pancas
+3204054,Pedro Canário,32,Espirito Santo,32005,São Mateus,56,False,1991.0,1985.0,1985.0,1985,verified_legal_and_pam,ES Law 3.627 (23 Dec 1983); installed 1 Jan 1985,1,3201605,Conceição da Barra,Pedro Canário | desmembrado de Conceição da Barra | 1991 a 2010 Pedro Canário
+3204104,Pinheiros,32,Espirito Santo,32004,Montanha,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Pinheiros | desmembrado de Conceição da Barra | 1970 a 2010 Pinheiros
+3204203,Piúma,32,Espirito Santo,32010,Guarapari,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Piúma | desmembrado de Benevente | 1900 Piúma | 1911 Piuma | 1920 Piúma | 1933 sede em Iconha | desmembrado de Iconha | 1970 a 2010 Piúma
+3204252,Ponto Belo,32,Espirito Santo,32004,Montanha,56,False,2000.0,1997.0,1997.0,1997,verified_legal_and_pam,ES Law 4.909 (30 Mar 1994); installed 1 Jan 1997,1,3203601,Mucurici,Ponto Belo | desmembrado de Mucurici | 2000 a 2010 Ponto Belo
+3204302,Presidente Kennedy,32,Espirito Santo,32013,Itapemirim,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Presidente Kennedy | desmembrado de Itapemirim | 1970 a 2010 Presidente Kennedy
+3204351,Rio Bananal,32,Espirito Santo,32006,Linhares,56,False,1991.0,1983.0,1983.0,1983,verified_legal_and_pam,ES Law 3.293 (14 Sep 1979); installed 31 Jan 1983,1,3203205,Linhares,Rio Bananal | desmembrado de Linhares | 1991 a 2010 Rio Bananal
+3204401,Rio Novo do Sul,32,Espirito Santo,32010,Guarapari,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Rio Novo do Sul | desmembrado de Itapemirim | 1900 a 1940 Rio Novo | 1950 Itapoama | 1960 a 2010 Rio Novo do Sul
+3204500,Santa Leopoldina,32,Espirito Santo,32008,Santa Teresa,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santa Leopoldina | desmembrado de Victoria | 1900 Santa Leopoldina | 1911 Porto do Cachoeiro de Santa Leopoldina | 1920 a 1940 Cachoeiro de Santa Leopoldina | 1950 a 2010 Santa Leopoldina
+3204559,Santa Maria de Jetibá,32,Espirito Santo,32008,Santa Teresa,56,False,1991.0,1989.0,1989.0,1989,verified_legal_and_pam,ES Law 4.067 (6 May 1988); installed 1 Jan 1989,1,3204500,Santa Leopoldina,Santa Maria de Jetibá | desmembrado de Santa Leopoldina | 1991 a 2010 Santa Maria de Jetibá
+3204609,Santa Teresa,32,Espirito Santo,32008,Santa Teresa,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Santa Teresa | desmembrado de Cachoeiro de Santa Leopoldina | 1900 a 1911 Santa Thereza | 1920 Santa Teresa | 1933 Santa Thereza | 1940 a 2010 Santa Teresa
+3204658,São Domingos do Norte,32,Espirito Santo,32003,Colatina,56,False,2000.0,1993.0,1993.0,1993,verified_legal_and_pam,ES Law 4.347 (30 Mar 1990); installed 1 Jan 1993,1,3201506,Colatina,São Domingos do Norte | desmembrado de Colatina | 2000 a 2010 São Domingos do Norte
+3204708,São Gabriel da Palha,32,Espirito Santo,32002,Nova Venécia,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Gabriel da Palha | desmembrado de Colatina | 1970 a 2010 São Gabriel da Palha
+3204807,São José do Calçado,32,Espirito Santo,32012,Cachoeiro de Itapemirim,56,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,São José do Calçado | desmembrado de Itabapoana | 1900 a 1911 Calçado | 1920 a 2010 São José do Calçado
+3204906,São Mateus,32,Espirito Santo,32005,São Mateus,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,São Mateus | 1872 a 1911 São Matheus | 1920 São Mateus | 1933 São Matheus | 1940 a 2010 São Mateus
+3204955,São Roque do Canaã,32,Espirito Santo,32008,Santa Teresa,56,False,2000.0,1997.0,1997.0,1997,verified_legal_and_pam,ES Law 5.060 (15 Jun 1995); installed 1 Jan 1997,1,3204609,Santa Teresa,São Roque do Canaã | desmembrado de Santa Teresa | 2000 a 2010 São Roque do Canaã
+3205002,Serra,32,Espirito Santo,32009,Vitória,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Serra | 1872 a 2010 Serra
+3205010,Sooretama,32,Espirito Santo,32006,Linhares,56,False,2000.0,1997.0,1997.0,1997,verified_legal_and_pam,ES Law 4.893 (30 Mar 1994); installed 1 Jan 1997,1,3203205,Linhares,Sooretama | desmembrado de Linhares | 2000 a 2010 Sooretama
+3205036,Vargem Alta,32,Espirito Santo,32012,Cachoeiro de Itapemirim,56,False,1991.0,,1989.0,1989,pam_first_report_only,,1,3201209,Cachoeiro de Itapemirim,Vargem Alta | desmembrado de Cachoeiro de Itapemirim | 1991 a 2010 Vargem Alta
+3205069,Venda Nova do Imigrante,32,Espirito Santo,32007,Afonso Cláudio,56,False,1991.0,,,1990,census_proxy_unverified,,1,3201704,Conceição do Castelo,Venda Nova do Imigrante | desmembrado de Conceição do Castelo | 1991 a 2010 Venda Nova do Imigrante
+3205101,Viana,32,Espirito Santo,32009,Vitória,56,True,,1970.0,1974.0,1970,existed_1970,Existed at 1970 census,0,,,Viana | 1872 a 1911 Vianna | 1920 Viana | 1933 Vianna | 1940 Viana | 1950 Jabaeté | 1960 a 2010 Viana
+3205150,Vila Pavão,32,Espirito Santo,32002,Nova Venécia,56,False,2000.0,1993.0,1993.0,1993,verified_legal_and_pam,ES Law 4.517 (14 Jan 1991); PAM starts 1993,1,3203908,Nova Venécia,Vila Pavão | desmembrado de Nova Venécia | 2000 a 2010 Vila Pavão
+3205176,Vila Valério,32,Espirito Santo,32002,Nova Venécia,57,False,2000.0,1997.0,1997.0,1997,verified_legal_and_pam,ES Law 4.918 (30 Mar 1994); installed 1 Jan 1997,2,3204708;3203205,São Gabriel da Palha;Linhares,Vila Valério | desmembrado de São Gabriel da Palha e Linhares | 2000 a 2010 Vila Valério
+3205200,Vila Velha,32,Espirito Santo,32009,Vitória,57,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Vila Velha | 1872 Espirito Santo | anexado e desmembrado de Victória | 1940 a 1950 Espírito Santo | 1960 a 2010 Vila Velha
+3205309,Vitória,32,Espirito Santo,32009,Vitória,57,True,,1970.0,,1970,existed_1970,Existed at 1970 census,0,,,Vitória | 1872 a 1911 Victoria | 1920 Vitória | 1933 Victória | 1940 a 2010 Vitória

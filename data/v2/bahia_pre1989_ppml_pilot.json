@@ -1,0 +1,78 @@
+{
+  "zero_post1988_outcomes_used_in_calculations": true,
+  "max_real_year_used": 1988,
+  "n_sim_worlds": 250,
+  "estimator_tested": "Exact frozen P1-Primary unweighted/no-offset PPML + P1-S4a joint pre-trend PPML + space-time Bartlett Conley HAC (L=3)",
+  "real_1974_1988_inmap36_ppml_pretrend": {
+    "linear_trend_per_yr_beta": -0.03566,
+    "linear_trend_conley100_L3_se": 0.01377,
+    "linear_trend_conley100_L3_p": 0.0096,
+    "diff_84_88_minus_74_83_beta": -0.22665,
+    "diff_84_88_minus_74_83_conley100_L3_se": 0.11976,
+    "diff_84_88_minus_74_83_conley100_L3_p": 0.05843
+  },
+  "regime_A_raw_multiplicative_blocks": {
+    "loss_0pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.136,
+      "P1_Primary_PPML_conley100_L3_rej": 0.132,
+      "P1_Primary_PPML_conley150_L3_rej": 0.168,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.124,
+      "mean_beta_p1": 0.0047,
+      "mean_beta_s4a": 0.0068
+    },
+    "loss_-30pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.288,
+      "P1_Primary_PPML_conley100_L3_rej": 0.304,
+      "P1_Primary_PPML_conley150_L3_rej": 0.32,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.228,
+      "mean_beta_p1": -0.1276,
+      "mean_beta_s4a": -0.1254
+    },
+    "loss_-50pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.552,
+      "P1_Primary_PPML_conley100_L3_rej": 0.548,
+      "P1_Primary_PPML_conley150_L3_rej": 0.552,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.452,
+      "mean_beta_p1": -0.2406,
+      "mean_beta_s4a": -0.2486
+    }
+  },
+  "regime_B_detrended_multiplicative_blocks": {
+    "loss_0pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.0,
+      "P1_Primary_PPML_conley100_L3_rej": 0.004,
+      "P1_Primary_PPML_conley150_L3_rej": 0.012,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.008,
+      "mean_beta_p1": -0.0058,
+      "mean_beta_s4a": -0.0042
+    },
+    "loss_-30pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.244,
+      "P1_Primary_PPML_conley100_L3_rej": 0.324,
+      "P1_Primary_PPML_conley150_L3_rej": 0.412,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.22,
+      "mean_beta_p1": -0.1346,
+      "mean_beta_s4a": -0.1365
+    },
+    "loss_-50pct": {
+      "converged_p1": 250,
+      "converged_s4a": 250,
+      "P1_Primary_PPML_conley50_L3_rej": 0.676,
+      "P1_Primary_PPML_conley100_L3_rej": 0.74,
+      "P1_Primary_PPML_conley150_L3_rej": 0.748,
+      "P1_S4a_JointTrend_PPML_conley100_L3_rej": 0.6,
+      "mean_beta_p1": -0.2376,
+      "mean_beta_s4a": -0.2465
+    }
+  }
+}

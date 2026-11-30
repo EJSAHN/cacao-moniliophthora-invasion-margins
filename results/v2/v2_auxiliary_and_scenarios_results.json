@@ -1,0 +1,554 @@
+{
+  "execution_timestamp": "2026-11-29T03:04:44",
+  "elapsed_seconds": 0.7,
+  "aux_1_bahia_descriptive_and_es_comparison": {
+    "role": "AUXILIARY_ONLY (1 treated vs 1 control state; 90.77% ES concentration in Linhares; ES 1987-89 drop)",
+    "bahia_statewide_descriptive": {
+      "ba_mean_prod_1974_83": 276988.1,
+      "ba_mean_prod_1984_88": 329715.8,
+      "ba_peak_prod_year": 1986,
+      "ba_peak_prod_tonnes": 395486.0,
+      "ba_mean_prod_1990_95": 269563.7,
+      "ba_mean_prod_1996_00": 192291.6,
+      "ba_trough_1990_05_year": 2002,
+      "ba_trough_1990_05_tonnes": 110205.0,
+      "ba_pct_drop_84_88_to_96_00": -41.68,
+      "ba_pct_drop_84_88_to_2000": -58.28,
+      "ba_area_step_1991_to_1992_pct": 11.7
+    },
+    "multi_baseline_did": {
+      "1984_88_primary": {
+        "post_1990_95": {
+          "weighted_log_Q": 0.0733,
+          "weighted_pct_Q": 7.61,
+          "weighted_log_A": 0.0742,
+          "weighted_pct_A": 7.7,
+          "weighted_log_Y": -0.0008,
+          "weighted_pct_Y": -0.08,
+          "unweighted_log_Q": -0.4573,
+          "unweighted_pct_Q": -36.7,
+          "unweighted_log_A": -0.2399,
+          "unweighted_log_Y": -0.2173
+        },
+        "post_1996_00": {
+          "weighted_log_Q": -0.5977,
+          "weighted_pct_Q": -44.99,
+          "weighted_log_A": 0.1155,
+          "weighted_pct_A": 12.24,
+          "weighted_log_Y": -0.7132,
+          "weighted_pct_Y": -50.99,
+          "unweighted_log_Q": -0.6294,
+          "unweighted_pct_Q": -46.71,
+          "unweighted_log_A": -0.1377,
+          "unweighted_log_Y": -0.4917
+        },
+        "post_1990_00": {
+          "weighted_log_Q": -0.2316,
+          "weighted_pct_Q": -20.67,
+          "weighted_log_A": 0.0931,
+          "weighted_pct_A": 9.75,
+          "weighted_log_Y": -0.3247,
+          "weighted_pct_Y": -27.72,
+          "unweighted_log_Q": -0.5374,
+          "unweighted_pct_Q": -41.57,
+          "unweighted_log_A": -0.1985,
+          "unweighted_log_Y": -0.3389
+        }
+      },
+      "1982_88": {
+        "post_1990_95": {
+          "weighted_log_Q": 0.1168,
+          "weighted_pct_Q": 12.39,
+          "weighted_log_A": 0.0851,
+          "weighted_pct_A": 8.88,
+          "weighted_log_Y": 0.0318,
+          "weighted_pct_Y": 3.23,
+          "unweighted_log_Q": -0.3898,
+          "unweighted_pct_Q": -32.28,
+          "unweighted_log_A": -0.2375,
+          "unweighted_log_Y": -0.1523
+        },
+        "post_1996_00": {
+          "weighted_log_Q": -0.5542,
+          "weighted_pct_Q": -42.55,
+          "weighted_log_A": 0.1264,
+          "weighted_pct_A": 13.47,
+          "weighted_log_Y": -0.6806,
+          "weighted_pct_Y": -49.37,
+          "unweighted_log_Q": -0.5594,
+          "unweighted_pct_Q": -42.84,
+          "unweighted_log_A": -0.135,
+          "unweighted_log_Y": -0.4244
+        },
+        "post_1990_00": {
+          "weighted_log_Q": -0.1881,
+          "weighted_pct_Q": -17.15,
+          "weighted_log_A": 0.104,
+          "weighted_pct_A": 10.96,
+          "weighted_log_Y": -0.2921,
+          "weighted_pct_Y": -25.33,
+          "unweighted_log_Q": -0.4677,
+          "unweighted_pct_Q": -37.36,
+          "unweighted_log_A": -0.1964,
+          "unweighted_log_Y": -0.2713
+        }
+      },
+      "1986_88": {
+        "post_1990_95": {
+          "weighted_log_Q": -0.0952,
+          "weighted_pct_Q": -9.08,
+          "weighted_log_A": 0.0562,
+          "weighted_pct_A": 5.79,
+          "weighted_log_Y": -0.1514,
+          "weighted_pct_Y": -14.05,
+          "unweighted_log_Q": -0.4755,
+          "unweighted_pct_Q": -37.84,
+          "unweighted_log_A": -0.2259,
+          "unweighted_log_Y": -0.2496
+        },
+        "post_1996_00": {
+          "weighted_log_Q": -0.7662,
+          "weighted_pct_Q": -53.52,
+          "weighted_log_A": 0.0976,
+          "weighted_pct_A": 10.25,
+          "weighted_log_Y": -0.8638,
+          "weighted_pct_Y": -57.84,
+          "unweighted_log_Q": -0.6426,
+          "unweighted_pct_Q": -47.41,
+          "unweighted_log_A": -0.1115,
+          "unweighted_log_Y": -0.5311
+        },
+        "post_1990_00": {
+          "weighted_log_Q": -0.4001,
+          "weighted_pct_Q": -32.97,
+          "weighted_log_A": 0.0752,
+          "weighted_pct_A": 7.81,
+          "weighted_log_Y": -0.4753,
+          "weighted_pct_Y": -37.83,
+          "unweighted_log_Q": -0.5548,
+          "unweighted_pct_Q": -42.58,
+          "unweighted_log_A": -0.1772,
+          "unweighted_log_Y": -0.3776
+        }
+      },
+      "1988_single_yr": {
+        "post_1990_95": {
+          "weighted_log_Q": -0.4837,
+          "weighted_pct_Q": -38.35,
+          "weighted_log_A": 0.0089,
+          "weighted_pct_A": 0.9,
+          "weighted_log_Y": -0.4926,
+          "weighted_pct_Y": -38.9,
+          "unweighted_log_Q": -0.6165,
+          "unweighted_pct_Q": -46.02,
+          "unweighted_log_A": -0.3017,
+          "unweighted_log_Y": -0.3148
+        },
+        "post_1996_00": {
+          "weighted_log_Q": -1.1547,
+          "weighted_pct_Q": -68.48,
+          "weighted_log_A": 0.0503,
+          "weighted_pct_A": 5.16,
+          "weighted_log_Y": -1.205,
+          "weighted_pct_Y": -70.03,
+          "unweighted_log_Q": -0.7759,
+          "unweighted_pct_Q": -53.97,
+          "unweighted_log_A": -0.1734,
+          "unweighted_log_Y": -0.6026
+        },
+        "post_1990_00": {
+          "weighted_log_Q": -0.7886,
+          "weighted_pct_Q": -54.55,
+          "weighted_log_A": 0.0278,
+          "weighted_pct_A": 2.82,
+          "weighted_log_Y": -0.8164,
+          "weighted_pct_Y": -55.8,
+          "unweighted_log_Q": -0.6951,
+          "unweighted_pct_Q": -50.1,
+          "unweighted_log_A": -0.2496,
+          "unweighted_log_Y": -0.4455
+        }
+      }
+    },
+    "in_time_placebos": {
+      "placebo_79_84_vs_74_78": {
+        "weighted_log_Q": 0.0132,
+        "weighted_pct_Q": 1.33
+      },
+      "placebo_84_88_vs_79_83": {
+        "weighted_log_Q": 0.1899,
+        "weighted_pct_Q": 20.91
+      }
+    },
+    "sample_scope_note": "weighted_* rows aggregate statewide observed sums across all 107 closed Bahia AMCs vs all 33 closed Espirito Santo AMCs (0.0 t state tonnage diff); unweighted_* rows average across the 89 established complete Bahia AMCs vs 8 established complete Espirito Santo AMCs."
+  },
+  "aux_2_state_ascm_descriptive": {
+    "role": "DESCRIPTIVE_SUPPLEMENTARY_ONLY (3 donors; truncated at 2000 pre-ES onset; shared fixed donor weights)",
+    "donors": [
+      "Esp\u00edrito Santo",
+      "Par\u00e1",
+      "Amazonas"
+    ],
+    "shared_donor_weights": {
+      "Esp\u00edrito Santo": 0.5104,
+      "Par\u00e1": 0.064,
+      "Amazonas": 0.1506
+    },
+    "post_1990_2000_prod": {
+      "mean_gap": -0.2482,
+      "pct_gap": -21.98,
+      "pre_rmspe": 0.1139,
+      "rmspe_ratio": 4.23
+    },
+    "post_1990_2000_area": {
+      "mean_gap": 0.1696,
+      "pct_gap": 18.49
+    },
+    "post_1990_2000_yield_recomp": {
+      "mean_gap": -0.4178,
+      "pct_gap": -34.15
+    }
+  },
+  "aux_3_ghana_exploratory": {
+    "role": "EXPLORATORY_ONLY (geographic wet-season sensitivity heterogeneity; NOT causal P. megakarya attribution; Ali et al. 2016 DOI 10.1111/ppa.12496 confirms presence in Eastern/Brong Ahafo/Central)",
+    "results": {
+      "western_volta_vs_rest": [
+        {
+          "product": "TAMSAT_main",
+          "n_districts": 66,
+          "unadjusted_diff": -0.06019,
+          "unadjusted_conley100_se": 0.01051,
+          "unadjusted_conley100_p": 0.0,
+          "geo_dry_ctrl_diff": -0.06784,
+          "geo_dry_ctrl_conley100_se": 0.01881,
+          "geo_dry_ctrl_conley100_p": 0.00031,
+          "geo_dry_ctrl_conley50_p": 0.00019,
+          "geo_dry_ctrl_conley150_p": 0.00029,
+          "unadjusted_holm_fwer_p": 0.0,
+          "geo_dry_ctrl_holm_fwer_p": 0.00124
+        },
+        {
+          "product": "CHIRPS",
+          "n_districts": 66,
+          "unadjusted_diff": -0.0261,
+          "unadjusted_conley100_se": 0.01733,
+          "unadjusted_conley100_p": 0.13214,
+          "geo_dry_ctrl_diff": -0.04024,
+          "geo_dry_ctrl_conley100_se": 0.03016,
+          "geo_dry_ctrl_conley100_p": 0.18207,
+          "geo_dry_ctrl_conley50_p": 0.16374,
+          "geo_dry_ctrl_conley150_p": 0.19538,
+          "unadjusted_holm_fwer_p": 0.13214,
+          "geo_dry_ctrl_holm_fwer_p": 0.26218
+        },
+        {
+          "product": "PERSIANN",
+          "n_districts": 66,
+          "unadjusted_diff": -0.0352,
+          "unadjusted_conley100_se": 0.01509,
+          "unadjusted_conley100_p": 0.01964,
+          "geo_dry_ctrl_diff": -0.04762,
+          "geo_dry_ctrl_conley100_se": 0.01567,
+          "geo_dry_ctrl_conley100_p": 0.00237,
+          "geo_dry_ctrl_conley50_p": 0.00238,
+          "geo_dry_ctrl_conley150_p": 0.00361,
+          "unadjusted_holm_fwer_p": 0.05451,
+          "geo_dry_ctrl_holm_fwer_p": 0.00711
+        },
+        {
+          "product": "TAMSAT_025",
+          "n_districts": 65,
+          "unadjusted_diff": -0.03028,
+          "unadjusted_conley100_se": 0.01282,
+          "unadjusted_conley100_p": 0.01817,
+          "geo_dry_ctrl_diff": -0.02856,
+          "geo_dry_ctrl_conley100_se": 0.01892,
+          "geo_dry_ctrl_conley100_p": 0.13109,
+          "geo_dry_ctrl_conley50_p": 0.11993,
+          "geo_dry_ctrl_conley150_p": 0.12362,
+          "unadjusted_holm_fwer_p": 0.05451,
+          "geo_dry_ctrl_holm_fwer_p": 0.26218
+        }
+      ],
+      "west_ashanti_ba_vs_east_central": [
+        {
+          "product": "TAMSAT_main",
+          "n_districts": 66,
+          "unadjusted_diff": -0.03334,
+          "unadjusted_conley100_se": 0.01595,
+          "unadjusted_conley100_p": 0.03664,
+          "geo_dry_ctrl_diff": -0.0516,
+          "geo_dry_ctrl_conley100_se": 0.02725,
+          "geo_dry_ctrl_conley100_p": 0.05829,
+          "geo_dry_ctrl_conley50_p": 0.03199,
+          "geo_dry_ctrl_conley150_p": 0.0718,
+          "unadjusted_holm_fwer_p": 0.14656,
+          "geo_dry_ctrl_holm_fwer_p": 0.17487
+        },
+        {
+          "product": "CHIRPS",
+          "n_districts": 66,
+          "unadjusted_diff": -0.00066,
+          "unadjusted_conley100_se": 0.01201,
+          "unadjusted_conley100_p": 0.95594,
+          "geo_dry_ctrl_diff": -0.02273,
+          "geo_dry_ctrl_conley100_se": 0.03018,
+          "geo_dry_ctrl_conley100_p": 0.45134,
+          "geo_dry_ctrl_conley50_p": 0.37211,
+          "geo_dry_ctrl_conley150_p": 0.47843,
+          "unadjusted_holm_fwer_p": 1.0,
+          "geo_dry_ctrl_holm_fwer_p": 0.45134
+        },
+        {
+          "product": "PERSIANN",
+          "n_districts": 66,
+          "unadjusted_diff": -0.00721,
+          "unadjusted_conley100_se": 0.01342,
+          "unadjusted_conley100_p": 0.59129,
+          "geo_dry_ctrl_diff": -0.03267,
+          "geo_dry_ctrl_conley100_se": 0.02073,
+          "geo_dry_ctrl_conley100_p": 0.115,
+          "geo_dry_ctrl_conley50_p": 0.07929,
+          "geo_dry_ctrl_conley150_p": 0.12697,
+          "unadjusted_holm_fwer_p": 1.0,
+          "geo_dry_ctrl_holm_fwer_p": 0.23
+        },
+        {
+          "product": "TAMSAT_025",
+          "n_districts": 65,
+          "unadjusted_diff": -0.01108,
+          "unadjusted_conley100_se": 0.01428,
+          "unadjusted_conley100_p": 0.43759,
+          "geo_dry_ctrl_diff": -0.04431,
+          "geo_dry_ctrl_conley100_se": 0.02001,
+          "geo_dry_ctrl_conley100_p": 0.02682,
+          "geo_dry_ctrl_conley50_p": 0.01757,
+          "geo_dry_ctrl_conley150_p": 0.0265,
+          "unadjusted_holm_fwer_p": 1.0,
+          "geo_dry_ctrl_holm_fwer_p": 0.10728
+        }
+      ]
+    },
+    "source_unit_and_scope_note": "First-stage slopes from Albright et al. (2026) Zenodo Record 22032339 represent fractional production (production divided by fitted trend) per 1 local standardized rainfall SD (not yield/ha or per mm). Main products span 66 districts sharing 11 rainfall grid cells; TAMSAT_025 covers 65 districts across 49 cells (Cape Coast excluded). Broad high-exposure split includes Western, Ashanti, Brong Ahafo, and Volta. Long-run mean rainfall and pre-period production scale are absent from the published/curated district coefficient table."
+  },
+  "aux_4_conditional_biosecurity_scenarios": {
+    "role": "CONDITIONAL_SCENARIO_ANALYSIS_ONLY (exact dynamic sum_{h=1..15}[1-exp(ATT_h)] with real estimated CS joint covariance; no empirical ROI claim)",
+    "west_africa_2020_24_baseline": {
+      "cote_divoire_mean_tonnes": 2100066.6,
+      "ghana_mean_tonnes": 742877.0,
+      "combined_civ_gha_mean_tonnes": 2842943.6,
+      "share_of_world_57panel_pct": 51.85
+    },
+    "eudr_framing_note": "EU Deforestation Regulation (applicable 2026-12-30 large operators / 2027-06-30 SMEs) is an EU market-access regulation, not a physical ban on West African land conversion.",
+    "scenarios": {
+      "Mon_Pre5Mean1k_7_PRIMARY": {
+        "annual_crop_equivalents_15yr_point": 5.787,
+        "annual_crop_equivalents_15yr_ci95": [
+          0.602,
+          8.765
+        ],
+        "cum_loss_million_tonnes_point": 16.45,
+        "cum_loss_million_tonnes_ci95": [
+          1.71,
+          24.92
+        ],
+        "ci95_spans_zero": false,
+        "valuation_and_breakeven_5pct_discount": {
+          "price_2500_usd_t": {
+            "pv_loss_usd_bn_point": 26.36,
+            "pv_loss_usd_bn_ci95": [
+              2.96,
+              40.39
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.394,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.984,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 1.969
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.394,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.984,
+              "cost_50M_yr_t0_prob_reduction_pp": 1.969
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_3500_usd_t": {
+            "pv_loss_usd_bn_point": 36.9,
+            "pv_loss_usd_bn_ci95": [
+              4.14,
+              56.55
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.281,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.703,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 1.406
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.281,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.703,
+              "cost_50M_yr_t0_prob_reduction_pp": 1.406
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_5000_usd_t": {
+            "pv_loss_usd_bn_point": 52.72,
+            "pv_loss_usd_bn_ci95": [
+              5.92,
+              80.79
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.197,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.492,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 0.984
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.197,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.492,
+              "cost_50M_yr_t0_prob_reduction_pp": 0.984
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          }
+        }
+      },
+      "Mon_PreMax1k_8_S1": {
+        "annual_crop_equivalents_15yr_point": 6.294,
+        "annual_crop_equivalents_15yr_ci95": [
+          1.409,
+          9.041
+        ],
+        "cum_loss_million_tonnes_point": 17.89,
+        "cum_loss_million_tonnes_ci95": [
+          4.0,
+          25.7
+        ],
+        "ci95_spans_zero": false,
+        "valuation_and_breakeven_5pct_discount": {
+          "price_2500_usd_t": {
+            "pv_loss_usd_bn_point": 29.18,
+            "pv_loss_usd_bn_ci95": [
+              6.91,
+              42.22
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.356,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.889,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 1.779
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.356,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.889,
+              "cost_50M_yr_t0_prob_reduction_pp": 1.779
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_3500_usd_t": {
+            "pv_loss_usd_bn_point": 40.85,
+            "pv_loss_usd_bn_ci95": [
+              9.67,
+              59.1
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.254,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.635,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 1.27
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.254,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.635,
+              "cost_50M_yr_t0_prob_reduction_pp": 1.27
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_5000_usd_t": {
+            "pv_loss_usd_bn_point": 58.36,
+            "pv_loss_usd_bn_ci95": [
+              13.82,
+              84.43
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.178,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 0.445,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 0.889
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.178,
+              "cost_25M_yr_t0_prob_reduction_pp": 0.445,
+              "cost_50M_yr_t0_prob_reduction_pp": 0.889
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          }
+        }
+      },
+      "All_Invaded_18_S2": {
+        "annual_crop_equivalents_15yr_point": 2.811,
+        "annual_crop_equivalents_15yr_ci95": [
+          -3.631,
+          6.653
+        ],
+        "cum_loss_million_tonnes_point": 7.99,
+        "cum_loss_million_tonnes_ci95": [
+          -10.32,
+          18.91
+        ],
+        "ci95_spans_zero": true,
+        "valuation_and_breakeven_5pct_discount": {
+          "price_2500_usd_t": {
+            "pv_loss_usd_bn_point": 12.86,
+            "pv_loss_usd_bn_ci95": [
+              -15.68,
+              30.55
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.807,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 2.018,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 4.037
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.807,
+              "cost_25M_yr_t0_prob_reduction_pp": 2.018,
+              "cost_50M_yr_t0_prob_reduction_pp": 4.037
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_3500_usd_t": {
+            "pv_loss_usd_bn_point": 18.0,
+            "pv_loss_usd_bn_ci95": [
+              -21.96,
+              42.77
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.577,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 1.442,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 2.883
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.577,
+              "cost_25M_yr_t0_prob_reduction_pp": 1.442,
+              "cost_50M_yr_t0_prob_reduction_pp": 2.883
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          },
+          "price_5000_usd_t": {
+            "pv_loss_usd_bn_point": 25.71,
+            "pv_loss_usd_bn_ci95": [
+              -31.37,
+              61.09
+            ],
+            "breakeven_thresholds": {
+              "cost_10M_yr_breakeven_15yr_prob_pct": 0.404,
+              "cost_25M_yr_breakeven_15yr_prob_pct": 1.009,
+              "cost_50M_yr_breakeven_15yr_prob_pct": 2.018
+            },
+            "t0_probability_reduction_pp": {
+              "cost_10M_yr_t0_prob_reduction_pp": 0.404,
+              "cost_25M_yr_t0_prob_reduction_pp": 1.009,
+              "cost_50M_yr_t0_prob_reduction_pp": 2.018
+            },
+            "threshold_unit_note": "Percentage-point (pp) reduction in immediate-onset (t=0) invasion probability equating PV(15-yr budget) to PV(conditional t=0 stress loss); breakeven_thresholds retained as legacy alias."
+          }
+        }
+      }
+    }
+  },
+  "v2_3_1_reconciled_timestamp": "2026-11-29T16:35:33"
+}

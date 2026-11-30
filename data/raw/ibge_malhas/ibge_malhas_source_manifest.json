@@ -1,0 +1,24 @@
+{
+  "ba_417_municipios_ibge_v3.geojson.gz": {
+    "source_name": "IBGE Malhas Territoriais API v3 (Bahia UF=29, intrarregiao=municipio, qualidade=intermediaria)",
+    "retrieval_url": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/29?formato=application/vnd.geo+json&qualidade=intermediaria&intrarregiao=municipio",
+    "access_date": "2026-11-29",
+    "bytes": 227611,
+    "sha256": "7e2dad279e7c52b1c2cd116f8b84d0b23336edc516bb200fe6c4a3702690de69"
+  },
+  "ibge_municipios_seats_latlon.csv": {
+    "source_name": "Brazilian Municipal Seat Coordinates (IBGE 7-digit codigo_ibge derived table, kelvins/municipios-brasileiros)",
+    "retrieval_url": "https://raw.githubusercontent.com/kelvins/municipios-brasileiros/main/csv/municipios.csv",
+    "access_date": "2026-11-29",
+    "bytes": 390201,
+    "sha256": "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe"
+  },
+  "coordinate_approximation": {
+    "type": "local_tangent_plane_euclidean_km",
+    "origin_lat": -14.8,
+    "origin_lon": -39.3,
+    "km_per_deg_lat": 110.646,
+    "km_per_deg_lon": 107.62678,
+    "note": "Distances are Euclidean in this local tangent-plane approximation (not ellipsoidal geodesics)."
+  }
+}

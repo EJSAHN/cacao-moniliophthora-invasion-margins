@@ -1,0 +1,19 @@
+country_fao,iso3,v2_role,t0_primary,is_moniliophthora,pre5_mean_tonnes,pre_full_max_tonnes,elig_Mon_Pre5Mean1k_7,elig_Mon_PreMax1k_8,elig_Core_Documented_15,max_observable_post_h_2024,right_censored_horizons_gt2024,missing_calendar_yrs_within_obs_post,ref_year_raw_qa_complete,coffee_complete_over_obs_window,banana_complete_over_obs_window,strict_2crop_complete_over_obs_window
+Costa Rica,CRI,treated_invaded_documented,1978,True,6535.4,12600.0,True,True,True,15,,,True,True,True,True
+Malaysia,MYS,treated_invaded_documented,1980,False,19191.4,28515.0,False,False,True,15,,,True,True,True,True
+Nicaragua,NIC,treated_invaded_documented,1980,True,572.8,626.0,False,False,True,15,,,True,True,True,True
+Togo,TGO,treated_taxonomic_split_caveat,1982,False,14380.0,29000.0,False,False,False,15,,,True,True,True,True
+Ghana,GHA,treated_taxonomic_split_caveat,1985,False,212200.0,580500.0,False,False,False,15,,,True,True,True,True
+Peru,PER,treated_invaded_documented,1988,True,9168.2,14080.0,True,True,True,15,,,True,True,False,False
+Brazil,BRA,treated_invaded_subnat_belt,1989,True,384680.0,459477.0,True,True,True,15,,,True,True,True,True
+Indonesia,IDN,treated_subnat_boom_caveat,1991,False,83343.4,142347.0,False,False,False,15,,,True,True,True,True
+Côte d'Ivoire,CIV,treated_invaded_documented,1993,False,799583.2,832177.0,False,False,True,15,,,True,True,True,True
+Honduras,HND,treated_invaded_documented,1997,True,2891.2,3656.0,True,True,True,15,,,True,True,True,True
+Guatemala,GTM,treated_invaded_documented,2002,True,3262.63,6840.17,True,True,True,15,,,True,True,True,True
+Belize,BLZ,treated_invaded_documented,2004,True,29.8,167.0,False,False,True,15,,,True,False,True,False
+Mexico,MEX,treated_invaded_documented,2005,True,42983.6,59128.0,True,True,True,15,,,True,True,True,True
+Papua New Guinea,PNG,treated_invaded_documented,2006,False,42080.0,47800.0,False,False,True,15,,,True,True,True,True
+Saint Lucia,LCA,treated_invaded_documented,2006,True,43.15,300.0,False,False,True,15,,,True,False,True,False
+El Salvador,SLV,treated_invaded_documented,2009,True,177.0,483.0,False,False,True,15,,,True,True,False,False
+Bolivia (Plurinational State of),BOL,treated_invaded_documented,2012,True,4596.7,4745.0,True,True,True,12,13;14;15,,True,True,True,True
+Jamaica,JAM,treated_invaded_documented,2016,True,936.0,3186.0,False,True,True,8,9;10;11;12;13;14;15,,True,True,True,True

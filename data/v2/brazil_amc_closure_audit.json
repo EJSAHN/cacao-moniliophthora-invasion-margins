@@ -1,0 +1,651 @@
+{
+  "genealogy_source_mode": "official_pdf_verified_sha256:2050fdf18a4346e2",
+  "genealogy_coverage": {
+    "Bahia": "417/417",
+    "Espirito Santo": "78/78",
+    "unresolved_parents": 0
+  },
+  "total_post1970_children": 106,
+  "total_post1970_edges": 111,
+  "horizon_1974_2000": {
+    "horizon": "1974_2000",
+    "rows": 3780,
+    "pre1988_destinada_nonnull": 0,
+    "state_tonnage_max_abs_diff_obs_sum": {
+      "Bahia": 0.0,
+      "Espirito Santo": 0.0
+    },
+    "by_state": {
+      "Bahia": {
+        "n_cacao_amcs_total": 107,
+        "n_established_amcs_pre88_ge5": 89,
+        "n_coarsened_spatial_clusters_est": 8,
+        "coarsened_clusters_est": [
+          "Catu",
+          "Feira de Santana + Santo Antônio de Jesus",
+          "Ilhéus-Itabuna + Jequié",
+          "Itapetinga",
+          "Porto Seguro",
+          "Salvador",
+          "Valença",
+          "Vitória da Conquista"
+        ],
+        "cross_microregion_amcs_est": [
+          "Castro Alves_Santo Antônio de Jesus_AMC",
+          "Jaguaquara_Wenceslau Guimarães_AMC"
+        ],
+        "incomplete_prod_amc_years": 6,
+        "incomplete_prod_est_amc_years": 4,
+        "complete_true_zero_prod_amc_years": 615,
+        "observed_partial_sum_zero_prod_amc_years": 2,
+        "nan_analysis_prod_amc_years": 6
+      },
+      "Espirito Santo": {
+        "n_cacao_amcs_total": 33,
+        "n_established_amcs_pre88_ge5": 8,
+        "n_coarsened_spatial_clusters_est": 3,
+        "coarsened_clusters_est": [
+          "Colatina",
+          "Linhares + Nova Venécia",
+          "São Mateus"
+        ],
+        "cross_microregion_amcs_est": [
+          "Linhares_São Gabriel da Palha_AMC"
+        ],
+        "incomplete_prod_amc_years": 2,
+        "incomplete_prod_est_amc_years": 0,
+        "complete_true_zero_prod_amc_years": 645,
+        "observed_partial_sum_zero_prod_amc_years": 2,
+        "nan_analysis_prod_amc_years": 2
+      }
+    },
+    "output_file": "brazil_ibge_amc_closed_1974_2000.csv.gz"
+  },
+  "horizon_1974_2025": {
+    "horizon": "1974_2025",
+    "rows": 7280,
+    "pre1988_destinada_nonnull": 0,
+    "state_tonnage_max_abs_diff_obs_sum": {
+      "Bahia": 0.0,
+      "Espirito Santo": 0.0
+    },
+    "by_state": {
+      "Bahia": {
+        "n_cacao_amcs_total": 107,
+        "n_established_amcs_pre88_ge5": 89,
+        "n_coarsened_spatial_clusters_est": 8,
+        "coarsened_clusters_est": [
+          "Catu",
+          "Feira de Santana + Santo Antônio de Jesus",
+          "Ilhéus-Itabuna + Jequié",
+          "Itapetinga",
+          "Porto Seguro",
+          "Salvador",
+          "Valença",
+          "Vitória da Conquista"
+        ],
+        "cross_microregion_amcs_est": [
+          "Castro Alves_Santo Antônio de Jesus_AMC",
+          "Jaguaquara_Wenceslau Guimarães_AMC"
+        ],
+        "incomplete_prod_amc_years": 53,
+        "incomplete_prod_est_amc_years": 31,
+        "complete_true_zero_prod_amc_years": 1023,
+        "observed_partial_sum_zero_prod_amc_years": 5,
+        "nan_analysis_prod_amc_years": 53
+      },
+      "Espirito Santo": {
+        "n_cacao_amcs_total": 33,
+        "n_established_amcs_pre88_ge5": 8,
+        "n_coarsened_spatial_clusters_est": 3,
+        "coarsened_clusters_est": [
+          "Colatina",
+          "Linhares + Nova Venécia",
+          "São Mateus"
+        ],
+        "cross_microregion_amcs_est": [
+          "Linhares_São Gabriel da Palha_AMC"
+        ],
+        "incomplete_prod_amc_years": 2,
+        "incomplete_prod_est_amc_years": 0,
+        "complete_true_zero_prod_amc_years": 902,
+        "observed_partial_sum_zero_prod_amc_years": 2,
+        "nan_analysis_prod_amc_years": 2
+      }
+    },
+    "output_file": "brazil_ibge_amc_closed_1974_2025.csv.gz"
+  },
+  "multi_municipality_cacao_amcs_1974_2025": [
+    {
+      "amc_code": 2900801,
+      "amc_name": "Alcobaça_Caravelas_AMC",
+      "uf": "Bahia",
+      "n_members": 3,
+      "member_names": [
+        "Alcobaça",
+        "Caravelas",
+        "Teixeira de Freitas"
+      ],
+      "microregions": [
+        "Porto Seguro"
+      ],
+      "spatial_cluster_id": "Porto Seguro"
+    },
+    {
+      "amc_code": 2901304,
+      "amc_name": "Andaraí_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Andaraí",
+        "Nova Redenção"
+      ],
+      "microregions": [
+        "Seabra"
+      ],
+      "spatial_cluster_id": "Jacobina + Seabra"
+    },
+    {
+      "amc_code": 2903201,
+      "amc_name": "Barreiras_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Barreiras",
+        "Luís Eduardo Magalhães"
+      ],
+      "microregions": [
+        "Barreiras"
+      ],
+      "spatial_cluster_id": "Barreiras"
+    },
+    {
+      "amc_code": 2903706,
+      "amc_name": "Boa Nova_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Boa Nova",
+        "Mirante"
+      ],
+      "microregions": [
+        "Vitória da Conquista"
+      ],
+      "spatial_cluster_id": "Vitória da Conquista"
+    },
+    {
+      "amc_code": 2903904,
+      "amc_name": "Bom Jesus da Lapa_AMC",
+      "uf": "Bahia",
+      "n_members": 3,
+      "member_names": [
+        "Bom Jesus da Lapa",
+        "Serra do Ramalho",
+        "Sítio do Mato"
+      ],
+      "microregions": [
+        "Bom Jesus da Lapa"
+      ],
+      "spatial_cluster_id": "Bom Jesus da Lapa"
+    },
+    {
+      "amc_code": 2904704,
+      "amc_name": "Buerarema_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Buerarema",
+        "São José da Vitória"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2905800,
+      "amc_name": "Camamu_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Camamu",
+        "Igrapiúna"
+      ],
+      "microregions": [
+        "Valença"
+      ],
+      "spatial_cluster_id": "Valença"
+    },
+    {
+      "amc_code": 2906303,
+      "amc_name": "Canavieiras_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Canavieiras",
+        "Santa Luzia"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2907301,
+      "amc_name": "Castro Alves_Santo Antônio de Jesus_AMC",
+      "uf": "Bahia",
+      "n_members": 4,
+      "member_names": [
+        "Castro Alves",
+        "Rafael Jambeiro",
+        "Santo Antônio de Jesus",
+        "Varzedo"
+      ],
+      "microregions": [
+        "Feira de Santana",
+        "Santo Antônio de Jesus"
+      ],
+      "spatial_cluster_id": "Feira de Santana + Santo Antônio de Jesus"
+    },
+    {
+      "amc_code": 2910404,
+      "amc_name": "Encruzilhada_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Encruzilhada",
+        "Ribeirão do Largo"
+      ],
+      "microregions": [
+        "Itapetinga"
+      ],
+      "spatial_cluster_id": "Itapetinga"
+    },
+    {
+      "amc_code": 2911204,
+      "amc_name": "Gandu_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Gandu",
+        "Nova Ibiá"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2914802,
+      "amc_name": "Itabuna_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Itabuna",
+        "Jussari"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2915601,
+      "amc_name": "Itamaraju_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Itamaraju",
+        "Jucuruçu"
+      ],
+      "microregions": [
+        "Porto Seguro"
+      ],
+      "spatial_cluster_id": "Porto Seguro"
+    },
+    {
+      "amc_code": 2917300,
+      "amc_name": "Ituberá_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Ituberá",
+        "Piraí do Norte"
+      ],
+      "microregions": [
+        "Valença"
+      ],
+      "spatial_cluster_id": "Valença"
+    },
+    {
+      "amc_code": 2917607,
+      "amc_name": "Jaguaquara_Wenceslau Guimarães_AMC",
+      "uf": "Bahia",
+      "n_members": 3,
+      "member_names": [
+        "Apuarema",
+        "Jaguaquara",
+        "Wenceslau Guimarães"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna",
+        "Jequié"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2925303,
+      "amc_name": "Porto Seguro_Santa Cruz Cabrália_AMC",
+      "uf": "Bahia",
+      "n_members": 4,
+      "member_names": [
+        "Eunápolis",
+        "Itabela",
+        "Porto Seguro",
+        "Santa Cruz Cabrália"
+      ],
+      "microregions": [
+        "Porto Seguro"
+      ],
+      "spatial_cluster_id": "Porto Seguro"
+    },
+    {
+      "amc_code": 2925501,
+      "amc_name": "Prado_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Prado",
+        "Vereda"
+      ],
+      "microregions": [
+        "Porto Seguro"
+      ],
+      "spatial_cluster_id": "Porto Seguro"
+    },
+    {
+      "amc_code": 2928604,
+      "amc_name": "Santo Amaro_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Santo Amaro",
+        "Saubara"
+      ],
+      "microregions": [
+        "Santo Antônio de Jesus"
+      ],
+      "spatial_cluster_id": "Feira de Santana + Santo Antônio de Jesus"
+    },
+    {
+      "amc_code": 2932507,
+      "amc_name": "Una_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Arataca",
+        "Una"
+      ],
+      "microregions": [
+        "Ilhéus-Itabuna"
+      ],
+      "spatial_cluster_id": "Ilhéus-Itabuna + Jequié"
+    },
+    {
+      "amc_code": 2932903,
+      "amc_name": "Valença_AMC",
+      "uf": "Bahia",
+      "n_members": 2,
+      "member_names": [
+        "Presidente Tancredo Neves",
+        "Valença"
+      ],
+      "microregions": [
+        "Valença"
+      ],
+      "spatial_cluster_id": "Valença"
+    },
+    {
+      "amc_code": 3200102,
+      "amc_name": "Afonso Cláudio_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 3,
+      "member_names": [
+        "Afonso Cláudio",
+        "Brejetuba",
+        "Laranja da Terra"
+      ],
+      "microregions": [
+        "Afonso Cláudio"
+      ],
+      "spatial_cluster_id": "Afonso Cláudio"
+    },
+    {
+      "amc_code": 3200201,
+      "amc_name": "Alegre_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Alegre",
+        "Ibitirama"
+      ],
+      "microregions": [
+        "Alegre"
+      ],
+      "spatial_cluster_id": "Alegre"
+    },
+    {
+      "amc_code": 3200904,
+      "amc_name": "Barra de São Francisco_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Água Doce do Norte",
+        "Barra de São Francisco"
+      ],
+      "microregions": [
+        "Barra de São Francisco"
+      ],
+      "spatial_cluster_id": "Barra de São Francisco"
+    },
+    {
+      "amc_code": 3201209,
+      "amc_name": "Cachoeiro de Itapemirim_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Cachoeiro de Itapemirim",
+        "Vargem Alta"
+      ],
+      "microregions": [
+        "Cachoeiro de Itapemirim"
+      ],
+      "spatial_cluster_id": "Cachoeiro de Itapemirim"
+    },
+    {
+      "amc_code": 3201506,
+      "amc_name": "Colatina_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 4,
+      "member_names": [
+        "Colatina",
+        "Governador Lindenberg",
+        "Marilândia",
+        "São Domingos do Norte"
+      ],
+      "microregions": [
+        "Colatina"
+      ],
+      "spatial_cluster_id": "Colatina"
+    },
+    {
+      "amc_code": 3201605,
+      "amc_name": "Conceição da Barra_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Conceição da Barra",
+        "Pedro Canário"
+      ],
+      "microregions": [
+        "São Mateus"
+      ],
+      "spatial_cluster_id": "São Mateus"
+    },
+    {
+      "amc_code": 3201902,
+      "amc_name": "Domingos Martins_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Domingos Martins",
+        "Marechal Floriano"
+      ],
+      "microregions": [
+        "Afonso Cláudio"
+      ],
+      "spatial_cluster_id": "Afonso Cláudio"
+    },
+    {
+      "amc_code": 3202504,
+      "amc_name": "Ibiraçu_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Ibiraçu",
+        "João Neiva"
+      ],
+      "microregions": [
+        "Linhares"
+      ],
+      "spatial_cluster_id": "Linhares + Nova Venécia"
+    },
+    {
+      "amc_code": 3203205,
+      "amc_name": "Linhares_São Gabriel da Palha_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 6,
+      "member_names": [
+        "Águia Branca",
+        "Linhares",
+        "Rio Bananal",
+        "São Gabriel da Palha",
+        "Sooretama",
+        "Vila Valério"
+      ],
+      "microregions": [
+        "Linhares",
+        "Nova Venécia"
+      ],
+      "spatial_cluster_id": "Linhares + Nova Venécia"
+    },
+    {
+      "amc_code": 3203601,
+      "amc_name": "Mucurici_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Mucurici",
+        "Ponto Belo"
+      ],
+      "microregions": [
+        "Montanha"
+      ],
+      "spatial_cluster_id": "Montanha"
+    },
+    {
+      "amc_code": 3203908,
+      "amc_name": "Nova Venécia_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Nova Venécia",
+        "Vila Pavão"
+      ],
+      "microregions": [
+        "Nova Venécia"
+      ],
+      "spatial_cluster_id": "Linhares + Nova Venécia"
+    },
+    {
+      "amc_code": 3204005,
+      "amc_name": "Pancas_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Alto Rio Novo",
+        "Pancas"
+      ],
+      "microregions": [
+        "Colatina"
+      ],
+      "spatial_cluster_id": "Colatina"
+    },
+    {
+      "amc_code": 3204500,
+      "amc_name": "Santa Leopoldina_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Santa Leopoldina",
+        "Santa Maria de Jetibá"
+      ],
+      "microregions": [
+        "Santa Teresa"
+      ],
+      "spatial_cluster_id": "Santa Teresa"
+    },
+    {
+      "amc_code": 3204609,
+      "amc_name": "Santa Teresa_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Santa Teresa",
+        "São Roque do Canaã"
+      ],
+      "microregions": [
+        "Santa Teresa"
+      ],
+      "spatial_cluster_id": "Santa Teresa"
+    },
+    {
+      "amc_code": 3204906,
+      "amc_name": "São Mateus_AMC",
+      "uf": "Espirito Santo",
+      "n_members": 2,
+      "member_names": [
+        "Jaguaré",
+        "São Mateus"
+      ],
+      "microregions": [
+        "São Mateus"
+      ],
+      "spatial_cluster_id": "São Mateus"
+    }
+  ],
+  "bahia_pre84_1989_2005_raw_symbol_attrition_audit": {
+    "n_pre84_ba_munis": 91,
+    "total_muni_years_1989_2005": 1547,
+    "non_positive_rows_1989_2005": 82,
+    "non_positive_munis_1989_2005": 11,
+    "raw_symbol_counts_nonpos": {
+      "-": 82
+    },
+    "per_muni_zero_dash_counts": {
+      "Alcobaça - BA": 3,
+      "Brejões - BA": 10,
+      "Cairu - BA": 14,
+      "Candeias - BA": 5,
+      "Elísio Medrado - BA": 4,
+      "Itapetinga - BA": 10,
+      "Itaquara - BA": 11,
+      "Jaguaripe - BA": 8,
+      "Mata de São João - BA": 3,
+      "Nova Viçosa - BA": 5,
+      "Simões Filho - BA": 9
+    },
+    "permanent_exit_last_pos_before_2005_count": 1,
+    "permanent_exit_muni": "Itaquara (last positive 1994; 1995-2025 all IBGE '-' absolute zero)"
+  }
+}
