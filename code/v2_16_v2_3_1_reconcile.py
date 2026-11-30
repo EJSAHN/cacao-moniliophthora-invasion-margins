@@ -765,7 +765,7 @@ def render_si_markdown(elig, reg, p1, p2, aux, hd_arc, py_am):
         "## S4. Auxiliary Bahia–Espírito Santo, Exploratory Ghana (SI-Only), and Conditional West African Biosecurity Stress Tables",
         "",
         "### Table S9. Auxiliary Bahia–Espírito Santo Baseline Sensitivity (`107` BA vs `33` ES Statewide Observed-Sum; `89` vs `8` Complete Unweighted AMCs) & Descriptive 3-Donor State ASCM",
-        "Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_1` & `aux_2`). Statewide observed-sum (`weighted` rows) aggregates across all `107` closed Bahia AMCs vs all `33` closed Espírito Santo AMCs (`0.0 t` state tonnage diff); unweighted AMC rows compare the `89` established complete Bahia AMCs against the `8` established complete Espírito Santo AMCs (`90.77%` of ES baseline output sits in the closed Linhares / São Gabriel da Palha comparable area, which plunged `13.1 kt → 5.0 kt` during `1987–1989` for unexplained reasons).",
+        "Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_1` & `aux_2`). Statewide observed-sum (`weighted` rows) aggregates across all `107` closed Bahia AMCs vs all `33` closed Espírito Santo AMCs (`0.0 t` state tonnage diff); unweighted AMC rows compare the `89` established complete Bahia AMCs against the `8` established complete Espírito Santo AMCs (`90.77%` of ES baseline output sits in the closed Linhares / São Gabriel da Palha comparable area, which plunged sharply in 1987 from `13.1 kt` in 1986 to `5.8 kt` in 1987 and `5.0 kt` in 1989 for unexplained reasons).",
         "",
         "| Comparison & Pre-Baseline | `1990–1995` Log Q (%) | `1996–2000` Log Q (%) | `1990–2000` Log Q (%) | `1990–2000` Log A | `1990–2000` Log Y |",
         "|---|---:|---:|---:|---:|---:|",

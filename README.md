@@ -84,7 +84,7 @@ cacao-moniliophthora-invasion-margins/
 ├── data/
 │   ├── v2/                       # Closed Bahia/ES AMC panels, exposure table, pathogen registry
 │   ├── curated/                  # Harmonized FAOSTAT, IBGE state, and Ghana Albright tables
-│   └── raw/ibge_malhas/          # Open IBGE municipal meshes & seat coordinates for Fig. 2A
+│   └── raw/ibge_malhas/          # Open IBGE municipal meshes & municipal seat coords (kelvins/municipios-brasileiros) for Fig. 2A
 ├── results/v2/                   # Machine-readable JSON/CSV/NPZ results & 5 PNG/PDF figures
 └── manuscript/                   # Full manuscript and programmatic Supplementary Information (MD)
 ```

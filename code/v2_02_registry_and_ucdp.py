@@ -153,11 +153,12 @@ print(f"[UCDP Timor-Leste Territorial Check] Pre-2002 territory_name='East Timor
 # 2. Source Catalog (every country x pathogen decision links to an explicit source_id!)
 # ---------------------------------------------------------------------------
 SOURCE_CATALOG = [
-    ("SRC_PLOETZ_2016", "Ploetz (2016), Cacao Diseases: A History of Old Enemies and New Encounters, Ch. 2", "https://doi.org/10.1007/978-3-319-24789-2_2", "Global distribution & chronology review through 2015/2016 (pp. 33-64)", "2026-11-28"),
-    ("SRC_EPPO_CACAONET_2024_C1", "Ploetz (2016) Ch. 2; CacaoNet Safe Movement Guidelines (2024, p.59); EPPO Global Database distribution records (MONPRO, CRNPPE, PHYTMG, AROCCR)", "https://gd.eppo.int/taxon/MONPRO/distribution", "Primary C1 (N=12) checked-source disposition (note: source update dates vary, e.g. EPPO MONPRO 2019-10-11, CacaoNet 2024; see v2_c1_controls_provenance_audit.csv)", "2026-11-29"),
-    ("SRC_PHILLIPS_2007", "Phillips-Mora et al. (2007), Plant Pathology 56:911-922", "https://doi.org/10.1111/j.1365-3059.2007.01646.x", "M. roreri Mesoamerican & Andean invasion chronology", "2026-11-28"),
+    ("SRC_PLOETZ_2016", "Ploetz (2016), Cacao Diseases: A History of Old Enemies and New Encounters, Ch. 2", "https://doi.org/10.1007/978-3-319-24789-2_2", "Global distribution & chronology review through 2015/2016 (pp. 33-59)", "2026-11-28"),
+    ("SRC_EPPO_CACAONET_2024_C1", "Ploetz (2016) Ch. 2 (pp. 33-59); CacaoNet Safe Movement Guidelines (2024, relevant pathogen distribution sections; p. 59 for Phytophthora spp.); EPPO Global Database distribution records (MONPRO, CRNPPE, PHYTMG, AROCCR)", "https://gd.eppo.int/taxon/MONPRO/distribution", "Primary C1 (N=12) checked-source disposition (note: source update dates vary, e.g. EPPO MONPRO 2019-10-11, CacaoNet 2024; see v2_c1_controls_provenance_audit.csv)", "2026-11-29"),
+    ("SRC_PHILLIPS_WILKINSON_2007", "Phillips-Mora & Wilkinson (2007), Phytopathology 97(12):1644-1647 (p. 1645)", "https://doi.org/10.1094/PHYTO-97-12-1644", "M. roreri Mesoamerican chronology (Costa Rica 1978, Nicaragua 1980, Honduras 1997, Guatemala 2002 via J. Sanchez pers. comm., Belize 2004, Mexico 2005); EPPO GT also references earlier unverified CABI/Campollo citations", "2026-11-30"),
+    ("SRC_PHILLIPS_2007", "Phillips-Mora et al. (2007), Plant Pathology 56:911-922", "https://doi.org/10.1111/j.1365-3059.2007.01646.x", "M. roreri biogeography and Andean/tropical America distribution (Peru 1988)", "2026-11-28"),
     ("SRC_PHILLIPS_2006_BZ", "Phillips-Mora et al. (2006), Plant Pathology 55:584", "https://doi.org/10.1111/j.1365-3059.2006.01378.x", "First report M. roreri Belize (2004)", "2026-11-28"),
-    ("SRC_PHILLIPS_2006_MX", "Phillips-Mora et al. (2006), Plant Pathology 55:583", "https://doi.org/10.1111/j.1365-3059.2006.01418.x", "First report M. roreri Mexico (2005)", "2026-11-28"),
+    ("SRC_PHILLIPS_2006_MX", "Phillips-Mora et al. (2006), Plant Pathology 55:584", "https://doi.org/10.1111/j.1365-3059.2006.01418.x", "First report M. roreri Mexico (2005)", "2026-11-28"),
     ("SRC_PHILLIPS_2015_BO", "Phillips-Mora et al. (2015), New Disease Reports 31:29", "https://doi.org/10.5197/j.2044-0588.2015.031.029", "First report M. roreri Bolivia (2012)", "2026-11-28"),
     ("SRC_JOHNSON_2017_JM", "Johnson et al. (2017), New Disease Reports 36:2", "https://doi.org/10.5197/j.2044-0588.2017.036.002", "First report M. roreri Jamaica (2016)", "2026-11-28"),
     ("SRC_PEREIRA_1989_1996", "Pereira et al. (1989) Agrotropica 1(1):79-81; (1990) Trop. Agric. 67:188-189; Pereira, Almeida & Santos (1996) Crop Protection 15:743-752", "https://doi.org/10.1016/S0261-2194(96)00049-X", "Bahia M. perniciosa 1989 discovery, Camacan pre-1989 caveat, Fig. 2 spread", "2026-11-28"),
@@ -165,8 +166,8 @@ SOURCE_CATALOG = [
     ("SRC_MAPA_2022_AM_MR", "MAPA Brazil 2022 Retrospective (Seguranca dos Alimentos: confirmed Tabatinga/Amazonas M. roreri outbreak)", "https://www.gov.br/agricultura/pt-br/campanhas/expirados/retrospectiva-2022/seguranca-dos-alimentos", "2022 Amazonas (Tabatinga) M. roreri official detection record", "2026-11-29"),
     ("SRC_KELLY_2009_LC", "Kelly, Reeder, Rhodes & Edwards (2009), Plant Pathology 58:798 / NDRS 18:16 (2008)", "https://doi.org/10.1111/j.1365-3059.2009.02024.x", "Saint Lucia M. perniciosa: Nov 2006 obs, May 2007 samples, Oct 2008 accept, 2009 pub", "2026-11-28"),
     ("SRC_BRASIER_1979_PMEG", "Brasier & Griffin (1979); Guest (2007) Phytopathology 97:1650; Akrofi (2015) Forest Phytophthoras 3(1)", "https://doi.org/10.1094/PHYTO-97-12-1650", "Post-1979 taxonomic split of P. megakarya from P. palmivora (Togo 1982, Ghana 1985)", "2026-11-28"),
-    ("SRC_NYASSE_1999_STP", "Nyasse et al. (1999), Mycological Research 103:1174-1180", "https://doi.org/10.1017/S0953756299008369", "P. megakarya isolates confirmed in Sao Tome and Principe (arrival date unknown)", "2026-11-28"),
-    ("SRC_YEN_2010_PNG", "Yen, Waters & Pitt (2010), Risk Analysis 30:293-309", "https://doi.org/10.1111/j.1539-6924.2009.01297.x", "March 2006 C. cramerella detection in East New Britain, PNG", "2026-11-28"),
+    ("SRC_NYASSE_1999_STP", "Nyasse et al. (1999), Mycological Research 103:1225-1234", "https://doi.org/10.1017/S0953756299008369", "P. megakarya isolates confirmed in Sao Tome and Principe (arrival date unknown)", "2026-11-28"),
+    ("SRC_YEN_2010_PNG", "Yen, Waters & Hamilton (2010), Risk Analysis 30:293-309", "https://doi.org/10.1111/j.1539-6924.2009.01297.x", "March 2006 C. cramerella detection in East New Britain, PNG", "2026-11-28"),
     ("SRC_MCB_MYS", "Malaysian Cocoa Board / Ploetz (2016)", "https://croped.koko.my/article/details/3", "C. cramerella Sabah 1980, Sarawak 1983, Peninsular Malaysia 1986", "2026-11-28"),
     ("SRC_EPPO_DR_MIN", "EPPO Global Database CRNPPE (DO) vs Dominican Ministry of Agriculture Regulated Pests List (2020, p.7)", "https://gd.eppo.int/taxon/CRNPPE/distribution/DO", "Source conflict: EPPO lists present (1990/CABI Map 037); Ministry 2020 lists absent", "2026-11-28"),
     ("SRC_EPPO_ACIAR_WS", "EPPO AROCCR (WS) vs ACIAR Cocoa Pod Borer Fact Sheet #175", "https://gd.eppo.int/taxon/AROCCR/distribution/WS", "EPPO lists C. cramerella present; ACIAR notes non-damaging pod-rind biotype", "2026-11-28"),
@@ -174,7 +175,8 @@ SOURCE_CATALOG = [
     ("SRC_EPPO_SB_VU", "EPPO AROCCR (SB, VU) & ACIAR Fact Sheet #175", "https://gd.eppo.int/taxon/AROCCR/distribution", "Listed 'Absent, unreliable record' in EPPO; skin-mining biotype note for Solomon Is.", "2026-11-28"),
     ("SRC_EVANS_2002_VC", "Evans (2002) / EPPO Global Database CRNPPE (VC)", "https://gd.eppo.int/taxon/CRNPPE/distribution/VC", "Undated M. perniciosa presence record for Saint Vincent and the Grenadines", "2026-11-29"),
     ("SRC_IPPC_CGB_DM", "Cocoa Growers' Bulletin 32 (1981) & IPPC Dominica Regulated Pest List", "https://www.ippc.int/en/countries/dominica/publications/2012/12/pest-list-of-the-commonwealth-of-dominica/", "Undated M. perniciosa presence record for Dominica", "2026-11-29"),
-    ("SRC_CACAONET_2024_PMEG", "CacaoNet Safe Movement Guidelines (2024, p.59) vs historical regional suitability/CABI overlap flags", "https://www.cacaonet.org/fileadmin/templates/CacaoNet/Uploads/publications/Safe_Movement_Guidelines_2024_ENGLISH_VERSION.pdf", "CacaoNet p.59 excludes AGO/BEN/CAF/COG/COD/GIN; retained ONLY as unverified sensitivity flag", "2026-11-29"),
+    ("SRC_CACAONET_2024_PMEG", "CacaoNet Safe Movement Guidelines (2024, p. 59 for Phytophthora spp.) vs historical regional suitability/CABI overlap flags", "https://www.cacaonet.org/fileadmin/templates/CacaoNet/Uploads/publications/Safe_Movement_Guidelines_2024_ENGLISH_VERSION.pdf", "CacaoNet p. 59 excludes AGO/BEN/CAF/COG/COD/GIN for P. megakarya; retained ONLY as unverified sensitivity flag", "2026-11-29"),
+    ("SRC_CACAONET_2024_AO_MP", "CacaoNet Safe Movement Guidelines (2024, p. 47) & EPPO Global Database CRNPPE (AO)", "https://gd.eppo.int/taxon/CRNPPE/distribution/AO", "2019 M. perniciosa fruiting-body detection on unidentified non-cacao branches in Angola (reported 2024), distinct from confirmed cacao-plantation invasion", "2026-11-30"),
     ("SRC_MULLER_2016_CSSV", "Muller (2016), Cacao Swollen Shoot Virus (CSSV): History, Biology, and Genome, Cacao Diseases Ch. 10", "https://doi.org/10.1007/978-3-319-24789-2_10", "West African CSSV distribution (GHA, CIV, TGO, NGA, SLE)", "2026-11-29"),
     ("SRC_MCMAHON_2016_VSD", "McMahon & Purwantara (2016), Vascular Streak Dieback (Ceratobasidium theobromae), Cacao Diseases Ch. 9 (pp. 307-335); Keane & Prior (1991); Chandra Mohanan & Kaveriappa (1981)", "https://doi.org/10.1007/978-3-319-24789-2_9", "Asian/Oceanian VSD range incl. India (Kerala ~1981), THA, IDN, MYS, PNG, PHL", "2026-11-29"),
     ("SRC_USAID_HTI_CUB", "USAID/SECID Haiti plant health surveys & Cuba cushion-gall differentiation (Ploetz 2016 Ch. 2)", "https://doi.org/10.1007/978-3-319-24789-2_2", "No confirmed M. perniciosa; historical cushion-gall / green point gall confusion noted", "2026-11-28"),
@@ -205,14 +207,14 @@ TREATED_EXACT_DATES = {
     "Papua New Guinea": (2006, 2006, 2006, None, 2010, "SRC_YEN_2010_PNG", "primary_journal_report", "subnational_enb_province", "Yen et al. (2010) Risk Analysis 30:293-309: March 2006 detection & confirmation in East New Britain", "10.1111/j.1539-6924.2009.01297.x"),
     "Malaysia": (1980, 1980, 1980, 1986, 2016, "SRC_MCB_MYS", "secondary_review", "subnational_sabah_1980_peninsular_1986", "Aug 1980 Tawau, Sabah; 1983 Sarawak; 1986 Peninsular Malaysia (Malaysian Cocoa Board / Ploetz 2016)", "10.1007/978-3-319-24789-2_2"),
     "Saint Lucia": (2006, 2007, None, None, 2008, "SRC_KELLY_2009_LC", "primary_first_report", "national_island", "Kelly et al. (2009) Plant Pathology 58:798 (NDRS 18:16): Nov 2006 symptoms obs; May 2007 samples sent; exact diagnostic date unstated; NDRS accepted Oct 2008; Plant Pathology pub 2009", "10.1111/j.1365-3059.2009.02024.x"),
-    "Costa Rica": (1978, None, None, None, 2007, "SRC_PHILLIPS_2007", "biogeography_review", "national", "Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1111/j.1365-3059.2007.01646.x"),
-    "Nicaragua": (1980, None, None, None, 2007, "SRC_PHILLIPS_2007", "biogeography_review", "national", "Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1111/j.1365-3059.2007.01646.x"),
+    "Costa Rica": (1978, None, None, None, 2007, "SRC_PHILLIPS_WILKINSON_2007", "published_chronology", "national", "Phillips-Mora & Wilkinson (2007) Phytopathology 97(12):1644-1647 (p. 1645); Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1094/PHYTO-97-12-1644"),
+    "Nicaragua": (1980, None, None, None, 2007, "SRC_PHILLIPS_WILKINSON_2007", "published_chronology", "national", "Phillips-Mora & Wilkinson (2007) Phytopathology 97(12):1644-1647 (p. 1645); Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1094/PHYTO-97-12-1644"),
     "Peru": (1988, None, None, None, 2007, "SRC_PHILLIPS_2007", "biogeography_review", "national", "Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1111/j.1365-3059.2007.01646.x"),
-    "Honduras": (1997, None, None, None, 2007, "SRC_PHILLIPS_2007", "biogeography_review", "national", "Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1111/j.1365-3059.2007.01646.x"),
-    "Guatemala": (2002, None, None, None, 2007, "SRC_PHILLIPS_2007", "biogeography_review", "national", "Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1111/j.1365-3059.2007.01646.x"),
+    "Honduras": (1997, None, None, None, 2007, "SRC_PHILLIPS_WILKINSON_2007", "published_chronology", "national", "Phillips-Mora & Wilkinson (2007) Phytopathology 97(12):1644-1647 (p. 1645); Phillips-Mora et al. (2007) Plant Pathology 56:911-922", "10.1094/PHYTO-97-12-1644"),
+    "Guatemala": (2002, None, None, None, 2007, "SRC_PHILLIPS_WILKINSON_2007", "published_chronology_pers_comm", "national", "Phillips-Mora & Wilkinson (2007) Phytopathology 97(12):1644-1647 (p. 1645; published chronology reporting 2002 based on J. Sanchez personal communication, not independent diagnostic proof; EPPO GT also references earlier CABI/Campollo citations)", "10.1094/PHYTO-97-12-1644"),
     "Belize": (2004, 2004, None, None, 2006, "SRC_PHILLIPS_2006_BZ", "primary_first_report", "national", "Phillips-Mora et al. (2006) Plant Pathology 55:584", "10.1111/j.1365-3059.2006.01378.x"),
-    "Mexico": (2005, 2005, None, None, 2006, "SRC_PHILLIPS_2006_MX", "primary_first_report", "national", "Phillips-Mora et al. (2006) Plant Pathology 55:583", "10.1111/j.1365-3059.2006.01418.x"),
-    "El Salvador": (2009, None, None, None, 2016, "SRC_PLOETZ_2016", "secondary_review", "national", "Ploetz (2016) Cacao Diseases (t0_alt=2006)", "10.1007/978-3-319-24789-2_2"),
+    "Mexico": (2005, 2005, None, None, 2006, "SRC_PHILLIPS_2006_MX", "primary_first_report", "national", "Phillips-Mora et al. (2006) Plant Pathology 55:584", "10.1111/j.1365-3059.2006.01418.x"),
+    "El Salvador": (2009, None, None, None, 2016, "SRC_PLOETZ_2016", "secondary_review", "national", "Ploetz (2016) Cacao Diseases (pp. 33-59) & CacaoNet (2010) cite ~2009 report; t0_alt=2006 is a prespecified unverified earlier-entry sensitivity coding without primary-source date confirmation", "10.1007/978-3-319-24789-2_2"),
     "Bolivia (Plurinational State of)": (2012, 2012, None, None, 2015, "SRC_PHILLIPS_2015_BO", "primary_first_report", "national", "Phillips-Mora et al. (2015) New Disease Reports 31:29", "10.5197/j.2044-0588.2015.031.029"),
     "Jamaica": (2016, 2016, None, None, 2017, "SRC_JOHNSON_2017_JM", "primary_first_report", "national", "Johnson et al. (2017) New Disease Reports 36:2", "10.5197/j.2044-0588.2017.036.002"),
 }
@@ -376,9 +378,17 @@ for _, r in v1_reg.iterrows():
             v2_role = "control_biotype_or_overlap_flagged"
             ev_quality = "unverified_historical_sensitivity_flag"
             src_id_country = "SRC_CACAONET_2024_PMEG"
-            src_note = "Unverified historical regional-overlap sensitivity flag (CacaoNet 2024 p.59 excludes; country-level specimen proof absent -> test both included and excluded)"
+            src_note = "Unverified historical P. megakarya regional-overlap sensitivity flag (CacaoNet 2024 p. 59 excludes; country-level specimen proof absent -> test both included and excluded)"
             doi_v2 = ""
             agents["P_megakarya"] = ("unverified_historical_sensitivity_flag", ev_quality, src_id_country, src_note)
+            if c == "Angola":
+                src_note += "; also note 2019 M. perniciosa fruiting-body detection on unidentified non-cacao branches (CacaoNet 2024 p. 47; EPPO CRNPPE AO, 2024), distinct from confirmed cacao-plantation invasion"
+                agents["M_perniciosa"] = (
+                    "non_cacao_host_detection_2019",
+                    "cacaonet2024_eppo_2019_noncacao_detection",
+                    "SRC_CACAONET_2024_AO_MP",
+                    "2019 M. perniciosa fruiting-body detection on unidentified non-cacao branches in Angola (CacaoNet 2024 p. 47; EPPO CRNPPE AO, 2024), distinct from confirmed cacao-plantation invasion",
+                )
 
     # For the 12 primary C1 controls, link the checked distribution sources truthfully
     # (Explicitly distinguishes "no report in checked sources" from proof of biological absence,
@@ -386,7 +396,7 @@ for _, r in v1_reg.iterrows():
     if v2_role == "control_no_documented_focal_agent":
         src_id_country = "SRC_EPPO_CACAONET_2024_C1"
         ev_quality = "checked_c1_ploetz2016_eppo_cacaonet2024"
-        src_note = "Primary C1 control: no report of 4 focal agents in checked distribution sources (Ploetz 2016 Ch. 2; CacaoNet 2024 p.59; EPPO MONPRO/CRNPPE/PHYTMG/AROCCR; accessed 2026-11-29; see v2_c1_controls_provenance_audit.csv)"
+        src_note = "Primary C1 control: no report of 4 focal agents in checked distribution sources (Ploetz 2016 Ch. 2; CacaoNet 2024 relevant distribution sections, p. 59 for Phytophthora spp.; EPPO MONPRO/CRNPPE/PHYTMG/AROCCR; accessed 2026-11-29; see v2_c1_controls_provenance_audit.csv)"
         for focal_ag in ("M_roreri", "M_perniciosa", "P_megakarya", "C_cramerella"):
             if agents[focal_ag][1] == "no_report_in_ploetz2016_post2016_unaudited":
                 agents[focal_ag] = (
@@ -481,10 +491,10 @@ print(f"  Full territorial zero-war C2_terr (excl. Timor pre-2002 4 war yrs): {c
 #    (Separates source update/coverage dates from 2026-11-29 access date!)
 # ---------------------------------------------------------------------------
 EPPO_META = {
-    "M_roreri": ("MONPRO", "https://gd.eppo.int/taxon/MONPRO/distribution", "EPPO MONPRO distribution (page update 2019-10-11); Ploetz (2016 Ch. 2); CacaoNet (2024 p.59)"),
-    "M_perniciosa": ("CRNPPE", "https://gd.eppo.int/taxon/CRNPPE/distribution", "EPPO CRNPPE distribution; Ploetz (2016 Ch. 2); CacaoNet (2024 p.59)"),
-    "P_megakarya": ("PHYTMG", "https://gd.eppo.int/taxon/PHYTMG/distribution", "EPPO PHYTMG distribution; Ploetz (2016 Ch. 2); CacaoNet (2024 p.59)"),
-    "C_cramerella": ("AROCCR", "https://gd.eppo.int/taxon/AROCCR/distribution", "EPPO AROCCR distribution; Ploetz (2016 Ch. 2); CacaoNet (2024 p.59)"),
+    "M_roreri": ("MONPRO", "https://gd.eppo.int/taxon/MONPRO/distribution", "EPPO MONPRO distribution (page update 2019-10-11); Ploetz (2016 Ch. 2, pp. 33-59); CacaoNet (2024, M. roreri distribution section)"),
+    "M_perniciosa": ("CRNPPE", "https://gd.eppo.int/taxon/CRNPPE/distribution", "EPPO CRNPPE distribution; Ploetz (2016 Ch. 2, pp. 33-59); CacaoNet (2024, M. perniciosa distribution section)"),
+    "P_megakarya": ("PHYTMG", "https://gd.eppo.int/taxon/PHYTMG/distribution", "EPPO PHYTMG distribution; Ploetz (2016 Ch. 2, pp. 33-59); CacaoNet (2024, p. 59 Phytophthora spp. table)"),
+    "C_cramerella": ("AROCCR", "https://gd.eppo.int/taxon/AROCCR/distribution", "EPPO AROCCR distribution; Ploetz (2016 Ch. 2, pp. 33-59); CacaoNet (2024, C. cramerella distribution section)"),
 }
 c1_rows = []
 c1_iso = dict(zip(reg_v2["country_fao"], reg_v2["iso3"]))
