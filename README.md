@@ -1,13 +1,14 @@
 # Post-Invasion Cacao Production and Harvested-Area Trajectories in the Americas, with Limited Spread-Timing Evidence from Bahia, Brazil
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24666742.svg)](https://doi.org/10.5281/zenodo.24666742)
 
 Reproducible analysis code, harmonized public panels, primary-source pathogen registry evidence tables, archived official R `HonestDiD 0.2.8` input/output payloads, unit tests, and publication figure scripts for:
 
 > **Ahn, E., Lim, S., Baek, I., Kim, M. S., Park, S., & Meinhardt, L. W. (2026).** *Post-Invasion Cacao Production and Harvested-Area Trajectories in the Americas, with Limited Spread-Timing Evidence from Bahia, Brazil.* Sustainable Perennial Crops Laboratory & Environmental Microbial and Food Safety Laboratory, Agricultural Research Service, United States Department of Agriculture (USDA-ARS), Beltsville, MD 20705, USA.
 
 - **Repository:** https://github.com/EJSAHN/cacao-moniliophthora-invasion-margins
-- **Zenodo Archive:** DOI to be added at submission.
+- **Zenodo Archive:** https://doi.org/10.5281/zenodo.24666742
 
 ---
 

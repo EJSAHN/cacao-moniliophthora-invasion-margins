@@ -304,7 +304,7 @@ def main():
         "Leite, R. S. V.", "Comunicado Técnico 166",
         "Siviero, A., Macedo, P. E. F. de, & Moreira, G. T. S. (2022)", "10.21757/0103-3816.2022v34n2p159-164",
         "Lima, S. S., Souza, C. A. S., Patrocínio, N. G. R. B.", "10.21757/0103-3816.2018v30n1p5-14.pdf",
-        "will be made publicly available at https://github.com/EJSAHN/cacao-moniliophthora-invasion-margins",
+        "publicly available at https://github.com/EJSAHN/cacao-moniliophthora-invasion-margins and archived on Zenodo (https://doi.org/10.5281/zenodo.24666742).",
         "Fifth Update, October 2024",
         "10.1073/pnas.2606123123", "10.5281/zenodo.22032339", "Hamilton, A. J.",
         "10.1111/j.1364-3703.2008.00496.x", "Ruf, F.", "Regulation (EU) 2025/2650",

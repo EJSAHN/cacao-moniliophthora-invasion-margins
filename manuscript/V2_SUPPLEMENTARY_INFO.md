@@ -1,6 +1,6 @@
 # Supplementary Information — Project 10 (V2.3.1 Submission Archive)
 
-**Companion to:** *Post-Invasion Cacao Production and Harvested-Area Trajectories in the Americas, with Limited Spread-Timing Evidence from Bahia, Brazil* (Ezekiel Ahn, Lyndel W. Meinhardt).
+**Companion to:** *Post-Invasion Cacao Production and Harvested-Area Trajectories in the Americas, with Limited Spread-Timing Evidence from Bahia, Brazil* (Ezekiel Ahn, Seunghyun Lim, Insuck Baek, Moon S. Kim, Sunchung Park, Lyndel W. Meinhardt).
 
 *Note on reproducibility:* All numeric entries in Tables S1–S11 below are generated programmatically from the archived JSON and CSV outputs (`code/v2_16_v2_3_1_reconcile.py`) and verified cell-by-cell by `code/v2_14_verify_manuscript_and_pack.py`. Original unmodified V2.2 outputs remain preserved in `results/v2/v2_2_preserved/`.
 
@@ -264,7 +264,7 @@ Source: `results/v2/v2_pillar1_bahia_results.json` & `results/v2/p1_shift200_sen
 ## S4. Auxiliary Bahia–Espírito Santo, Exploratory Ghana (SI-Only), and Conditional West African Biosecurity Stress Tables
 
 ### Table S9. Auxiliary Bahia–Espírito Santo Baseline Sensitivity (`107` BA vs `33` ES Statewide Observed-Sum; `89` vs `8` Complete Unweighted AMCs) & Descriptive 3-Donor State ASCM
-Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_1` & `aux_2`). Statewide observed-sum (`weighted` rows) aggregates across all `107` closed Bahia AMCs vs all `33` closed Espírito Santo AMCs (`0.0 t` state tonnage diff); unweighted AMC rows compare the `89` established complete Bahia AMCs against the `8` established complete Espírito Santo AMCs (`90.77%` of ES baseline output sits in the closed Linhares / São Gabriel da Palha comparable area, which plunged `13.1 kt → 5.0 kt` during `1987–1989`).
+Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_1` & `aux_2`). Statewide observed-sum (`weighted` rows) aggregates across all `107` closed Bahia AMCs vs all `33` closed Espírito Santo AMCs (`0.0 t` state tonnage diff); unweighted AMC rows compare the `89` established complete Bahia AMCs against the `8` established complete Espírito Santo AMCs (`90.77%` of ES baseline output sits in the closed Linhares / São Gabriel da Palha comparable area, which plunged `13.1 kt → 5.0 kt` during `1987–1989` for unexplained reasons).
 
 | Comparison & Pre-Baseline | `1990–1995` Log Q (%) | `1996–2000` Log Q (%) | `1990–2000` Log Q (%) | `1990–2000` Log A | `1990–2000` Log Y |
 |---|---:|---:|---:|---:|---:|
@@ -276,7 +276,7 @@ Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_1` & `aux_2`)
 | Unweighted Complete AMCs (`89` BA vs `8` ES) — `1988` single-year base | $-0.6165$ ($-46.0\%$) | $-0.7759$ ($-54.0\%$) | $-0.6951$ ($-50.1\%$) | $-0.2496$ | $-0.4455$ |
 | **Descriptive 3-Donor State ASCM (`1974–2000`, shared fixed weights)** | — | — | **$-0.248$ ($-22.0\%$)** | **$+0.170$ ($+18.5\%$)** | **$-0.418$ ($-34.1\%$)** |
 
-*Descriptive 3-Donor State ASCM note:* Truncated at `2000` strictly because donor state **Espírito Santo experienced witches' broom onset in 2001** (Lima et al. 2018, *Agrotrópica* 30(1): 5–14, DOI 10.21757/0103-3816.2018v30n1p5-14.pdf; this ASCM uses cacao only). Shared fixed donor weights fit on `log Q` (`Espírito Santo 0.510`, `Pará 0.064`, `Amazonas 0.151`) are applied identically across `log Q`, `log A`, and `log Y_recomp`, preserving the exact additive log identity $-0.248 = +0.170 + (-0.418)$.
+*Descriptive 3-Donor State ASCM note:* Truncated at `2000` strictly because donor state **Espírito Santo had its officially reported witches' broom outbreak in 2001** (Lima et al. 2018, *Agrotrópica* 30(1): 5–14, DOI 10.21757/0103-3816.2018v30n1p5-14.pdf; official confirmation does not prove pre-2001 biological absence, and this ASCM uses cacao only). Shared fixed donor weights fit on `log Q` (`Espírito Santo 0.510`, `Pará 0.064`, `Amazonas 0.151`) are applied identically across `log Q`, `log A`, and `log Y_recomp`, preserving the exact additive log identity $-0.248 = +0.170 + (-0.418)$.
 
 ### Table S10. Exploratory Ghana District Wet-Season Rainfall-Slope Heterogeneity (SI-Only; Companion Figure S1)
 Source: `results/v2/v2_auxiliary_and_scenarios_results.json` (`aux_3_ghana_exploratory`) from `data/curated/ghana_albright_districts.csv` (Albright et al. 2026, *PNAS* 123(39): e2606123123, `DOI: 10.1073/pnas.2606123123`; companion Zenodo v1.0.0 data archive Record `22032339`, `DOI: 10.5281/zenodo.22032339`).

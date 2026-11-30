@@ -996,6 +996,24 @@ def build_docx():
 
     DOCX_PATH.parent.mkdir(parents=True, exist_ok=True)
     doc.save(str(DOCX_PATH))
+
+    # Normalize docProps/app.xml away from python-docx's legacy macOS Word 14 template defaults
+    tmp_zip = DOCX_PATH.with_suffix(".docx.tmp")
+    with zipfile.ZipFile(DOCX_PATH, "r") as zin, zipfile.ZipFile(tmp_zip, "w", compression=zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename == "docProps/app.xml":
+                xml_str = data.decode("utf-8")
+                xml_str = xml_str.replace(
+                    "<Application>Microsoft Macintosh Word</Application>",
+                    "<Application>Microsoft Office Word</Application>",
+                ).replace(
+                    "<AppVersion>14.0000</AppVersion>",
+                    "<AppVersion>16.0000</AppVersion>",
+                )
+                data = xml_str.encode("utf-8")
+            zout.writestr(item, data)
+    tmp_zip.replace(DOCX_PATH)
     print(f"[DOCX] Wrote {DOCX_PATH} ({DOCX_PATH.stat().st_size / 1024:.1f} KB)")
 
 
@@ -1107,12 +1125,17 @@ def audit_docx():
     assert stats["tblW_counts_per_table"] == [1, 1, 1], f"Duplicate tblW found: {stats['tblW_counts_per_table']}"
     assert stats["tblGrid_equals_tcW_all_rows"], "tblGrid/gridCol widths do not match tcW!"
 
-    # Verify clean core metadata (no 2013 python-docx defaults)
+    # Verify clean core & app metadata (no 2013 python-docx / macOS template defaults)
     d_check = Document(str(DOCX_PATH))
     assert d_check.core_properties.author == (
         "Ezekiel Ahn; Seunghyun Lim; Insuck Baek; Moon S. Kim; Sunchung Park; Lyndel W. Meinhardt"
     )
     assert d_check.core_properties.created.year >= 2026
+    with zipfile.ZipFile(DOCX_PATH, "r") as zf_meta:
+        app_xml = zf_meta.read("docProps/app.xml").decode("utf-8")
+        core_xml = zf_meta.read("docProps/core.xml").decode("utf-8")
+    assert "<Application>Microsoft Office Word</Application>" in app_xml, f"Unexpected app.xml: {app_xml}"
+    assert "Macintosh" not in app_xml and "python-docx" not in (app_xml + core_xml).lower()
 
     # Zero backticks, zero LaTeX backslashes, zero non-USD dollar signs
     assert "`" not in docx_text, "Backtick found in DOCX text!"
@@ -1139,7 +1162,7 @@ def audit_docx():
         "In-House Projects Nos. 8042-21220-258-000-D and 8042-21000-303-000-D." in docx_text
     )
     assert "Seunghyun Lim" in docx_text and "Insuck Baek" in docx_text and "Moon S. Kim" in docx_text and "Sunchung Park" in docx_text
-    assert "will be made publicly available at https://github.com/EJSAHN/cacao-moniliophthora-invasion-margins" in docx_text
+    assert "publicly available at https://github.com/EJSAHN/cacao-moniliophthora-invasion-margins and archived on Zenodo (https://doi.org/10.5281/zenodo.24666742)." in docx_text
     assert "Biological interpretation" not in docx_text
     assert "Siviero, A., Macedo, P. E. F. de, & Moreira, G. T. S. (2022)" in docx_text
     assert "10.21757/0103-3816.2018v30n1p5-14.pdf" in docx_text
