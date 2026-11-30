@@ -114,7 +114,7 @@ def make_fig1():
 
     lo_col = next(c for c in ("ci_low_prod_tdf", "ci_low_prod_t6", "ci_low_prod") if c in es.columns)
     hi_col = next(c for c in ("ci_high_prod_tdf", "ci_high_prod_t6", "ci_high_prod") if c in es.columns)
-    axA.fill_between(ells, es[lo_col], es[hi_col], color=C_VERM, alpha=0.15, label=r"95% $t(K(h)-1)$ CI")
+    axA.fill_between(ells, es[lo_col], es[hi_col], color=C_VERM, alpha=0.15, label=r"95% $t$ CI")
     axA.plot(ells, es["att_prod"], "-o", color=C_VERM, lw=1.6, ms=3.2, label=r"Prod. ($\log\,Q$)")
     axA.plot(ells, es["att_area"], "-s", color=C_BLUE, lw=1.35, ms=2.8, label=r"Area ($\log\,A$)")
     axA.plot(ells, es["att_yield_recomp"], "-^", color=C_TEAL, lw=1.25, ms=2.8, label=r"Yield ($\log\,Y$)")
@@ -122,18 +122,19 @@ def make_fig1():
     p_m = p2["P2_Primary_Mon_Pre5Mean1k_7_vs_C1"]
     q_att = p_m["log_cacao_prod_PRIMARY"]["att_1_15"]
     q_ri = p_m["log_cacao_prod_PRIMARY"]["fisher_ri_1_15"]
-    axA.text(0.03, 0.04,
+    axA.text(0.03, 0.03,
              f"ATT(1\u201315): {q_att['att']:+.3f} ({q_att['pct_change']:+.1f}%)\n"
              f"$t_6$ CI [{q_att['ci_low']:+.2f}, {q_att['ci_high']:+.2f}]; RI $P$ = {q_ri['p_ri_two_sided']:.3f}",
              transform=axA.transAxes, fontsize=8.0,
-             bbox=dict(boxstyle="round,pad=0.22", fc="white", ec=C_VERM, alpha=0.95, lw=0.6))
+             bbox=dict(boxstyle="round,pad=0.20", fc="white", ec=C_VERM, alpha=0.96, lw=0.6))
 
     axA.set_title(r"A. Primary Dynamic Margins ($N$ = 7)", loc="left", pad=5)
     axA.set_xlabel("Years relative to detection (years)")
     axA.set_ylabel("CS ATT (log units)")
     axA.set_xlim(-10.5, 15.6)
-    axA.set_ylim(-2.10, 0.92)
-    axA.legend(loc="upper right", frameon=True, framealpha=0.95, fontsize=8.0, handlelength=1.4, labelspacing=0.22)
+    axA.set_ylim(-2.65, 1.32)
+    axA.legend(loc="upper center", ncol=2, frameon=True, framealpha=0.96, fontsize=8.0,
+               handlelength=1.2, columnspacing=0.75, labelspacing=0.20, borderpad=0.30)
 
     # Panel B: Treated Hierarchy — EXACT saved t(df) CIs on Production + Exact ATT Log Identity
     axB = fig.add_subplot(gs[0, 1])
