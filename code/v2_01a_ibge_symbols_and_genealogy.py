@@ -172,7 +172,7 @@ df_sym["sym_class"] = df_sym["raw_symbol"].map(classify_sym)
 print("\n=== IBGE Raw Symbol Distribution Across Cacao-Active BA+ES Municipalities (1974-2025) ===")
 print(pd.crosstab(df_sym["var_name"], df_sym["sym_class"]).to_string())
 
-# Specifically audit the 82 missing rows across 11 pre-1984 Bahia municipalities (1989-2005) ChatGPT identified!
+# Audit the 82 missing rows across 11 pre-1984 Bahia municipalities (1989-2005)
 ba_pre84 = set(muni[(muni["uf_name"] == "Bahia") & (muni["year"] <= 1984) & (muni["cacao_prod"] > 0)]["unit_code"].astype(int))
 p214_8905 = df_sym[(df_sym["unit_code"].isin(ba_pre84)) & (df_sym["var_code"] == 214) & (df_sym["year"].between(1989, 2005))]
 nonpos = p214_8905[p214_8905["sym_class"] != "numeric_pos"]

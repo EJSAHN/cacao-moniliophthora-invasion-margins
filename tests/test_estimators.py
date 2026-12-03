@@ -217,8 +217,8 @@ class TestCausalEstimators(unittest.TestCase):
         post_idx = [events_b.index(e) for e in range(1, 16)]
         self.assertAlmostEqual(float(np.mean(binned_b[post_idx])), 0.025, places=6)
 
-    def test_07_chatgpt_honest_did_pre_covariance_probe(self):
-        # Exact ChatGPT preperiod_covariance_probe: pre_variance 1e-8 vs 100.0
+    def test_07_honest_did_pre_covariance_probe(self):
+        # Pre-period covariance sensitivity probe: pre_variance 1e-8 vs 100.0
         events = np.arange(-3, 4)
         beta = np.array([0.03, 0.02, 0.0, -0.3, -0.4, -0.5, -0.6])
         res = []
@@ -307,7 +307,7 @@ class TestCausalEstimators(unittest.TestCase):
                 self.assertEqual(sorted(ra["donors_used"]), ["Amazonas", "Espírito Santo", "Pará"])
 
     def test_10_singular_covariance_pretrend_guardrail(self):
-        # ChatGPT CS_singular_pretrend probe: pre_beta=[1, -1] lies in zero-variance nullspace of rank-1 V_pre!
+        # Singular pre-trend covariance probe: pre_beta=[1, -1] lies in zero-variance nullspace of rank-1 V_pre
         rows = []
         for i, v in enumerate([-0.1, 0.0, 0.1, 0.0, 0.0, 0.0]):
             for t in range(2000, 2007):
@@ -327,7 +327,7 @@ class TestCausalEstimators(unittest.TestCase):
         self.assertTrue(np.isnan(pt["p_chi2"]))
 
     def test_11_missing_reference_period_guardrail(self):
-        # ChatGPT missing_reference_SA_DDD probe: treated cohort 2005 has 0 obs at ref_time=-1 (t=2004)
+        # Missing reference period probe: treated cohort 2005 has 0 obs at ref_time=-1 (t=2004)
         rows = []
         for i in range(6):
             for t in range(2000, 2011):
@@ -346,7 +346,7 @@ class TestCausalEstimators(unittest.TestCase):
         self.assertEqual(cnt_d[ev.index(-1)], 0)
 
     def test_12_ascm_missing_fixed_donor_guardrail(self):
-        # ChatGPT ASCM_shared_weights_missing_donor probe: D missing 1 post obs under fixed weights
+        # Shared-weight missing-donor probe: donor D missing 1 post obs under fixed weights
         years = list(range(1990, 2009))
         rng = np.random.default_rng(874)
         panel = pd.DataFrame(rng.normal(size=(5, len(years))), index=["T", "A", "B", "C", "D"], columns=years)
@@ -359,7 +359,7 @@ class TestCausalEstimators(unittest.TestCase):
         self.assertEqual(res.get("missing_donors"), ["D"])
 
     def test_13_official_r_honestdid_parity(self):
-        # Official CRAN HonestDiD 0.2.8 parity against ChatGPT's independent fixtures!
+        # Official CRAN HonestDiD 0.2.8 parity checks against synthetic verification fixtures
         et = [-3, -2, -1, 0, 1, 2]
         # Fixture A: cross-covariance responsiveness (asymmetric pre/post cross-cov so Delta_pre cov != 0)
         b = np.array([0.05, 0.02, 0.0, -0.2, -0.4, -0.5])

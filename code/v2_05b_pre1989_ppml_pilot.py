@@ -1,5 +1,5 @@
 """V2 Step 5b (STRICTLY PRE-1989 — Zero Post-1988 Outcomes Used!):
-Pre-1989 PPML + Space-Time Conley HAC (100 km, L=3) Pilot requested by Claude before executing V2.
+Pre-1989 PPML + Space-Time Conley HAC (100 km, L=3) Pilot conducted prior to V2 estimation.
 
 Evaluates the EXACT frozen P1-Primary unweighted/no-offset PPML estimator + exact space-time
 Conley 100 km (L=3) covariance on M = 250 resampled 27-year panels (1974-2000 structure:

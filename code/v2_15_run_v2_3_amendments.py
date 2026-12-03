@@ -400,7 +400,7 @@ def main():
     p2["P2_S1_Mon8_LOTO"] = loto8_rows
 
     # -----------------------------------------------------------------------
-    # A3: Guatemala 2000->2001 FAOSTAT Data-Break Sensitivity (Claude #2, 8-core parallel + disk cache!)
+    # A3: Guatemala 2000->2001 FAOSTAT Data-Break Sensitivity (8-core parallel + disk cache)
     # -----------------------------------------------------------------------
     print("\n[A3] Running Guatemala 2000->2001 FAOSTAT Data-Break Sensitivity (8-core parallel, 4 baselines x 5,000 RI)...", flush=True)
     gtm_ser = gpanel[(gpanel["country_fao"] == "Guatemala") & (gpanel["year"].between(1997, 2005))][
